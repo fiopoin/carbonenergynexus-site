@@ -1,0 +1,770 @@
+{
+  "date": "2026-11-29",
+  "date_long": "November 29, 2026",
+  "edition": 12,
+  "lead": {
+    "kicker": "Permitting",
+    "headline": "House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake",
+    "dek": "The Senate passed the Bipartisan American Affordability and Jobs Act 62 to 33 on Nov. 19. The House now decides whether to send it to the President unchanged before Congress breaks for Christmas.",
+    "body": [
+      "The House Rules Committee has scheduled a meeting for Monday, Nov. 30 on the Senate amendment to H.R. 2347, the Bipartisan American Affordability and Jobs Act, Newsmax reported Nov. 25, and the House floor schedule lists the bill for the week. The Senate passed it 62 to 33 on Nov. 19 after adopting a managers' amendment from Sen. Shelley Moore Capito 69 to 27, Holland & Knight said. Speaker Mike Johnson first plans to try a two thirds suspension vote and would fall back on a majority rule if that fails. Any House change sends the bill back to the Senate, and Democrats take control of the House in January.",
+      "For power, the bill directs FERC to replace its 1994 transmission pricing policy within 90 days so that data centers pay the embedded cost of the existing grid plus a share of new lines built for them, the Daily Caller reported. Grid Strategies roughly estimates new data centers would pay about $55 billion in transmission charges over 10 years, about $35 billion more than today's rules. Heatmap says the bill also requires large computing loads to report energy use, limits the scope of NEPA reviews and sets new deadlines for lawsuits. The Senate text also drops the requirement for a mandatory NRC permit hearing unless someone asks for one.",
+      "The bill also reaches water law. Heatmap reports it narrows states' power under the Clean Water Act to block gas pipelines crossing major rivers or wetlands, extends Clean Water Act permits from five to 10 years, limits the scope of wetlands permitting and lets states take over Endangered Species Act reviews. Supporters include Sens. Capito and Sheldon Whitehouse and the White House; Reps. Sean Casten and Mike Levin oppose the current text, and Earthjustice opposes the bill."
+    ],
+    "nexus": {
+      "electrons": "Data centers connecting after enactment would carry the cost of new transmission built for them, an estimated $55 billion over 10 years per Grid Strategies.",
+      "molecules": "Gas pipelines gain the most direct help: states would have less room to block river and wetland crossings under the Clean Water Act.",
+      "pore": "The summaries reviewed do not single out CO2 pipelines or storage wells. Storage developers would gain mainly from the general NEPA scope limits and lawsuit deadlines.",
+      "water": "Clean Water Act permits would last 10 years instead of five, and wetlands permitting would narrow, shifting leverage away from state water regulators."
+    },
+    "use": [
+      {
+        "who": "Investors",
+        "text": "Price two outcomes for data center projects: higher upfront grid charges and faster federal reviews. Watch the Nov. 30 vote count."
+      },
+      {
+        "who": "Regulators",
+        "text": "State water agencies would lose some pipeline leverage but keep zoning and moratoria. Review which permits shift."
+      },
+      {
+        "who": "Industry",
+        "text": "Large loads would report energy use to Washington. Start building the data now."
+      },
+      {
+        "who": "Founders",
+        "text": "Grid cost allocation and load reporting both need new tools. Utilities and data center owners will be buyers."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Newsmax via Yahoo News, Nov 25, 2026",
+        "url": "https://www.yahoo.com/news/politics/articles/house-eyes-vote-energy-permitting-223400989.html"
+      },
+      {
+        "name": "Holland & Knight, Nov 24, 2026",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/11/senate-passes-bipartisan-permitting-reform-package"
+      },
+      {
+        "name": "Heatmap, Nov 25, 2026",
+        "url": "https://heatmap.news/politics/baaja-data-centers"
+      },
+      {
+        "name": "Daily Caller, Nov 25, 2026",
+        "url": "https://dailycaller.com/2026/11/25/data-centers-transmission-costs-baaja-grid-strategies-sheldon-whitehouse-shelley-moore-capito/"
+      },
+      {
+        "name": "Daily Caller, Nov 27, 2026",
+        "url": "https://dailycaller.com/2026/11/27/nuclear-reactor-hearings-bill-x-energy-terrapower-holtec-dow-nrc"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "label": "Senate vote on permitting bill",
+      "value": "62 to 33",
+      "note": "Nov 19; House Rules meets Nov 30",
+      "source": {
+        "name": "Holland & Knight, Nov 24, 2026",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/11/senate-passes-bipartisan-permitting-reform-package"
+      }
+    },
+    {
+      "label": "Data center line charges, 10 yrs",
+      "value": "$55B",
+      "note": "Grid Strategies rough estimate",
+      "source": {
+        "name": "Daily Caller, Nov 25, 2026",
+        "url": "https://dailycaller.com/2026/11/25/data-centers-transmission-costs-baaja-grid-strategies-sheldon-whitehouse-shelley-moore-capito/"
+      }
+    },
+    {
+      "label": "China lithium carbonate",
+      "value": "CNY 84,350/t",
+      "note": "Nov 27, below CNY 84,601 cash cost",
+      "source": {
+        "name": "Wisevoter via SMM, Nov 27, 2026",
+        "url": "https://wisevoter.com/world/2026/11/27/spodumene-lithium-carbonate-prices-fall-below-cost"
+      }
+    },
+    {
+      "label": "Copper, end of week",
+      "value": "$5.58/lb",
+      "note": "About $12,302/t, up 0.66% on week",
+      "source": {
+        "name": "Discovery Alert, Nov 28, 2026",
+        "url": "https://discoveryalert.com/news/copper-price-asian-tightness-dollar-november-2026/"
+      }
+    },
+    {
+      "label": "Congo cobalt exports",
+      "value": "Halted",
+      "note": "From Nov 30, review around end March",
+      "source": {
+        "name": "The Rio Times, Nov 28, 2026",
+        "url": "https://www.riotimesonline.com/dr-congo-suspends-cobalt-exports-30-november/"
+      }
+    },
+    {
+      "label": "Castellón green hydrogen",
+      "value": "2,800 t/yr",
+      "note": "25 MW, started Nov 27",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "id": "money",
+      "lane": "Capital",
+      "headline": "Offshore wind money turns to ports: New York commits $228 million and the Philippines breaks ground on a ₱2.3 billion terminal",
+      "text": "New York Gov. Kathy Hochul announced more than $228 million for five maritime projects, including a heavy lift wharf at the Port of Coeymans, a multi use terminal at the Port of Albany's Beacon Island and a subsea cable site in Brooklyn, drawing on grant funds first set aside for offshore wind manufacturing, Oilprice.com reported Nov 28. South Fork Wind, at 132 MW, is the state's only operating offshore farm, with Empire Wind and Sunrise Wind adding 1.7 GW next year. In the Philippines, the Ports Authority broke ground Nov 27 on the ₱2.3 billion Pambuhan Offshore Wind Port in Mercedes, Camarines Norte, to handle turbine parts and foundations, the Daily Tribune reported.",
+      "use": [
+        {
+          "who": "Infrastructure investors",
+          "text": "Ports are the bottleneck asset for offshore wind. Public grants are absorbing early risk."
+        },
+        {
+          "who": "Developers",
+          "text": "Check staging and heavy lift availability before bidding on Bicol or New York leases."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oilprice.com, Nov 28, 2026",
+          "url": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html"
+        },
+        {
+          "name": "Daily Tribune, Nov 28, 2026",
+          "url": "https://tribune.net.ph/2026/11/27/ppa-breaks-ground-on-23b-offshore-wind-port-in-camarines-norte"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "lane": "Water",
+      "headline": "Thailand moves to ban exports of mining chemicals to Myanmar's rare earth mines after arsenic found in border rivers",
+      "text": "Prime Minister Anutin Charnvirakul said on Nov 28 that the Defence Ministry would issue an order on Monday banning exports of chemicals used in rare earth mining in Myanmar, Reuters reported via The Star. August tests found arsenic above standard levels at several points along the Kok, Sai and Ruak rivers, which flow from Myanmar's Shan State into northern Thailand. The two sides agreed on 12 water sampling sites, with joint sampling expected between December and January.",
+      "use": [
+        {
+          "who": "Magnet and rare earth buyers",
+          "text": "Myanmar feed may tighten. Ask suppliers where heavy rare earths originate."
+        },
+        {
+          "who": "Water regulators",
+          "text": "Cross border sampling plans are a model for mining linked river pollution."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via The Star, Nov 28, 2026",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen",
+      "lane": "Projects",
+      "headline": "bp and Iberdrola start Spain's largest green hydrogen plant at the Castellón refinery",
+      "text": "The 25 MW electrolyser at bp's Castellón refinery started operating, bp said Nov 27. It should make about 2,800 tonnes of green hydrogen a year, replacing some grey hydrogen and avoiding about 23,000 tonnes of CO2 a year, using 170 GWh of wind and solar power a year under a PPA with Iberdrola. The 50:50 joint venture received €15 million from Spain's IDAE programmes funded by NextGenerationEU.",
+      "use": [
+        {
+          "who": "Refiners",
+          "text": "Refinery hydrogen swaps are the most bankable early use. Benchmark against 23,000 t a year of CO2 avoided."
+        },
+        {
+          "who": "Power sellers",
+          "text": "Electrolysers need firm PPAs. 170 GWh a year is the scale for 25 MW."
+        }
+      ],
+      "sources": [
+        {
+          "name": "bp, Nov 27, 2026",
+          "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "lane": "Markets",
+      "headline": "China lithium carbonate slips below the cost of making it from bought spodumene",
+      "text": "Battery grade lithium carbonate fell to CNY 84,350 a tonne on Nov 27, under an estimated CNY 84,601 cash cost for converters buying spodumene, and is down 28.8% this year, Wisevoter reported citing SMM. Brazilian spodumene fell 8.3% to $1,105 a tonne CIF China between Nov 24 and 27. InfoLink put 314 Ah LFP storage cells at RMB 0.345 per Wh and two hour DC side storage systems down 1% to RMB 0.48 per Wh. The LIT lithium fund still rose 4.56% on Nov 27.",
+      "use": [
+        {
+          "who": "Storage buyers",
+          "text": "Cell prices keep falling. Short procurement windows capture the drop."
+        },
+        {
+          "who": "Lithium investors",
+          "text": "Prices under cost usually force supply cuts. Watch Australian output plans."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wisevoter via SMM, Nov 27, 2026",
+          "url": "https://wisevoter.com/world/2026/11/27/spodumene-lithium-carbonate-prices-fall-below-cost"
+        },
+        {
+          "name": "Solarbytes via InfoLink, Nov 27, 2026",
+          "url": "https://solarbytes.info/china-bytes/infolink-consulting-china-lithium-lfp-cell-storage-price-decline-november-2026-12844959"
+        },
+        {
+          "name": "Wisevoter via The Rio Times, Nov 28, 2026",
+          "url": "https://wisevoter.com/world/2026/11/28/lithium-miners-fund-rallies-november-2026"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "lane": "Markets",
+      "headline": "Data centers to drive a fifth of Southeast Asia's added power demand to 2030",
+      "text": "Data centres account for about 20.7% of ASEAN's additional electricity demand between 2025 and 2030, the ASEAN Centre for Energy said, SolarQuarter reported Nov 28. The centre's modelling puts ASEAN Power Grid investment needs at about $405 billion a year on average, or $14.1 trillion cumulatively by 2060, as regional energy use rises from about 480 Mtoe in 2025.",
+      "use": [
+        {
+          "who": "Grid investors",
+          "text": "Cross border lines are the scale play in Southeast Asia. Track ASEAN Power Grid links."
+        },
+        {
+          "who": "Data center developers",
+          "text": "Power and cooling water will decide sites. Plan both early."
+        }
+      ],
+      "sources": [
+        {
+          "name": "SolarQuarter, Nov 28, 2026",
+          "url": "https://solarquarter.com/2026/11/28/data-centers-to-account-for-20-7-of-asean-power-demand-growth-by-2030"
+        }
+      ]
+    }
+  ],
+  "tracker": [
+    {
+      "name": "Northern Lights Phase II",
+      "where": "Norway",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+      },
+      "url": "https://norlights.com/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Porthos",
+      "where": "Netherlands",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+      "source": {
+        "name": "Porthos, Nov 19, 2026",
+        "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+      },
+      "url": "https://www.porthosco2.nl/en/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Pathways CCS",
+      "where": "Alberta, Canada",
+      "type": "Capture, pipeline, storage",
+      "stage": 3,
+      "last": "Definitive agreements targeted for about Nov 15 still not announced; Alberta now pays capture grants during construction, Nov 20",
+      "source": {
+        "name": "Canadian Press via BNN Bloomberg, Nov 20, 2026",
+        "url": "https://bnnbloomberg.ca/business/politics/2026/11/20/alberta-tweaks-carbon-capture-incentive-program-to-allow-grants-during-construction"
+      },
+      "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Havstjerne",
+      "where": "Norwegian North Sea",
+      "type": "Storage",
+      "stage": 3,
+      "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+      "source": {
+        "name": "World Oil",
+        "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+      },
+      "url": "https://harbourenergy.com/operations/ccs/norway",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Cape Station",
+      "where": "Beaver County, Utah",
+      "type": "Enhanced geothermal power",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "First 33 MW GeoBlock operating since Sept 30; a 105 MW Longroad transmission deal on Nov 18 lifts contracted firm transmission to 505 MW from 2028",
+      "url": "https://fervoenergy.com/",
+      "source": {
+        "name": "Fervo Energy, Nov 18, 2026",
+        "url": "https://fervoenergy.com/fervo-energy-and-longroad-energy-execute-105-megawatt-long-term-transmission-service-agreement-expanding-transmission-at-cape-station/"
+      }
+    },
+    {
+      "name": "Project Obsidian",
+      "where": "Central Oregon",
+      "type": "Superhot geothermal power",
+      "sector": "Geothermal",
+      "stage": 4,
+      "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+      "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "source": {
+        "name": "Bend Bulletin, Nov 17, 2026",
+        "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+      }
+    },
+    {
+      "name": "Tampere e-methane plant",
+      "where": "Tampere, Finland",
+      "type": "E-methane from renewable hydrogen and biogenic CO2",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+      "url": "https://ren-gas.com/",
+      "source": {
+        "name": "Hydrogen Central, Nov 21, 2026",
+        "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+      }
+    },
+    {
+      "name": "Long Mott Generating Station",
+      "where": "Seadrift, Texas",
+      "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; Senate permitting bill would drop mandatory NRC hearings (House Rules meets Nov 30)",
+      "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+      "source": {
+        "name": "Daily Caller, Nov 27, 2026",
+        "url": "https://dailycaller.com/2026/11/27/nuclear-reactor-hearings-bill-x-energy-terrapower-holtec-dow-nrc"
+      }
+    },
+    {
+      "name": "Niron Magnetics Dothan complex",
+      "where": "Dothan, Alabama",
+      "type": "Rare earth free iron nitride permanent magnets",
+      "sector": "Minerals",
+      "stage": 1,
+      "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+      "url": "https://nironmagnetics.com/",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+      }
+    },
+    {
+      "name": "Acorn CCS",
+      "where": "North east Scotland",
+      "type": "CO2 transport and storage",
+      "sector": "Carbon storage",
+      "stage": 2,
+      "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+      "url": "https://theacornproject.uk/",
+      "source": {
+        "name": "Carbon Herald, Nov 23, 2026",
+        "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+      }
+    },
+    {
+      "name": "Quest CCS",
+      "where": "Near Edmonton, Alberta",
+      "type": "Capture from hydrogen production and saline aquifer storage",
+      "sector": "Carbon storage",
+      "stage": 7,
+      "last": "More than 10 Mt stored since 2015; Bristol study links felt ML 4.0 and 4.2 quakes in April and May 2026 to injection (coverage Nov 27)",
+      "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+      "source": {
+        "name": "Int. J. Greenhouse Gas Control, Oct 2026",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002288"
+      }
+    },
+    {
+      "name": "Clearwater lithium brine",
+      "where": "Near Olds, Alberta",
+      "type": "Direct lithium extraction from Leduc brine",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Demonstration moved to Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review phase (Nov 27)",
+      "url": "https://www.e3lithium.ca/",
+      "source": {
+        "name": "Wisevoter via Mining Weekly, Nov 27, 2026",
+        "url": "https://wisevoter.com/world/ca/ab/2026/11/27/e3-lithium-clearwater-brine-project-phase-3"
+      }
+    },
+    {
+      "name": "Castellón green hydrogen plant",
+      "where": "Castellón, Spain",
+      "type": "25 MW electrolyser for refinery hydrogen",
+      "sector": "Hydrogen",
+      "stage": 7,
+      "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "name": "Sheldon Whitehouse",
+      "role": "US Senator, Rhode Island",
+      "text": "Said the bill would end data center free riding on the grid by making them pay for the upgrades they need.",
+      "source": {
+        "name": "Daily Caller, Nov 25, 2026",
+        "url": "https://dailycaller.com/2026/11/25/data-centers-transmission-costs-baaja-grid-strategies-sheldon-whitehouse-shelley-moore-capito/"
+      }
+    },
+    {
+      "name": "Sean Casten",
+      "role": "US Representative, Illinois",
+      "text": "Opposes the Senate text, saying it weakens environmental laws without removing barriers to cheaper energy.",
+      "source": {
+        "name": "Newsmax via Yahoo News, Nov 25, 2026",
+        "url": "https://www.yahoo.com/news/politics/articles/house-eyes-vote-energy-permitting-223400989.html"
+      }
+    },
+    {
+      "name": "Frédéric Jeannin",
+      "role": "Researcher, IRIS",
+      "text": "Called France's planned rare earth reserves a safety buffer against Chinese export controls and said the state must first list what is strategic.",
+      "source": {
+        "name": "Euronews, Nov 28, 2026",
+        "url": "https://www.euronews.com/2026/11/28/france-to-create-strategic-rare-earth-reserves-with-resilience-coming-at-a-cost"
+      }
+    }
+  ],
+  "research": [
+    {
+      "title": "A unified framework for ocean carbon dioxide removal",
+      "by": "Zhou, Timmermans, Yankovsky, Tyka and Long, Yale, Google and [C]Worthy, in Nature Communications",
+      "date": "Nov 24, 2026",
+      "text": "Compares ocean alkalinity enhancement and direct ocean removal worldwide over 15 years; effectiveness peaks in subpolar summers.",
+      "url": "https://www.nature.com/articles/s41467-026-78856-4"
+    },
+    {
+      "title": "Data center transmission charges under the Senate permitting bill",
+      "by": "Grid Strategies, reported by the Daily Caller",
+      "date": "Nov 25, 2026",
+      "text": "Rough estimate of about $55 billion over 10 years for about 40.3 GW of new data centers outside Texas.",
+      "url": "https://dailycaller.com/2026/11/25/data-centers-transmission-costs-baaja-grid-strategies-sheldon-whitehouse-shelley-moore-capito/"
+    },
+    {
+      "title": "ASEAN energy outlook and data center demand",
+      "by": "ASEAN Centre for Energy, reported by SolarQuarter",
+      "date": "Nov 28, 2026",
+      "text": "Data centres make up 20.7% of added regional demand to 2030; grid needs about $405 billion a year.",
+      "url": "https://solarquarter.com/2026/11/28/data-centers-to-account-for-20-7-of-asean-power-demand-growth-by-2030"
+    }
+  ],
+  "calendar": [],
+  "calendar_sources": [],
+  "social": {
+    "kicker": "Morning: the nexus",
+    "headline": "House takes up the Senate permitting bill",
+    "points": [
+      "Senate vote: 62 to 33",
+      "Rules Committee meets Nov 30",
+      "Data centers pay for new lines"
+    ],
+    "watch": "Whether the House passes the Senate text unchanged.",
+    "caption": "$55 billion over 10 years: that is what new US data centers could pay for power lines under the Senate permitting bill, per Grid Strategies. The House Rules Committee takes it up Monday, with Clean Water Act changes for pipelines also in the text.\n\nFull brief: carbonenergynexus.com\n\n#Permitting #DataCenters #Transmission #CleanWater #Energy"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: the money",
+      "headline": "Lithium carbonate sinks below production cost",
+      "points": [
+        "CNY 84,350 a tonne on Nov 27",
+        "Down 28.8% this year",
+        "Spodumene off 8.3% in 3 days"
+      ],
+      "watch": "Whether converters and miners cut output.",
+      "caption": "Cheaper batteries, but squeezed producers: China's lithium carbonate price fell below the cost of making it from bought spodumene on Nov 27.\n\nToday's edition: carbonenergynexus.com\n\n#Lithium #Batteries #EnergyStorage #CriticalMinerals"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "headline": "Thailand moves to block rare earth mining chemicals",
+      "points": [
+        "Ban order due Monday",
+        "Arsenic found in 3 border rivers",
+        "12 joint water sampling sites"
+      ],
+      "watch": "Joint river sampling with Myanmar, December to January.",
+      "caption": "Farmers and towns along the Kok, Sai and Ruak rivers are why Thailand plans to ban exports of mining chemicals to Myanmar's rare earth mines, after tests found arsenic above standard levels.\n\nThe water angle: carbonenergynexus.com\n\n#RareEarths #Water #Thailand #Myanmar #Mining"
+    }
+  },
+  "minerals": {
+    "intro": "France plans rare earth reserves, Thailand targets mining chemicals bound for Myanmar, Congo halts cobalt exports, lithium falls below cost and copper ends the week higher.",
+    "items": [
+      {
+        "symbol": "Nd",
+        "name": "Rare earths",
+        "headline": "France plans strategic rare earth and critical metal reserves run by the Caisse des dépôts",
+        "text": "President Emmanuel Macron set out plans for strategic reserves and joint purchases of rare earths and critical metals for defence, automotive and aerospace at an Élysée meeting with about 15 industry chiefs, Euronews reported Nov 28. Price guarantees would give producers visibility, and companies that do not diversify supply risk losing public support. No tonnage or budget was given; the Élysée says the scheme has already generated nearly €7 billion of investment.",
+        "sources": [
+          {
+            "name": "Euronews, Nov 28, 2026",
+            "url": "https://www.euronews.com/2026/11/28/france-to-create-strategic-rare-earth-reserves-with-resilience-coming-at-a-cost"
+          }
+        ]
+      },
+      {
+        "symbol": "Nd",
+        "name": "Rare earths",
+        "headline": "Thailand to order a ban on mining chemical exports to Myanmar rare earth mines",
+        "text": "Prime Minister Anutin Charnvirakul said the Defence Ministry would issue the order Monday after arsenic above standard levels was found along the Kok, Sai and Ruak rivers, Reuters reported Nov 28. The mines in Shan State are a source of heavy rare earths.",
+        "sources": [
+          {
+            "name": "Reuters via The Star, Nov 28, 2026",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+          }
+        ]
+      },
+      {
+        "symbol": "Co",
+        "name": "Cobalt",
+        "headline": "Congo halts all cobalt exports from Monday with no end date",
+        "text": "Congo's regulator ARECOMS said all cobalt exports, industrial and artisanal, stop from Nov 30, citing weak demand, rising stocks and speculation, The Rio Times reported Nov 28. It will assess the measure around the end of March 2027. It replaces a quota system that capped exports at 96,600 tonnes a year for 2026 and 2027. Congo mines about three quarters of world cobalt.",
+        "sources": [
+          {
+            "name": "The Rio Times, Nov 28, 2026",
+            "url": "https://www.riotimesonline.com/dr-congo-suspends-cobalt-exports-30-november/"
+          }
+        ]
+      },
+      {
+        "symbol": "Li",
+        "name": "Lithium",
+        "headline": "Lithium carbonate at CNY 84,350 a tonne trades below converter cash cost",
+        "text": "The Nov 27 price sits under a CNY 84,601 cash cost for converting bought spodumene and is down 28.8% this year, per SMM data cited by Wisevoter. Spodumene fell to $1,105 a tonne. InfoLink's weekly survey put lithium carbonate at RMB 88,000, down 1.4%.",
+        "sources": [
+          {
+            "name": "Wisevoter via SMM, Nov 27, 2026",
+            "url": "https://wisevoter.com/world/2026/11/27/spodumene-lithium-carbonate-prices-fall-below-cost"
+          },
+          {
+            "name": "Solarbytes via InfoLink, Nov 27, 2026",
+            "url": "https://solarbytes.info/china-bytes/infolink-consulting-china-lithium-lfp-cell-storage-price-decline-november-2026-12844959"
+          }
+        ]
+      },
+      {
+        "symbol": "Cu",
+        "name": "Copper",
+        "headline": "Copper ends the week near $5.58 a pound on tight Asian supply",
+        "text": "Copper rebounded from a Wednesday low of $5.31 a pound to about $5.58, or $12,302 a tonne, up 0.66% on the week, Discovery Alert reported. Combined exchange stocks reached 1,105,660 tonnes, up 71% on the year, per Cochilco, while Codelco offered 2027 cathode premiums of $250 to $280 a tonne, down from $350.",
+        "sources": [
+          {
+            "name": "Discovery Alert, Nov 28, 2026",
+            "url": "https://discoveryalert.com/news/copper-price-asian-tightness-dollar-november-2026/"
+          }
+        ]
+      },
+      {
+        "symbol": "C",
+        "name": "Graphite",
+        "headline": "Molten Industries starts a graphite plant that runs on natural gas in Oakland",
+        "text": "The demonstration plant can make 300 tonnes of battery anode graphite a year from natural gas, with hydrogen as a by product and over 95% yield, the company said Nov 19. Samples are available from Dec 1.",
+        "sources": [
+          {
+            "name": "Batteries News via Business Wire, Nov 19, 2026",
+            "url": "https://batteriesnews.com/molten-industries-commissions-worlds-first-plant-to-produce-battery-grade-graphite-and-hydrogen-from-natural-gas/"
+          }
+        ]
+      }
+    ]
+  },
+  "innovation": [
+    {
+      "name": "Comparing ocean CO2 removal methods",
+      "org": "Yale University with Google and [C]Worthy, in Nature Communications",
+      "kind": "Academia and private",
+      "date": "Nov 24, 2026",
+      "text": "A single model framework compares alkalinity enhancement and direct ocean removal by place and season, helping buyers judge where tonnes count most.",
+      "url": "https://www.nature.com/articles/s41467-026-78856-4"
+    },
+    {
+      "name": "Light driven CO2 to carbon monoxide",
+      "org": "Rice University, in PNAS; licensed by Syzygy Plasmonics",
+      "kind": "Academia and private",
+      "date": "Nov 24, 2026",
+      "text": "Copper and cerium oxide catalyst with ruthenium sites made steady CO for 238 minutes without external heat; field performance not yet shown.",
+      "url": "https://wisevoter.com/world/us/2026/11/24/light-driven-carbon-dioxide-splitting-rice-university"
+    },
+    {
+      "name": "Battery graphite from natural gas",
+      "org": "Molten Industries",
+      "kind": "Private",
+      "date": "Nov 19, 2026",
+      "text": "Commissioned a 300 tonne a year demonstration plant in Oakland that splits methane into anode graphite and hydrogen.",
+      "url": "https://batteriesnews.com/molten-industries-commissions-worlds-first-plant-to-produce-battery-grade-graphite-and-hydrogen-from-natural-gas/"
+    },
+    {
+      "name": "Spain's largest green hydrogen plant",
+      "org": "bp and Iberdrola",
+      "kind": "Private",
+      "date": "Nov 27, 2026",
+      "text": "A 25 MW electrolyser now supplies the Castellón refinery with about 2,800 tonnes of hydrogen a year.",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+    },
+    {
+      "name": "First lunar fission reactor",
+      "org": "NASA with DOE",
+      "kind": "Academia and private",
+      "date": "Nov 28, 2026",
+      "text": "NASA seeks industry partners for a 20 kW Lunar Reactor-1, launch ready by 2030; proposals due Dec 21.",
+      "url": "https://neutronbytes.com/2026/11/28/nasa-seeks-partners-to-develop-1st-lunar-nuclear-reactor"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Minerals",
+      "what": "Congo's suspension of all cobalt exports takes effect, with a review after four months",
+      "where": "Democratic Republic of the Congo",
+      "url": "https://news.metal.com/newscontent/MURYNEJW44VQ25NCURQOJBKM633VG323DUSAYYI-drc-announces-suspension-of-cobalt-exports-again-from-november-30-to-reassess-the-ban-after-four-months"
+    },
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Power",
+      "what": "House Rules Committee meets on the Senate passed permitting bill, H.R. 2347; floor vote possible that week",
+      "where": "Washington, DC",
+      "url": "https://www.yahoo.com/news/politics/articles/house-eyes-vote-energy-permitting-223400989.html"
+    },
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Minerals",
+      "what": "Thailand's order banning exports of mining chemicals to Myanmar rare earth mines due",
+      "where": "Bangkok",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+    },
+    {
+      "date": "2026-12-02",
+      "when": "Dec 2 to 3, 2026",
+      "type": "Carbon",
+      "what": "CCS 2026 conference, Norwegian Petroleum Society",
+      "where": "Fornebu, Oslo",
+      "url": "https://netzerocompare.com/events/carbon-capture-and-storage-conference-ccs-2026"
+    },
+    {
+      "date": "2026-12-08",
+      "when": "About Dec 8, 2026",
+      "type": "Minerals",
+      "what": "US final antidumping determination on large graphite electrodes from China and India",
+      "where": "United States",
+      "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-policy-deadlines-reshape-us-graphite-supply-before-45220"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14 to 17, 2026",
+      "type": "Carbon",
+      "what": "European Parliament plenary vote planned on EU ETS reform",
+      "where": "Strasbourg",
+      "url": "https://www.energyconnects.com/news/utilities/2026/november/eu-carbon-reform-splits-top-parties-before-first-parliament-vote/"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14, 2026",
+      "type": "Carbon",
+      "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+      "where": "Common auction platform",
+      "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+    },
+    {
+      "date": "2026-12-15",
+      "when": "Dec 15, 2026",
+      "type": "Renewables",
+      "what": "California CEC and Department of Conservation geothermal workshop on the $18 million drilling program",
+      "where": "Online (Zoom)",
+      "url": "https://www.energy.ca.gov/news/2026-11/california-announces-nearly-20-million-available-unlock-new-geothermal-energy"
+    },
+    {
+      "date": "2027-01-10",
+      "when": "Jan 10, 2027",
+      "type": "Minerals",
+      "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+      "where": "China and United States",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "date": "2027-01-27",
+      "when": "Jan 27, 2027",
+      "type": "Minerals",
+      "what": "China's suspension of its gallium, germanium and antimony export ban to the US, and of stricter graphite reviews, ends unless extended",
+      "where": "China and United States",
+      "url": "https://www.ibtimes.com/china-extends-us-critical-mineral-export-suspension-3810139"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "Feb 1, 2027",
+      "type": "Carbon",
+      "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+      "where": "European Union",
+      "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+    },
+    {
+      "date": "2027-02-08",
+      "when": "Feb 8 to 11, 2027",
+      "type": "Minerals",
+      "what": "Mining Indaba",
+      "where": "Cape Town",
+      "url": "https://miningindaba.com/Register-your-interest"
+    },
+    {
+      "date": "2027-03-07",
+      "when": "Mar 7 to 10, 2027",
+      "type": "Minerals",
+      "what": "PDAC, the largest mineral exploration convention",
+      "where": "Toronto",
+      "url": "https://www.pdac.ca/convention"
+    },
+    {
+      "date": "2027-04-20",
+      "when": "Apr 20 to 22, 2027",
+      "type": "Renewables",
+      "what": "WindEurope Annual Event, onshore and offshore wind",
+      "where": "Copenhagen",
+      "url": "https://windeurope.org/annual2027/information/"
+    },
+    {
+      "date": "2027-05-18",
+      "when": "May 18 to 20, 2027",
+      "type": "Hydrogen",
+      "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+      "where": "Rotterdam",
+      "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+    },
+    {
+      "date": "2027-06-08",
+      "when": "Jun 8 to 10, 2027",
+      "type": "Renewables",
+      "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+      "where": "Munich",
+      "url": "https://www.intersolar.de/en/about"
+    },
+    {
+      "date": "2027-10-06",
+      "when": "Oct 6 to 7, 2027",
+      "type": "Carbon",
+      "what": "Wood Mackenzie CCUS Conference",
+      "where": "Houston",
+      "url": "https://www.woodmac.com/es/events/carbon-capture-utilization-storage-conference"
+    },
+    {
+      "date": "2027-11-08",
+      "when": "Nov 8 to 19, 2027",
+      "type": "Policy",
+      "what": "COP32 UN climate conference",
+      "where": "Addis Ababa",
+      "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+    }
+  ]
+}

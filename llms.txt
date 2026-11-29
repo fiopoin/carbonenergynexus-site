@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/): November 28, 2026. Can carbon storage cause earthquakes people feel? A University of Bristol study says two quakes felt across Edmonton this year were likely caused by CO2 injection at Shell's Quest project.
-- [Capital: CF Industries buys Mosaic's Louisiana ammonia plant for $600 million and will study CO2 capture there](https://carbonenergynexus.com/#money)
-- [Regulation: EU sets the CBAM timetable: certificate sales open Feb 1, 2027, first surrender due Sept 30](https://carbonenergynexus.com/#world)
-- [Water: Canadian lithium brine moves: E3 starts Phase 3 at Clearwater, Prairie Lithium pulls first brine](https://carbonenergynexus.com/#water)
-- [Projects: Spain funds 552 MWh of hybrid batteries and a German investor enters the Dutch battery market](https://carbonenergynexus.com/#storage)
-- [Markets: EU carbon recovers to €83.75 after its sharpest weekly drop in nine months](https://carbonenergynexus.com/#markets)
+- [House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/): November 29, 2026. $55 billion over 10 years: that is what new US data centers could pay for power lines under the Senate permitting bill, per Grid Strategies. The House Rules Committee takes it up Monday, with Clean Water Act changes for pipelines also in the text.
+- [Capital: Offshore wind money turns to ports: New York commits $228 million and the Philippines breaks ground on a ₱2.3 billion terminal](https://carbonenergynexus.com/#money)
+- [Water: Thailand moves to ban exports of mining chemicals to Myanmar's rare earth mines after arsenic found in border rivers](https://carbonenergynexus.com/#world)
+- [Projects: bp and Iberdrola start Spain's largest green hydrogen plant at the Castellón refinery](https://carbonenergynexus.com/#hydrogen)
+- [Markets: China lithium carbonate slips below the cost of making it from bought spodumene](https://carbonenergynexus.com/#markets)
+- [Markets: Data centers to drive a fifth of Southeast Asia's added power demand to 2030](https://carbonenergynexus.com/#load)
 
 ## Archive and feeds
 - [Past editions](https://carbonenergynexus.com/archive/)
@@ -20,6 +20,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [November 29, 2026: House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/archive/2026-11-29.html)
 - [November 28, 2026: Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/archive/2026-11-28.html)
 - [November 27, 2026: IEA raises its 2050 carbon removal need by 30% as operating capture capacity sits at 68 Mt a year](https://carbonenergynexus.com/archive/2026-11-27.html)
 - [November 26, 2026: Australia agrees to store Singapore's CO2 as Gorgon injected only 26% of its separated CO2 last year](https://carbonenergynexus.com/archive/2026-11-26.html)
