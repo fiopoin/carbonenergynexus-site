@@ -68,3 +68,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://carbonenergynexus.com/sitemap.xml
+Sitemap: https://carbonenergynexus.com/news-sitemap.xml

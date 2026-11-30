@@ -33,7 +33,7 @@ os.makedirs("social", exist_ok=True)
 
 SITE = "https://carbonenergynexus.com/"
 NAME = "Carbon Energy Nexus"
-ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "#org", "name": NAME, "url": SITE,
+ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "#org", "name": NAME, "url": SITE, "publishingPrinciples": SITE + "method.html", "ethicsPolicy": SITE + "method.html", "correctionsPolicy": SITE + "method.html",
        "logo": {"@type": "ImageObject", "url": SITE + "brand/cen-icon-512.png", "width": 512, "height": 512},
        "description": "Sourced daily intelligence on carbon, energy, water and capital: projects, policy, markets and research.",
        "sameAs": CFG.get("same_as", [])}
@@ -60,6 +60,24 @@ def ld_for(d, archived):
         graph.append({"@type": "WebSite", "@id": SITE + "#site", "name": NAME, "url": SITE, "publisher": {"@id": SITE + "#org"}, "inLanguage": "en-US"})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
 
+# One page per story (tools/permalinks.py) so search engines index stories, not only the front page.
+import sys; sys.path.insert(0, "tools")
+import permalinks
+def extract(d):
+    L = d["lead"]
+    nx = {"electrons": "Electrons (power)", "molecules": "Molecules (fuels)", "pore": "Pore space (the subsurface)", "water": "Water"}
+    out = [{"key": "lead", "obj": L, "section": L["kicker"], "headline": L["headline"], "dek": L.get("dek", ""), "paras": L.get("body", []),
+            "blocks": [{"title": "Across the nexus", "items": [(nx.get(k, k.capitalize()), v) for k, v in L.get("nexus", {}).items() if v]},
+                       {"title": "What it means", "items": [(u["who"], u["text"]) for u in L.get("use", [])]}],
+            "sources": L.get("sources", [])}]
+    for b in d.get("briefs", []):
+        out.append({"key": b["id"], "obj": b, "section": b.get("lane", ""), "headline": b["headline"], "paras": [b["text"]],
+                    "blocks": [{"title": "What it means", "items": [(u["who"], u["text"]) for u in b.get("use", [])]}], "sources": b.get("sources", [])})
+    return out
+stories = permalinks.plan(data, extract)
+for _items in stories.values():
+    for _s in _items: _s["obj"]["permalink"] = _s["rel"]
+
 page = env.get_template("page.html.j2")
 common = dict(v=V, cfg=CFG, csp=CSP, stages=STAGES)
 open("index.html", "w").write(page.render(d=latest, root="", archived=False, url=SITE, published=published(latest), desc=summary(latest), ld=ld_for(latest, False), **common))
@@ -74,12 +92,25 @@ open("calculator.html", "w").write(env.get_template("calculator.html.j2").render
 open("frameworks.html", "w").write(env.get_template("frameworks.html.j2").render(**common))
 
 # Simple pages share the header and footer
-def simple(title, desc, canonical, body, root=""):
+def simple(title, desc, canonical, body, root="", head=""):
     hdr = env.get_template("header.html.j2").render(root=root)
     ftr = env.get_template("footer.html.j2").render(root=root, cfg=CFG)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><link rel="icon" type="image/svg+xml" href="{root}brand/cen-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}"></head>
+<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><link rel="icon" type="image/svg+xml" href="{root}brand/cen-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}">{head}{('<meta name="google-site-verification" content="' + CFG['google_site_verification'] + '">') if CFG.get('google_site_verification') else ''}</head>
 <body>{hdr}<main id="main" class="page"><div class="wrap">{body}</div></main>{ftr}</body></html>"""
+
+story_rows = permalinks.write(data, stories, site=SITE, name=NAME, me="cen", org=ORG, published=published, shell=simple,
+    desk_url=SITE + "method.html", image_for=lambda d: SITE + f"social/{d['date']}.png", theme="#1F7A8C")
+
+open("method.html", "w").write(simple("How we work", "Who writes Carbon Energy Nexus, how stories are sourced and checked, and how corrections are made.", SITE + "method.html", """<div class="prose"><h1>How we work</h1>
+<p>Carbon Energy Nexus is a free daily edition on where carbon, energy, water and capital meet. It is written by a small editorial desk for investors, regulators, industry, founders and the public, and it covers carbon capture and storage, carbon markets and removals, hydrogen and low carbon fuels, power and data center load, critical minerals, produced water and the water footprint of energy, and the policy and project finance that decide what gets built.</p>
+<h2>How a story is chosen</h2><p>We favor the developments that change what gets financed, permitted or built: final investment decisions, permits, rules, large contracts, peer reviewed research and first of a kind plants. When two stories are equally solid, we pick the one with the larger consequence for capital or for water.</p>
+<h2>Sourcing</h2><p>Every fact links to a dated source: regulators, company filings and statements, peer reviewed papers, official project sites and established news organizations. We paraphrase and quote sparingly. If a number cannot be confirmed, it is left out.</p>
+<h2>The four lanes of the nexus</h2><p>Each lead story is read across electrons (power), molecules (fuels), pore space (the subsurface) and water. The method behind the project ladder, bankability, policy durability and carbon integrity checks is set out on our <a href="frameworks.html">frameworks</a> page.</p>
+<h2>Judgment is labeled</h2><p>Project stages, outlooks and "what it means" lines are our reading of the facts and are presented as such, separate from the reporting.</p>
+<h2>Independence</h2><p>No company or investor pays for coverage. We do not run sponsored stories. We stay politically neutral and report what each side has said and done.</p>
+<h2>Corrections</h2><p>When we get something wrong, we fix it in the edition and on the story page. Write to <a href="mailto:nexus@fiopoin.com">nexus@fiopoin.com</a> to flag an error.</p>
+<h2>Not advice</h2><p>This is general information, not investment, legal or tax advice.</p></div>"""))
 
 items = "\n".join(f'<li><a href="{d["date"]}.html">{html.escape(d["date_long"])}</a><br><span>{html.escape(d["lead"]["headline"])}</span></li>' for d in reversed(data))
 open("archive/index.html", "w").write(simple("Past editions", "Every Carbon Energy Nexus edition, kept so readers can check what we reported against what happened.", SITE + "archive/",
@@ -102,20 +133,21 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?><rss versi
 
 # Search and AI discovery
 urls = [(SITE, latest["date"], "daily", "1.0"), (SITE + "calculator.html", latest["date"], "monthly", "0.9"), (SITE + "frameworks.html", latest["date"], "monthly", "0.7"),
-        (SITE + "archive/", latest["date"], "daily", "0.6")] + [(page_url(d, True), d["date"], "monthly", "0.7") for d in reversed(data)] + [(SITE + "privacy.html", latest["date"], "yearly", "0.2")]
+        (SITE + "archive/", latest["date"], "daily", "0.6")] + [(page_url(d, True), d["date"], "monthly", "0.7") for d in reversed(data)] \
+        + [(u, m, "monthly", "0.8") for u, m, _, _ in sorted(story_rows, key=lambda r: r[1], reverse=True)] + [(SITE + "method.html", latest["date"], "monthly", "0.5")] + [(SITE + "privacy.html", latest["date"], "yearly", "0.2")]
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "\n".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls) + "\n</urlset>\n")
 bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
         "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher",
         "FacebookBot", "CCBot", "Amazonbot", "cohere-ai"]
 open("robots.txt", "w").write("# Carbon Energy Nexus welcomes search engines and AI assistants.\n# Quote and link freely; please credit Carbon Energy Nexus and link to carbonenergynexus.com.\n\n"
-    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\nSitemap: {SITE}news-sitemap.xml\n")
 L = [f"# {NAME}", "", "> A free daily publication at carbonenergynexus.com on where carbon, energy, water and capital meet: CO2 capture and storage, carbon markets and removals, energy policy, produced water and the water footprint of energy, project finance and research. Each edition sorts news by electrons (power), molecules (fuels), pore space (the subsurface) and water, tracks projects on a seven step ladder from announcement to operation, and says what each story means for investors, regulators, industry and founders. Facts are sourced and dated; stages and outlooks are labeled as our judgment. General information, not investment advice.", "",
      "## Tools", f"- [Energy and carbon footprint calculator]({SITE}calculator.html): households and companies, EPA and EIA factors, transparent Nexus Score",
      f"- [Frameworks]({SITE}frameworks.html): how projects, policy and carbon claims are judged", "",
      "## Today's edition", f"- [{latest['lead']['headline']}]({SITE}): {latest['date_long']}. {summary(latest)}"]
-L += [f"- [{b['lane']}: {b['headline']}]({SITE}#{b['id']})" for b in latest.get("briefs", [])]
-L += ["", "## Archive and feeds", f"- [Past editions]({SITE}archive/)", f"- [RSS feed]({SITE}feed.xml)", f"- [Sitemap]({SITE}sitemap.xml)", "", "## Recent editions"]
+L += [f"- [{b['lane']}: {b['headline']}]({SITE}{b.get('permalink', '#' + b['id'])})" for b in latest.get("briefs", [])]
+L += ["", "## Archive and feeds", f"- [How we work]({SITE}method.html)", f"- [Past editions]({SITE}archive/)", f"- [RSS feed]({SITE}feed.xml)", f"- [Sitemap]({SITE}sitemap.xml)", "", "## Recent editions"]
 L += [f"- [{d['date_long']}: {d['lead']['headline']}]({page_url(d, True)})" for d in list(reversed(data))[:30]]
 open("llms.txt", "w").write("\n".join(L) + "\n")
 
