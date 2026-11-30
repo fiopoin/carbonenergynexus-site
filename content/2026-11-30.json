@@ -1,0 +1,782 @@
+{
+  "date": "2026-11-30",
+  "date_long": "November 30, 2026",
+  "edition": 13,
+  "lead": {
+    "kicker": "Critical minerals",
+    "headline": "Congo's halt on all cobalt exports starts today, with no set date to restart",
+    "dek": "The regulator's notice covers industrial and artisanal cobalt and gives quota holders no exemption. Cobalt futures jumped about a third after the announcement, while Kolwezi residents take a mine to court over polluted water and air.",
+    "body": [
+      "Congo stops all cobalt exports from Monday, Nov. 30, under ARECOMS Notice No. 2026/004 dated Nov. 23, which puts into effect a Nov. 9 decision of the strategic minerals regulator, Skillings reported. The halt covers industrial, semi industrial, small scale and artisanal output and lasts until ARECOMS publishes a decision lifting it. A review is due about four months in, around the end of March 2027, but the review does not by itself restart exports. Holders of 2026 and 2027 quotas have no acquired right to them, and volumes not shipped before the stop are not reallocated. The Rio Times said the halt replaces quotas that capped exports at 96,600 tonnes a year, and that the regulator cited weak demand, rising stocks and speculation. Congo mines about three quarters of the world's cobalt.",
+      "Prices moved before the halt took effect. LME cobalt futures reached $43,855 a tonne, The Northern Miner reported Nov. 26, with its headline putting the jump at 33%. Fastmarkets data showed cobalt hydroxide had nearly halved from its April peak before the announcement, Briefs Finance said, and shares of Chinese cobalt producers Ganzhou Teng Yuan and Nanjing Hanrui rose more than 11% in one session. This is Congo's second suspension in under two years: the first, in February 2025, gave way to quotas eight months later. CRU analyst Thomas Matthews said the open question is how quickly other supply responds.",
+      "The water side sits in Kolwezi. Twenty seven residents are suing the Zijin owned COMMUS copper and cobalt mine and the government, seeking $1.3 million for health costs and $5 million to restore the environment, NPR reported Nov. 24; the case began Nov. 3 and Zijin did not respond to requests for comment. Studies published in June by RAID, Afrewatch and Source International found elevated copper, cobalt, manganese and arsenic in rivers, lakes and wells around Kolwezi and Fungurume, an average pH of 3.4 in the Kelangile River, and a community well near a COMMUS tailings site 100 times more acidic than recommended."
+    ],
+    "nexus": {
+      "electrons": "Nickel rich EV and some storage batteries use cobalt cathodes; LFP storage cells use none, so grid storage buyers are less exposed than EV makers.",
+      "molecules": "Cobalt also goes into turbine superalloys and some refinery catalysts. Those buyers face the same supply squeeze as battery makers.",
+      "pore": "No direct link to CO2 storage. The policy pattern matters: a resource state using an export halt to set price, as China does with rare earths.",
+      "water": "Kolwezi plaintiffs seek $5 million for environmental restoration, and June studies found acidic, metal laden rivers and wells near mines and tailings."
+    },
+    "use": [
+      {
+        "who": "Investors",
+        "text": "Price the halt as open ended. The end March review does not restart exports by itself."
+      },
+      {
+        "who": "Regulators",
+        "text": "Export halts by producer states are spreading. Map which supply chains depend on one country."
+      },
+      {
+        "who": "Industry",
+        "text": "Check cobalt inventory and contracts now; unshipped quota volumes will not be reallocated."
+      },
+      {
+        "who": "Founders",
+        "text": "Recycling, cobalt free chemistries and mine water treatment all gain buyers from this."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Skillings, Nov 26, 2026",
+        "url": "https://www.skillings.net/congos-cobalt-export-halt-starts-monday/"
+      },
+      {
+        "name": "The Rio Times, Nov 28, 2026",
+        "url": "https://www.riotimesonline.com/dr-congo-suspends-cobalt-exports-30-november/"
+      },
+      {
+        "name": "The Northern Miner, Nov 26, 2026",
+        "url": "https://northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316"
+      },
+      {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://www.briefs.co/news/congo-slaps-cobalt-export-ban-from-month-end-sparking-price/"
+      },
+      {
+        "name": "NPR via KPBS, Nov 24, 2026",
+        "url": "https://www.kpbs.org/news/international/2026/11/24/bleeding-birth-defects-congo-residents-sue-over-alleged-mining-pollution"
+      },
+      {
+        "name": "RAID, Jun 4, 2026",
+        "url": "https://raid-uk.org/news-drc-cobalt-industrial-mining-pollution-scientific-evidence/"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "label": "Congo cobalt exports",
+      "value": "Halted",
+      "note": "From Nov 30; review around end March",
+      "source": {
+        "name": "Skillings, Nov 26, 2026",
+        "url": "https://www.skillings.net/congos-cobalt-export-halt-starts-monday/"
+      }
+    },
+    {
+      "label": "LME cobalt futures",
+      "value": "$43,855/t",
+      "note": "Up about 33% after ban news",
+      "source": {
+        "name": "The Northern Miner, Nov 26, 2026",
+        "url": "https://northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316"
+      }
+    },
+    {
+      "label": "EU carbon, Dec 2026",
+      "value": "€81.26/t",
+      "note": "Down 7.8% in week, sharpest in 9 months",
+      "source": {
+        "name": "CBAM.news, Nov 24, 2026",
+        "url": "https://cbam.news/eu-carbon-allowances-fall-7-8-putting-fourth-quarter-cbam-price-in-focus/"
+      }
+    },
+    {
+      "label": "Uranium long term price",
+      "value": "$99/lb",
+      "note": "TradeTech, Nov 17, series record",
+      "source": {
+        "name": "Discovery Alert, Nov 29, 2026",
+        "url": "https://discoveryalert.com/analysis/uranium-market-outlook-term-price-november-2026/"
+      }
+    },
+    {
+      "label": "PJM data center cost risk",
+      "value": "$5B to $10B",
+      "note": "Market monitor; auction Dec 9 to 15",
+      "source": {
+        "name": "Utility Dive, Nov 19, 2026",
+        "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+      }
+    },
+    {
+      "label": "China pause on US mineral bans",
+      "value": "To Jan 27",
+      "note": "Gallium, germanium, antimony, graphite",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/3C2IIURHWKUKCCSNKNPEEUTFZL4A7G4AKEH4FWQ-china-suspends-export-controls-on-certain-dual-use-items-to-us-from-nov-28-2026-to-jan-27-2027"
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "id": "money",
+      "lane": "Capital",
+      "headline": "Uranium term price reaches a record $99 a pound while miner shares sit far below their highs",
+      "text": "TradeTech's long term uranium price hit $99 a pound on Nov 17, a nominal record for the series, with spot at $90.02 on Nov 20 and $89.39 on Nov 28 per Yellowcake Analytics, Discovery Alert reported Nov 29. Equities lag: as of Oct 30 the URA fund was about 46% below its 52 week high and Cameco about 43% below. The Sprott Physical Uranium Trust traded 16.08% below its net asset value on Nov 29. Korea Hydro and Nuclear Power is tendering for 13.2 million pounds for 2028 to 2037 delivery with its price floor and ceiling removed, and UxC counts about 589 million pounds contracted over five years against about 815 million consumed.",
+      "use": [
+        {
+          "who": "Nuclear investors",
+          "text": "The gap between term prices and share prices is the trade to watch. Track utility tenders."
+        },
+        {
+          "who": "Utilities",
+          "text": "Uncovered needs to 2045 are large. Earlier contracting has cost less this year."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Discovery Alert, Nov 29, 2026",
+          "url": "https://discoveryalert.com/analysis/uranium-market-outlook-term-price-november-2026/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "lane": "Regulation",
+      "headline": "China extends its pause on mineral export bans to the US for two months, to Jan 27",
+      "text": "China's Ministry of Commerce said on Nov 24 it will keep suspended, from Nov 28 to Jan 27, 2027, its ban in principle on exports to the US of gallium, germanium, antimony and superhard materials, and its stricter reviews of graphite exports, SMM reported. The earlier suspension was due to end Nov 27. VOA reported the US-China trade truce expires Jan 10, 2027, and that Washington announced new tariffs on Nov 25 on major trading partners over excess capacity, with China facing 20%. Other Chinese export controls remain in place.",
+      "use": [
+        {
+          "who": "Semiconductor and battery buyers",
+          "text": "Two months is short. Build stock or second sources before late January."
+        },
+        {
+          "who": "Policy teams",
+          "text": "Two deadlines now run close together: Jan 10 for the truce and Jan 27 for these items."
+        }
+      ],
+      "sources": [
+        {
+          "name": "SMM, Nov 24, 2026",
+          "url": "https://news.metal.com/newscontent/3C2IIURHWKUKCCSNKNPEEUTFZL4A7G4AKEH4FWQ-china-suspends-export-controls-on-certain-dual-use-items-to-us-from-nov-28-2026-to-jan-27-2027"
+        },
+        {
+          "name": "VOA, Nov 26, 2026",
+          "url": "https://www.voanews.com/a/china-extends-suspension-period-for-its-ban-on-export-of-critical-minerals-to-us-20261126/8228334.html"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "lane": "Water",
+      "headline": "Nevada data centers could use 4 billion gallons of water a year by 2036, a state research institute estimates",
+      "text": "A Desert Research Institute report estimates data centers in Nevada, the driest US state, could directly use 13,000 acre feet, about 4 billion gallons, of water a year by 2036, with indirect use adding 22,000 acre feet, Planetizen reported Nov 24 citing Facilities Dive. Nevada already has more than three dozen data centers, which used 22% of state generating capacity in 2024; the report estimates they could use the equivalent of 100% of 2024 generation by 2036. It says direct water demand will depend on cooling technology.",
+      "use": [
+        {
+          "who": "Data center developers",
+          "text": "Indirect water from power plants outweighs cooling in this estimate. Ask utilities for both numbers."
+        },
+        {
+          "who": "Water regulators",
+          "text": "Cooling choices drive direct demand. Tie approvals to cooling technology."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Planetizen via Facilities Dive, Nov 24, 2026",
+          "url": "https://www.planetizen.com/news/2026/11/138935-data-centers-may-drain-4-billion-gallons-water-annually-uss-driest-state"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "lane": "Markets",
+      "headline": "Consumer advocates take the fight over PJM's data center driven capacity auction to FERC",
+      "text": "Ratepayer advocates asked PJM's board to postpone the base capacity auction for 2029/30, set for Dec 9 to 15, until data center loads are removed from its forecast, Utility Dive reported Nov 19. They cite a Nov 12 market monitor report that forecast data center load could add $5 billion to $10 billion for PJM's 67 million consumers, and that data center demand has already raised capacity costs by $29.4 billion. PJM board chair Paula Conboy said Nov 25 that only FERC can delay the auction, and on Nov 27 advocates from five states asked FERC for an immediate postponement and a response by Dec 7, Energy News Beat reported.",
+      "use": [
+        {
+          "who": "Power investors",
+          "text": "A delay would shift capacity revenue timing. Watch FERC before Dec 7."
+        },
+        {
+          "who": "Large load developers",
+          "text": "Speculative interconnection requests are under scrutiny. Firm up yours."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Utility Dive, Nov 19, 2026",
+          "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+        },
+        {
+          "name": "Energy News Beat, Nov 29, 2026",
+          "url": "https://energynewsbeat.co/energy-policy/cheap-gas-pricey-heat-and-a-grid-fight-that-landed-at-ferc-here-is-what-thanksgiving-weeks-energy-policy-means-for-you/"
+        }
+      ]
+    },
+    {
+      "id": "carbon",
+      "lane": "Markets",
+      "headline": "EU carbon posts its sharpest weekly drop in nine months as ETS reform stalls",
+      "text": "The December 2026 EU allowance fell 7.8% in the week to €81.26 a tonne, touching €80.03, its lowest since late July, CBAM.news reported Nov 24; a 6.38% one day fall did most of the damage. Carbon Risk said the Parliament industry committee failed to agree a stance on the post 2030 ETS review. On Nov 24 the Parliament did approve raising the Market Stability Reserve cancellation threshold to 700 million allowances from 400 million, 403 votes to 78, EU Perspectives reported. Poland, Hungary, Slovakia and the Czech Republic asked the Commission on Nov 23 to delay ETS2, Euronews said, while eight other countries urged it to stay on track.",
+      "use": [
+        {
+          "who": "Compliance buyers",
+          "text": "The Dec 14 auction is the year's last. Lower prices may be a hedging window."
+        },
+        {
+          "who": "Importers",
+          "text": "The final Q4 CBAM certificate price is due in early January. Budget off current EUA levels."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBAM.news, Nov 24, 2026",
+          "url": "https://cbam.news/eu-carbon-allowances-fall-7-8-putting-fourth-quarter-cbam-price-in-focus/"
+        },
+        {
+          "name": "Carbon Risk, Nov 23, 2026",
+          "url": "https://www.carbonrisk.world/carbon-isnt-spared-as-dollar-wrecking-ball-wreaks-havoc/"
+        },
+        {
+          "name": "EU Perspectives, Nov 24, 2026",
+          "url": "https://euperspectives.eu/2026/11/eu-carbon-market-reserve-reform-ets-allowances/"
+        },
+        {
+          "name": "Euronews, Nov 24, 2026",
+          "url": "https://www.euronews.com/2026/11/24/visegrad-leaders-demand-delay-to-ets2-piling-pressure-on-eus-carbon-market"
+        }
+      ]
+    }
+  ],
+  "tracker": [
+    {
+      "name": "Northern Lights Phase II",
+      "where": "Norway",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+      },
+      "url": "https://norlights.com/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Porthos",
+      "where": "Netherlands",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+      "source": {
+        "name": "Porthos, Nov 19, 2026",
+        "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+      },
+      "url": "https://www.porthosco2.nl/en/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Pathways CCS",
+      "where": "Alberta, Canada",
+      "type": "Capture, pipeline, storage",
+      "stage": 3,
+      "last": "Definitive agreements targeted for about Nov 15 still not announced; Alberta now pays capture grants during construction, Nov 20",
+      "source": {
+        "name": "Canadian Press via BNN Bloomberg, Nov 20, 2026",
+        "url": "https://bnnbloomberg.ca/business/politics/2026/11/20/alberta-tweaks-carbon-capture-incentive-program-to-allow-grants-during-construction"
+      },
+      "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Havstjerne",
+      "where": "Norwegian North Sea",
+      "type": "Storage",
+      "stage": 3,
+      "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+      "source": {
+        "name": "World Oil",
+        "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+      },
+      "url": "https://harbourenergy.com/operations/ccs/norway",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Cape Station",
+      "where": "Beaver County, Utah",
+      "type": "Enhanced geothermal power",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "First 33 MW GeoBlock operating since Sept 30; a 105 MW Longroad transmission deal on Nov 18 lifts contracted firm transmission to 505 MW from 2028",
+      "url": "https://fervoenergy.com/",
+      "source": {
+        "name": "Fervo Energy, Nov 18, 2026",
+        "url": "https://fervoenergy.com/fervo-energy-and-longroad-energy-execute-105-megawatt-long-term-transmission-service-agreement-expanding-transmission-at-cape-station/"
+      }
+    },
+    {
+      "name": "Project Obsidian",
+      "where": "Central Oregon",
+      "type": "Superhot geothermal power",
+      "sector": "Geothermal",
+      "stage": 4,
+      "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+      "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "source": {
+        "name": "Bend Bulletin, Nov 17, 2026",
+        "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+      }
+    },
+    {
+      "name": "Tampere e-methane plant",
+      "where": "Tampere, Finland",
+      "type": "E-methane from renewable hydrogen and biogenic CO2",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+      "url": "https://ren-gas.com/",
+      "source": {
+        "name": "Hydrogen Central, Nov 21, 2026",
+        "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+      }
+    },
+    {
+      "name": "Long Mott Generating Station",
+      "where": "Seadrift, Texas",
+      "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; House Rules meets Nov 30 on the Senate permitting bill, which would drop mandatory NRC hearings",
+      "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+      "source": {
+        "name": "Energy News Beat, Nov 29, 2026",
+        "url": "https://energynewsbeat.co/energy-policy/cheap-gas-pricey-heat-and-a-grid-fight-that-landed-at-ferc-here-is-what-thanksgiving-weeks-energy-policy-means-for-you/"
+      }
+    },
+    {
+      "name": "Niron Magnetics Dothan complex",
+      "where": "Dothan, Alabama",
+      "type": "Rare earth free iron nitride permanent magnets",
+      "sector": "Minerals",
+      "stage": 1,
+      "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+      "url": "https://nironmagnetics.com/",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+      }
+    },
+    {
+      "name": "Acorn CCS",
+      "where": "North east Scotland",
+      "type": "CO2 transport and storage",
+      "sector": "Carbon storage",
+      "stage": 2,
+      "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+      "url": "https://theacornproject.uk/",
+      "source": {
+        "name": "Carbon Herald, Nov 23, 2026",
+        "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+      }
+    },
+    {
+      "name": "Quest CCS",
+      "where": "Near Edmonton, Alberta",
+      "type": "Capture from hydrogen production and saline aquifer storage",
+      "sector": "Carbon storage",
+      "stage": 7,
+      "last": "More than 10 Mt stored since 2015; Bristol study links felt ML 4.0 and 4.2 quakes in April and May 2026 to injection (coverage Nov 27)",
+      "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+      "source": {
+        "name": "Int. J. Greenhouse Gas Control, Oct 2026",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002288"
+      }
+    },
+    {
+      "name": "Clearwater lithium brine",
+      "where": "Near Olds, Alberta",
+      "type": "Direct lithium extraction from Leduc brine",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Demonstration moved to Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review phase (Nov 27)",
+      "url": "https://www.e3lithium.ca/",
+      "source": {
+        "name": "Wisevoter via Mining Weekly, Nov 27, 2026",
+        "url": "https://wisevoter.com/world/ca/ab/2026/11/27/e3-lithium-clearwater-brine-project-phase-3"
+      }
+    },
+    {
+      "name": "Castellón green hydrogen plant",
+      "where": "Castellón, Spain",
+      "type": "25 MW electrolyser for refinery hydrogen",
+      "sector": "Hydrogen",
+      "stage": 7,
+      "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "name": "Thomas Matthews",
+      "role": "Analyst, CRU Group",
+      "text": "Said the key question after Congo's ban is how quickly alternative cobalt supply can respond.",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://www.briefs.co/news/congo-slaps-cobalt-export-ban-from-month-end-sparking-price/"
+      }
+    },
+    {
+      "name": "Jeffrey Shields",
+      "role": "Spokesman, PJM Interconnection",
+      "text": "Said postponing the capacity auction so close to its start could destabilize the market.",
+      "source": {
+        "name": "Utility Dive, Nov 19, 2026",
+        "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+      }
+    },
+    {
+      "name": "Salan Brang",
+      "role": "Co-author, Center for Kachin Studies report",
+      "text": "Said heavy rare earths from Myanmar's Kachin and Shan states are essential to global supply chains.",
+      "source": {
+        "name": "Network Media Group, Nov 30, 2026",
+        "url": "https://www.nmg-news.net/2026/11/30/40040"
+      }
+    }
+  ],
+  "research": [
+    {
+      "title": "Myanmar heavy rare earth supply chains",
+      "by": "Center for Kachin Studies",
+      "date": "Nov 30, 2026",
+      "text": "Traces Kachin dysprosium and terbium through Chinese processors toward EV and wind turbine makers; says ties do not prove every product contains Myanmar material.",
+      "url": "https://ckskachin.com/wp-content/uploads/2026/11/Myanmar_Heavy_Rare_Earth_Supply_Chains_Final.pdf"
+    },
+    {
+      "title": "Data center water and power demand in Nevada",
+      "by": "Desert Research Institute, reported by Planetizen",
+      "date": "Nov 24, 2026",
+      "text": "Estimates 13,000 acre feet of direct water use a year by 2036, plus 22,000 acre feet indirect.",
+      "url": "https://www.planetizen.com/news/2026/11/138935-data-centers-may-drain-4-billion-gallons-water-annually-uss-driest-state"
+    },
+    {
+      "title": "Hydrogen derivatives enable cost effective carbon neutrality in China",
+      "by": "Chen, Guo, Yang, Li and McElroy, Huazhong University of Science and Technology, Harvard and Shandong University, in Nature",
+      "date": "Nov 5, 2026",
+      "text": "Finds hydrogen and derivatives cut China's transition cost by $10.7 trillion versus electrification alone.",
+      "url": "https://www.nature.com/articles/s41586-026-11351-4"
+    }
+  ],
+  "calendar": [],
+  "calendar_sources": [],
+  "social": {
+    "kicker": "Morning: the nexus",
+    "headline": "Congo halts all cobalt exports from today",
+    "points": [
+      "Covers mines large and artisanal",
+      "96,600 t quota system set aside",
+      "Review near end of March 2027"
+    ],
+    "watch": "Whether cobalt futures hold their 33% jump.",
+    "caption": "Kinshasa, Nov 30: Congo, which mines about three quarters of the world's cobalt, stops all cobalt exports today with no set restart date. In Kolwezi, residents are suing a mine over polluted water and air.\n\nRead the nexus angle at carbonenergynexus.com\n\n#Cobalt #CriticalMinerals #Batteries #Congo #Water"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: the money",
+      "headline": "Uranium term price hits a record $99 a pound",
+      "points": [
+        "Spot near $90 a pound",
+        "Cameco 43% below its high",
+        "Korea tender: 13.2M lb"
+      ],
+      "watch": "Whether utility tenders lift term prices further.",
+      "caption": "Utilities locking in uranium for the 2030s are paying a record $99 a pound on term contracts, even as miner shares trade far below their highs.\n\nFull brief: carbonenergynexus.com\n\n#Uranium #Nuclear #Commodities #Energy"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "headline": "China extends pause on mineral export bans to US",
+      "points": [
+        "New US tariff on China: 20%",
+        "Gallium, germanium, antimony",
+        "Pause runs to Jan 27"
+      ],
+      "watch": "Whether talks in December extend both deadlines.",
+      "caption": "Two months of relief or two months to prepare? China has extended its pause on banning gallium, germanium and antimony exports to the US until Jan 27, with stricter graphite reviews also on hold.\n\nToday's edition: carbonenergynexus.com\n\n#CriticalMinerals #China #Trade #Semiconductors #Graphite"
+    }
+  },
+  "minerals": {
+    "intro": "Congo's cobalt halt begins, a new report traces Myanmar's heavy rare earths, Thailand's mining chemical ban is due, China extends its mineral export pause, Indonesia signals a smaller nickel quota and uranium term prices set a record.",
+    "items": [
+      {
+        "symbol": "Dy",
+        "name": "Rare earths",
+        "headline": "Report traces Myanmar's heavy rare earths toward EV and wind turbine supply chains",
+        "text": "A Center for Kachin Studies report released Nov 30 says dysprosium and terbium mined in Kachin State reach EV and wind turbine makers through Chinese processors, Network Media Group reported. Citing ISP-Myanmar, it says Myanmar exported over $4 billion of rare earths to China from 2017 to 2024. It notes commercial ties do not prove every product contains Myanmar material, and magnet maker JL MAG denies sourcing heavy rare earths from Myanmar.",
+        "sources": [
+          {
+            "name": "Network Media Group, Nov 30, 2026",
+            "url": "https://www.nmg-news.net/2026/11/30/40040"
+          }
+        ]
+      },
+      {
+        "symbol": "Nd",
+        "name": "Rare earths",
+        "headline": "Thailand's ban on mining chemical exports to Myanmar's rare earth mines is due today",
+        "text": "Prime Minister Anutin Charnvirakul said the Defence Ministry would issue the order on Monday, Nov 30, after August tests found arsenic above standard levels along the Kok, Sai and Ruak rivers, Reuters reported. Myanmar has asked for more evidence; joint sampling at 12 sites is expected to start between December and January. Lynas shares, meanwhile, rose about 7% on Nov 26 with no new announcement, Discovery Alert said.",
+        "sources": [
+          {
+            "name": "Reuters via The Star, Nov 28, 2026",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+          },
+          {
+            "name": "Discovery Alert, Nov 26, 2026",
+            "url": "https://discoveryalert.com/analysis/lynas-rare-earths-share-price-rebound-november-2026/"
+          }
+        ]
+      },
+      {
+        "symbol": "Co",
+        "name": "Cobalt",
+        "headline": "Congo's open ended cobalt export halt takes effect",
+        "text": "ARECOMS's halt covers all cobalt, industrial and artisanal, from Nov 30 until it is lifted by a new decision; the review around end March 2027 does not restart exports by itself, Skillings reported. LME cobalt futures reached $43,855 a tonne after the announcement.",
+        "sources": [
+          {
+            "name": "Skillings, Nov 26, 2026",
+            "url": "https://www.skillings.net/congos-cobalt-export-halt-starts-monday/"
+          },
+          {
+            "name": "The Northern Miner, Nov 26, 2026",
+            "url": "https://northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316"
+          }
+        ]
+      },
+      {
+        "symbol": "§",
+        "name": "Minerals policy",
+        "headline": "China keeps its US export bans on gallium, germanium and antimony suspended to Jan 27",
+        "text": "The Commerce Ministry extended the suspension, and the hold on stricter graphite reviews, from Nov 28 to Jan 27, 2027, SMM reported Nov 24. Other controls stay in place.",
+        "sources": [
+          {
+            "name": "SMM, Nov 24, 2026",
+            "url": "https://news.metal.com/newscontent/3C2IIURHWKUKCCSNKNPEEUTFZL4A7G4AKEH4FWQ-china-suspends-export-controls-on-certain-dual-use-items-to-us-from-nov-28-2026-to-jan-27-2027"
+          },
+          {
+            "name": "VOA, Nov 26, 2026",
+            "url": "https://www.voanews.com/a/china-extends-suspension-period-for-its-ban-on-export-of-critical-minerals-to-us-20261126/8228334.html"
+          }
+        ]
+      },
+      {
+        "symbol": "Ni",
+        "name": "Nickel",
+        "headline": "Indonesia signals a 2027 nickel ore quota below this year's level",
+        "text": "Miners applied for more than 500 million wet tonnes for 2027, but the minerals director general said the quota will fall below the revised 2026 level of roughly 290 to 300 million tonnes, Discovery Alert reported Nov 24. LME nickel hit $16,525 a tonne on Nov 18 before easing to about $15,400 to $15,500.",
+        "sources": [
+          {
+            "name": "Discovery Alert, Nov 24, 2026",
+            "url": "https://discoveryalert.com/analysis/nickel-price-outlook-indonesia-2027-quota-november-2026/"
+          }
+        ]
+      },
+      {
+        "symbol": "U",
+        "name": "Uranium",
+        "headline": "Long term uranium reaches $99 a pound",
+        "text": "TradeTech's long term price hit a series record of $99 a pound on Nov 17 while spot held near $90, Discovery Alert reported Nov 29. Korea Hydro and Nuclear Power is tendering for 13.2 million pounds for 2028 to 2037.",
+        "sources": [
+          {
+            "name": "Discovery Alert, Nov 29, 2026",
+            "url": "https://discoveryalert.com/analysis/uranium-market-outlook-term-price-november-2026/"
+          }
+        ]
+      }
+    ]
+  },
+  "innovation": [
+    {
+      "name": "MOF that captures CO2 from humid gas",
+      "org": "Oregon State University, in Angewandte Chemie",
+      "kind": "Academia",
+      "date": "Nov 17, 2026",
+      "text": "A redox active framework called BVR-X captured CO2 from a humid stream with only 4% CO2 and held up over dozens of cycles in lab tests; a patent is filed.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261116023405.htm"
+    },
+    {
+      "name": "Hydrogen derivatives in China's net zero path",
+      "org": "Huazhong University of Science and Technology and Harvard, in Nature",
+      "kind": "Academia",
+      "date": "Nov 5, 2026",
+      "text": "A 29 province model finds adding hydrogen and its derivatives cuts China's transition cost by $10.7 trillion versus electrification alone.",
+      "url": "https://www.nature.com/articles/s41586-026-11351-4"
+    },
+    {
+      "name": "Subsea geothermal well at an active volcano",
+      "org": "Endurance Energy",
+      "kind": "Private",
+      "date": "Nov 28, 2026",
+      "text": "The startup reports its Adélie unit made net power at Axial Seamount off Oregon, peaking at 16.5 kW; figures are the company's own. It plans a 2 MW unit and a first project in Tonga.",
+      "url": "https://earth.com/science/nearly-a-mile-under-the-pacific-off-oregon-a-startup-turned-the-heat-of-an-undersea-volcano-into-electricity"
+    },
+    {
+      "name": "Battery style direct air capture",
+      "org": "University of Delaware, in Nature Energy; licensed to Versogen",
+      "kind": "Academia and private",
+      "date": "Oct 27, 2026",
+      "text": "A nickel hydroxide electrode captures CO2 at room temperature with about half the energy of conventional systems; a RepAir pilot ran over 5,000 hours.",
+      "url": "https://www.eurekalert.org/news-releases/1149452"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Minerals",
+      "what": "Congo's suspension of all cobalt exports takes effect, with a review after four months",
+      "where": "Democratic Republic of the Congo",
+      "url": "https://news.metal.com/newscontent/MURYNEJW44VQ25NCURQOJBKM633VG323DUSAYYI-drc-announces-suspension-of-cobalt-exports-again-from-november-30-to-reassess-the-ban-after-four-months"
+    },
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Power",
+      "what": "House Rules Committee meets on the Senate passed permitting bill, H.R. 2347; floor vote possible that week",
+      "where": "Washington, DC",
+      "url": "https://www.yahoo.com/news/politics/articles/house-eyes-vote-energy-permitting-223400989.html"
+    },
+    {
+      "date": "2026-11-30",
+      "when": "Nov 30, 2026",
+      "type": "Minerals",
+      "what": "Thailand's order banning exports of mining chemicals to Myanmar rare earth mines due",
+      "where": "Bangkok",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining-on-monday"
+    },
+    {
+      "date": "2026-12-02",
+      "when": "Dec 2 to 3, 2026",
+      "type": "Carbon",
+      "what": "CCS 2026 conference, Norwegian Petroleum Society",
+      "where": "Fornebu, Oslo",
+      "url": "https://netzerocompare.com/events/carbon-capture-and-storage-conference-ccs-2026"
+    },
+    {
+      "date": "2026-12-08",
+      "when": "About Dec 8, 2026",
+      "type": "Minerals",
+      "what": "US final antidumping determination on large graphite electrodes from China and India",
+      "where": "United States",
+      "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-policy-deadlines-reshape-us-graphite-supply-before-45220"
+    },
+    {
+      "date": "2026-12-09",
+      "when": "Dec 9 to 15, 2026",
+      "type": "Power",
+      "what": "PJM base capacity auction for 2029/30, unless FERC grants consumer advocates' request to delay",
+      "where": "PJM region, United States",
+      "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14, 2026",
+      "type": "Carbon",
+      "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+      "where": "Common auction platform",
+      "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+    },
+    {
+      "date": "2026-12-15",
+      "when": "Dec 15, 2026",
+      "type": "Renewables",
+      "what": "California CEC and Department of Conservation geothermal workshop on the $18 million drilling program",
+      "where": "Online (Zoom)",
+      "url": "https://www.energy.ca.gov/news/2026-11/california-announces-nearly-20-million-available-unlock-new-geothermal-energy"
+    },
+    {
+      "date": "2027-01-10",
+      "when": "Jan 10, 2027",
+      "type": "Minerals",
+      "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+      "where": "China and United States",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "date": "2027-01-27",
+      "when": "Jan 27, 2027",
+      "type": "Minerals",
+      "what": "China's suspension of its gallium, germanium and antimony export ban to the US, and of stricter graphite reviews, ends unless extended",
+      "where": "China and United States",
+      "url": "https://www.ibtimes.com/china-extends-us-critical-mineral-export-suspension-3810139"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "Feb 1, 2027",
+      "type": "Carbon",
+      "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+      "where": "European Union",
+      "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+    },
+    {
+      "date": "2027-02-08",
+      "when": "Feb 8 to 11, 2027",
+      "type": "Minerals",
+      "what": "Mining Indaba",
+      "where": "Cape Town",
+      "url": "https://miningindaba.com/Register-your-interest"
+    },
+    {
+      "date": "2027-03-07",
+      "when": "Mar 7 to 10, 2027",
+      "type": "Minerals",
+      "what": "PDAC, the largest mineral exploration convention",
+      "where": "Toronto",
+      "url": "https://www.pdac.ca/convention"
+    },
+    {
+      "date": "2027-04-20",
+      "when": "Apr 20 to 22, 2027",
+      "type": "Renewables",
+      "what": "WindEurope Annual Event, onshore and offshore wind",
+      "where": "Copenhagen",
+      "url": "https://windeurope.org/annual2027/information/"
+    },
+    {
+      "date": "2027-05-18",
+      "when": "May 18 to 20, 2027",
+      "type": "Hydrogen",
+      "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+      "where": "Rotterdam",
+      "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+    },
+    {
+      "date": "2027-06-08",
+      "when": "Jun 8 to 10, 2027",
+      "type": "Renewables",
+      "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+      "where": "Munich",
+      "url": "https://www.intersolar.de/en/about"
+    },
+    {
+      "date": "2027-10-06",
+      "when": "Oct 6 to 7, 2027",
+      "type": "Carbon",
+      "what": "Wood Mackenzie CCUS Conference",
+      "where": "Houston",
+      "url": "https://www.woodmac.com/es/events/carbon-capture-utilization-storage-conference"
+    },
+    {
+      "date": "2027-11-08",
+      "when": "Nov 8 to 19, 2027",
+      "type": "Policy",
+      "what": "COP32 UN climate conference",
+      "where": "Addis Ababa",
+      "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+    }
+  ]
+}

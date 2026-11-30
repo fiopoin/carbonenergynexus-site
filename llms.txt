@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/): November 29, 2026. $55 billion over 10 years: that is what new US data centers could pay for power lines under the Senate permitting bill, per Grid Strategies. The House Rules Committee takes it up Monday, with Clean Water Act changes for pipelines also in the text.
-- [Capital: Offshore wind money turns to ports: New York commits $228 million and the Philippines breaks ground on a ₱2.3 billion terminal](https://carbonenergynexus.com/news/2026-11-29/offshore-wind-money-turns-to-ports-new-york-commits-228-million-and-the.html)
-- [Water: Thailand moves to ban exports of mining chemicals to Myanmar's rare earth mines after arsenic found in border rivers](https://carbonenergynexus.com/news/2026-11-29/thailand-moves-to-ban-exports-of-mining-chemicals-to-myanmar-s-rare.html)
-- [Projects: bp and Iberdrola start Spain's largest green hydrogen plant at the Castellón refinery](https://carbonenergynexus.com/news/2026-11-29/bp-and-iberdrola-start-spain-s-largest-green-hydrogen-plant-at-the.html)
-- [Markets: China lithium carbonate slips below the cost of making it from bought spodumene](https://carbonenergynexus.com/news/2026-11-29/china-lithium-carbonate-slips-below-the-cost-of-making-it-from-bought.html)
-- [Markets: Data centers to drive a fifth of Southeast Asia's added power demand to 2030](https://carbonenergynexus.com/news/2026-11-29/data-centers-to-drive-a-fifth-of-southeast-asia-s-added-power-demand-to.html)
+- [Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/): November 30, 2026. Kinshasa, Nov 30: Congo, which mines about three quarters of the world's cobalt, stops all cobalt exports today with no set restart date. In Kolwezi, residents are suing a mine over polluted water and air.
+- [Capital: Uranium term price reaches a record $99 a pound while miner shares sit far below their highs](https://carbonenergynexus.com/news/2026-11-30/uranium-term-price-reaches-a-record-99-a-pound-while-miner-shares-sit.html)
+- [Regulation: China extends its pause on mineral export bans to the US for two months, to Jan 27](https://carbonenergynexus.com/news/2026-11-30/china-extends-its-pause-on-mineral-export-bans-to-the-us-for-two-months.html)
+- [Water: Nevada data centers could use 4 billion gallons of water a year by 2036, a state research institute estimates](https://carbonenergynexus.com/news/2026-11-30/nevada-data-centers-could-use-4-billion-gallons-of-water-a-year-by-2036.html)
+- [Markets: Consumer advocates take the fight over PJM's data center driven capacity auction to FERC](https://carbonenergynexus.com/news/2026-11-30/consumer-advocates-take-the-fight-over-pjm-s-data-center-driven.html)
+- [Markets: EU carbon posts its sharpest weekly drop in nine months as ETS reform stalls](https://carbonenergynexus.com/news/2026-11-30/eu-carbon-posts-its-sharpest-weekly-drop-in-nine-months-as-ets-reform.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [November 30, 2026: Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/archive/2026-11-30.html)
 - [November 29, 2026: House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/archive/2026-11-29.html)
 - [November 28, 2026: Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/archive/2026-11-28.html)
 - [November 27, 2026: IEA raises its 2050 carbon removal need by 30% as operating capture capacity sits at 68 Mt a year](https://carbonenergynexus.com/archive/2026-11-27.html)
