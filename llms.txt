@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/): November 30, 2026. Kinshasa, Nov 30: Congo, which mines about three quarters of the world's cobalt, stops all cobalt exports today with no set restart date. In Kolwezi, residents are suing a mine over polluted water and air.
-- [Capital: Uranium term price reaches a record $99 a pound while miner shares sit far below their highs](https://carbonenergynexus.com/news/2026-11-30/uranium-term-price-reaches-a-record-99-a-pound-while-miner-shares-sit.html)
-- [Regulation: China extends its pause on mineral export bans to the US for two months, to Jan 27](https://carbonenergynexus.com/news/2026-11-30/china-extends-its-pause-on-mineral-export-bans-to-the-us-for-two-months.html)
-- [Water: Nevada data centers could use 4 billion gallons of water a year by 2036, a state research institute estimates](https://carbonenergynexus.com/news/2026-11-30/nevada-data-centers-could-use-4-billion-gallons-of-water-a-year-by-2036.html)
-- [Markets: Consumer advocates take the fight over PJM's data center driven capacity auction to FERC](https://carbonenergynexus.com/news/2026-11-30/consumer-advocates-take-the-fight-over-pjm-s-data-center-driven.html)
-- [Markets: EU carbon posts its sharpest weekly drop in nine months as ETS reform stalls](https://carbonenergynexus.com/news/2026-11-30/eu-carbon-posts-its-sharpest-weekly-drop-in-nine-months-as-ets-reform.html)
+- [House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water](https://carbonenergynexus.com/): December 1, 2026. 62 to 33: that was the Senate vote on the permitting overhaul the House takes up this week. It sets review deadlines, speeds big power lines and narrows state water reviews of pipelines.
+- [Capital: Mexico's largest solar and storage project reaches financial close with about $990 million of bank debt](https://carbonenergynexus.com/news/2026-12-01/mexico-s-largest-solar-and-storage-project-reaches-financial-close-with.html)
+- [Markets: Copper heads for its worst month in 15 years as warehouse stocks swell and the AI trade cools](https://carbonenergynexus.com/news/2026-12-01/copper-heads-for-its-worst-month-in-15-years-as-warehouse-stocks-swell.html)
+- [Markets: Eight consumer advocates file at FERC to delay PJM's auction as a study finds data centers shift grid costs to households](https://carbonenergynexus.com/news/2026-12-01/eight-consumer-advocates-file-at-ferc-to-delay-pjm-s-auction-as-a-study.html)
+- [Projects: US utility battery fleet grows 49% in a year to 55.7 GW, EIA data show](https://carbonenergynexus.com/news/2026-12-01/us-utility-battery-fleet-grows-49-percent-in-a-year-to-55-7-gw-eia-data.html)
+- [Markets: EU carbon recovers to €85.25 at auction as an analysis says wind and solar avoid 65 times more CO2 than capture](https://carbonenergynexus.com/news/2026-12-01/eu-carbon-recovers-to-85-25-at-auction-as-an-analysis-says-wind-and.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 1, 2026: House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water](https://carbonenergynexus.com/archive/2026-12-01.html)
 - [November 30, 2026: Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/archive/2026-11-30.html)
 - [November 29, 2026: House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/archive/2026-11-29.html)
 - [November 28, 2026: Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/archive/2026-11-28.html)

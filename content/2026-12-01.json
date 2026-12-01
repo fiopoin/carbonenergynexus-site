@@ -1,0 +1,770 @@
+{
+  "date": "2026-12-01",
+  "date_long": "December 1, 2026",
+  "edition": 14,
+  "lead": {
+    "kicker": "Permitting",
+    "headline": "House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water",
+    "dek": "The Rules Committee cleared the bill on Nov 30, and floor voting could start as soon as Tuesday. It sets federal review deadlines, a 150 day window to sue, backstop siting for big power lines and tighter limits on state water quality reviews.",
+    "body": [
+      "The House is expected to vote this week on the Bipartisan American Affordability and Jobs Act, the permitting bill the Senate passed 62 to 33 on Nov 19, Reuters reported Nov 30. The Rules Committee advanced it on Nov 30, RTO Insider said, leaving a floor vote and a presidential signature. Reuters said floor voting could start as soon as Tuesday and needs a simple majority, and that it is unclear whether Republicans who lost elections this month will attend. The American Public Power Association and NRECA wrote to Speaker Mike Johnson and Minority Leader Hakeem Jeffries urging passage before the 119th Congress ends. Jeffries says the bill is under review; Rep. Pramila Jayapal opposes it, and Reps. Jared Huffman, Mike Levin and Sean Casten want changes.",
+      "The bill sets deadlines across federal reviews, with a two year target for major reviews against an average of more than four years now, per the White House Council of Economic Advisers. Legal challenges would generally have to be filed within 150 days, against six years under current law, and courts would send flawed reviews back without voiding permits, the Bipartisan Policy Center and C2ES summaries say. FERC would get backstop siting authority for lines of 230 kV or more after a state has had a year to act, and large data centers would bear more of the transmission costs tied to their demand. Permits in effect on or after Nov 6, 2026 could not be revoked except in six cases. The CEA estimates household bills fall about $178 to $251 a year; Resources for the Future estimates $350 billion in savings through 2050.",
+      "Water is where the fight is sharpest. Under the BPC summary, state reviews under Clean Water Act Section 401 would be limited to listed water quality sections, exclude indirect effects such as climate emissions, and run no longer than a year; for interstate gas pipelines and bulk transmission lines, states could look only at direct point source discharges, within nine months. Environmental groups including LCV, Sierra Club and NRDC back the transmission and clean energy parts but object to faster fossil development and weaker protections, Reuters said, and the National Congress of American Indians objects that approvals are put ahead of sacred sites and tribal consultation."
+    ],
+    "nexus": {
+      "electrons": "FERC backstop siting for lines of 230 kV or more, cost allocation tied to reliability and cheaper power, and data centers paying more of the grid costs they cause.",
+      "molecules": "Repairs, added compression and capacity upgrades on pipelines in existing corridors skip NEPA review, and state water reviews of interstate gas lines are capped at nine months.",
+      "pore": "Geothermal gets 60 day decisions after environmental review, annual lease sales and no federal drilling permit where the government owns under half the subsurface, per BPC.",
+      "water": "Section 401 reviews would be limited to direct water quality effects, capped at one year, and at nine months for interstate pipelines and power lines."
+    },
+    "use": [
+      {
+        "who": "Investors",
+        "text": "Permit certainty and a 150 day challenge window cut litigation risk. Watch the floor vote count."
+      },
+      {
+        "who": "Regulators",
+        "text": "State water agencies would face hard clocks on 401 reviews. Plan staffing now."
+      },
+      {
+        "who": "Industry",
+        "text": "Line and pipeline upgrades in existing corridors would skip NEPA. Queue those projects."
+      },
+      {
+        "who": "Founders",
+        "text": "Geothermal leasing and faster decisions open subsurface plays on mixed ownership land."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Reuters via BOE Report, Nov 30, 2026",
+        "url": "https://boereport.com/2026/11/30/what-to-know-about-the-energy-permitting-overhaul-bill-before-us-congress-2"
+      },
+      {
+        "name": "RTO Insider, Nov 30, 2026",
+        "url": "https://www.rtoinsider.com/152437-baaja-bill-up-for-a-vote-on-house-floor/"
+      },
+      {
+        "name": "American Public Power Association, Nov 30, 2026",
+        "url": "https://www.publicpower.org/periodical/article/house-scheduled-vote-permitting-bill-week"
+      },
+      {
+        "name": "Bipartisan Policy Center, updated Nov 20, 2026",
+        "url": "https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/"
+      },
+      {
+        "name": "C2ES, updated Nov 30, 2026",
+        "url": "https://www.c2es.org/document/comprehensive-summary-of-the-bipartisan-american-affordability-and-jobs-act/"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "label": "Senate permitting vote",
+      "value": "62 to 33",
+      "note": "House floor vote expected this week",
+      "source": {
+        "name": "Reuters via BOE Report, Nov 30, 2026",
+        "url": "https://boereport.com/2026/11/30/what-to-know-about-the-energy-permitting-overhaul-bill-before-us-congress-2"
+      }
+    },
+    {
+      "label": "EU carbon auction",
+      "value": "€85.25/t",
+      "note": "3.489M spot permits sold Nov 30",
+      "source": {
+        "name": "Reuters via TradingView, Nov 30, 2026",
+        "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_APNBO0WH9:0-european-union-auctions-3-489-mln-spot-carbon-permits-at-85-25-eur-t/"
+      }
+    },
+    {
+      "label": "LME copper",
+      "value": "$12,122/t",
+      "note": "Down over 14% in November",
+      "source": {
+        "name": "Reuters via Kitco, Nov 30, 2026",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh"
+      }
+    },
+    {
+      "label": "US utility batteries",
+      "value": "55.7 GW",
+      "note": "18.2 GW added in 12 months to Sept",
+      "source": {
+        "name": "ESS News, Nov 30, 2026",
+        "url": "https://www.ess-news.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/"
+      }
+    },
+    {
+      "label": "China refined cobalt",
+      "value": "¥350,000/t",
+      "note": "Ex works, as Congo halt takes effect",
+      "source": {
+        "name": "SMM, Dec 1, 2026",
+        "url": "https://news.metal.com/newscontent/NHHPTWNTXRKYSEYK3I3ZB3XSYUQM4NK7YEWMNIQ-smm-cobalt-lithium-morning-meeting-summary-lithium-ore-under-pressure-cobalt-prices-surging-nickel-salts-weak-new-energy-demand-still-diverging"
+      }
+    },
+    {
+      "label": "PJM auction challenge",
+      "value": "8 advocates",
+      "note": "FERC complaint; auction Dec 9 to 15",
+      "source": {
+        "name": "Daily Energy Insider, Nov 30, 2026",
+        "url": "https://dailyenergyinsider.com/data-centers/54595-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns/"
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "id": "money",
+      "lane": "Capital",
+      "headline": "Mexico's largest solar and storage project reaches financial close with about $990 million of bank debt",
+      "text": "Copenhagen Infrastructure Partners reached financial close on La Alegria Solar in Campeche: 864 MWdc of solar with a 313 MW, 1,501 MWh battery, ESS News reported Nov 30. Debt of about $990 million comes from BNP Paribas, JPMorgan Chase Bank, Natixis CIB, Santander and Scotiabank, with equity from CIP's Growth Markets Fund II and an expected co-investment from Profuturo. Construction is under way, with operation expected in 2028. With sister project La Esperanza, which closed in August, the cluster totals 1.3 GWdc of solar, 2,315 MWh of storage and about $1.5 billion of investment, both under long term contracts with CFE Calificados.",
+      "use": [
+        {
+          "who": "Infrastructure lenders",
+          "text": "Five global banks backed a storage heavy deal in Mexico. Pricing comps just got better."
+        },
+        {
+          "who": "Developers",
+          "text": "Priority project status from Mexico's energy ministry helped. Seek it early."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ESS News, Nov 30, 2026",
+          "url": "https://www.ess-news.com/2026/11/30/mexicos-largest-battery-storage-project-reaches-financial-close-with-co-located-solar/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "lane": "Markets",
+      "headline": "Copper heads for its worst month in 15 years as warehouse stocks swell and the AI trade cools",
+      "text": "Benchmark copper fell 1% to $12,122 a tonne on Nov 30, about 18% below September's record of $14,875 and down more than 14% in November, Reuters reported. LME registered stocks rose to 346,175 tonnes, the highest since June and up 35% since mid October, with New Orleans warehouses up 60%. Reuters cited weaker expectations for data center demand, an AI linked share sell off and a strong dollar; Ecofin, citing Trading Economics, put the monthly drop at 16% and noted weak Chinese industrial demand. Goldman Sachs had forecast $14,700 by end 2026 in October.",
+      "use": [
+        {
+          "who": "Grid and data center buyers",
+          "text": "Cable and transformer input costs eased in November. Lock in where you can."
+        },
+        {
+          "who": "Copper producers",
+          "text": "Congo and Zambia budgets lean on copper. Watch royalties and project timing."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Kitco, Nov 30, 2026",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh"
+        },
+        {
+          "name": "Ecofin Agency, Dec 1, 2026",
+          "url": "https://www.ecofinagency.com/news-industry/0112-61326-copper-prices-fall-16-in-november-headed-for-their-worst-monthly-performance-in-15-years"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "lane": "Markets",
+      "headline": "Eight consumer advocates file at FERC to delay PJM's auction as a study finds data centers shift grid costs to households",
+      "text": "Advocates from Ohio, Maryland, Pennsylvania, Delaware, Illinois, New Jersey and West Virginia filed a FERC complaint dated Nov 27 asking that PJM's 2029/30 capacity auction, set for Dec 9 to 15, wait until data center load is removed from its forecast, Daily Energy Insider and Reuters reported Nov 30. PJM board chair Paula Conboy said a late delay would disrupt markets and harm reliability, and that the price cap keeps consumer costs from rising above current levels. Separately, a Nov 9 Nature Energy study by Cornell's Cheng Feng and Fengqi You found households and institutions were allocated a median 47% of transmission upgrade costs despite small shares of new peak load.",
+      "use": [
+        {
+          "who": "Power investors",
+          "text": "A FERC ruling before Dec 9 decides capacity revenue timing. Track the docket."
+        },
+        {
+          "who": "Data center developers",
+          "text": "Cost allocation is shifting toward large loads. Price that into site choice."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Energy Insider, Nov 30, 2026",
+          "url": "https://dailyenergyinsider.com/data-centers/54595-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns/"
+        },
+        {
+          "name": "Reuters via KELO, Nov 30, 2026",
+          "url": "https://kelo.com/2026/11/30/consumer-advocates-ask-us-to-delay-pjm-capacity-auction-over-data-center-demand/"
+        },
+        {
+          "name": "CASRAI on Nature Energy, Nov 30, 2026",
+          "url": "https://casrai.org/news/nature-energy-data-centres-energy-burdens-wholesale-price-regressive-grid-cost-2026"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "lane": "Projects",
+      "headline": "US utility battery fleet grows 49% in a year to 55.7 GW, EIA data show",
+      "text": "Utility scale battery capacity rose 18,207 MW in the 12 months to Sept 30, to 55.7 GW, according to EIA's Nov 24 Electric Power Monthly, ESS News reported Nov 30. Texas, with about 19.1 GW, and California, with about 16.4 GW, hold about 64% of the total. Utility solar added 27,638 MW and wind 10,014 MW, while gas added 5,772 MW and coal fell 2,703 MW. Developers plan 24,322 MW more storage by end September 2027, which would bring the fleet to about 80 GW; those dates are plans, not commitments.",
+      "use": [
+        {
+          "who": "Storage investors",
+          "text": "Growth is shifting beyond Texas and California. Look at the planned 24 GW by state."
+        },
+        {
+          "who": "Grid operators",
+          "text": "Batteries now rival gas additions several times over. Update reliability models."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ESS News, Nov 30, 2026",
+          "url": "https://www.ess-news.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/"
+        }
+      ]
+    },
+    {
+      "id": "carbon",
+      "lane": "Markets",
+      "headline": "EU carbon recovers to €85.25 at auction as an analysis says wind and solar avoid 65 times more CO2 than capture",
+      "text": "The EU sold 3.489 million spot allowances at €85.25 a tonne on Nov 30, Reuters reported, above the €81.26 close of a week earlier. A Climate Analytics study released during COP31 estimates wind and solar avoided 4.3 billion tonnes of CO2 in 2025, against about 62 million tonnes a year of theoretical CCS capacity, The Energy Mix reported Nov 30; it compares capacity, not captured volumes. COP31 ended Nov 22 without adopting a proposed 2.5 gigatonne a year capture target for 2035. The London Register counts a record 43.6 million tonnes stored underground in 2024, about a third of it at Petrobras's Santos Basin pre-salt fields.",
+      "use": [
+        {
+          "who": "Compliance buyers",
+          "text": "Prices bounced into the year's last auctions. The Dec 14 sale closes 2026."
+        },
+        {
+          "who": "CCS developers",
+          "text": "Critics now frame CCS against renewables. Report stored tonnes, not capacity."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via TradingView, Nov 30, 2026",
+          "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_APNBO0WH9:0-european-union-auctions-3-489-mln-spot-carbon-permits-at-85-25-eur-t/"
+        },
+        {
+          "name": "The Energy Mix, Nov 30, 2026",
+          "url": "https://theenergymix.com/wind-and-solar-avoid-65x-more-co2than-carbon-capture-new-analysis-finds"
+        },
+        {
+          "name": "chemeurope.com, Oct 27, 2026",
+          "url": "https://www.chemeurope.com/en/news/1190176/global-underground-co-storage-hits-record-43-6-million-tonnes-as-london-register-expands-reach.html"
+        }
+      ]
+    }
+  ],
+  "tracker": [
+    {
+      "name": "Northern Lights Phase II",
+      "where": "Norway",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+      },
+      "url": "https://norlights.com/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Porthos",
+      "where": "Netherlands",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+      "source": {
+        "name": "Porthos, Nov 19, 2026",
+        "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+      },
+      "url": "https://www.porthosco2.nl/en/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Pathways CCS",
+      "where": "Alberta, Canada",
+      "type": "Capture, pipeline, storage",
+      "stage": 3,
+      "last": "Definitive agreements targeted for about Nov 15 still not announced; Alberta now pays capture grants during construction, Nov 20",
+      "source": {
+        "name": "Canadian Press via BNN Bloomberg, Nov 20, 2026",
+        "url": "https://bnnbloomberg.ca/business/politics/2026/11/20/alberta-tweaks-carbon-capture-incentive-program-to-allow-grants-during-construction"
+      },
+      "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Havstjerne",
+      "where": "Norwegian North Sea",
+      "type": "Storage",
+      "stage": 3,
+      "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+      "source": {
+        "name": "World Oil",
+        "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+      },
+      "url": "https://harbourenergy.com/operations/ccs/norway",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Cape Station",
+      "where": "Beaver County, Utah",
+      "type": "Enhanced geothermal power",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "First 33 MW GeoBlock operating since Sept 30; a 105 MW Longroad transmission deal on Nov 18 lifts contracted firm transmission to 505 MW from 2028",
+      "url": "https://fervoenergy.com/",
+      "source": {
+        "name": "Fervo Energy, Nov 18, 2026",
+        "url": "https://fervoenergy.com/fervo-energy-and-longroad-energy-execute-105-megawatt-long-term-transmission-service-agreement-expanding-transmission-at-cape-station/"
+      }
+    },
+    {
+      "name": "Project Obsidian",
+      "where": "Central Oregon",
+      "type": "Superhot geothermal power",
+      "sector": "Geothermal",
+      "stage": 4,
+      "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+      "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "source": {
+        "name": "Bend Bulletin, Nov 17, 2026",
+        "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+      }
+    },
+    {
+      "name": "Tampere e-methane plant",
+      "where": "Tampere, Finland",
+      "type": "E-methane from renewable hydrogen and biogenic CO2",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+      "url": "https://ren-gas.com/",
+      "source": {
+        "name": "Hydrogen Central, Nov 21, 2026",
+        "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+      }
+    },
+    {
+      "name": "Long Mott Generating Station",
+      "where": "Seadrift, Texas",
+      "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the Senate permitting bill, which would drop mandatory NRC hearings when no one asks for one, cleared House Rules Nov 30 with a floor vote expected this week",
+      "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+      "source": {
+        "name": "RTO Insider, Nov 30, 2026",
+        "url": "https://www.rtoinsider.com/152437-baaja-bill-up-for-a-vote-on-house-floor/"
+      }
+    },
+    {
+      "name": "Niron Magnetics Dothan complex",
+      "where": "Dothan, Alabama",
+      "type": "Rare earth free iron nitride permanent magnets",
+      "sector": "Minerals",
+      "stage": 1,
+      "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+      "url": "https://nironmagnetics.com/",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+      }
+    },
+    {
+      "name": "Acorn CCS",
+      "where": "North east Scotland",
+      "type": "CO2 transport and storage",
+      "sector": "Carbon storage",
+      "stage": 2,
+      "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+      "url": "https://theacornproject.uk/",
+      "source": {
+        "name": "Carbon Herald, Nov 23, 2026",
+        "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+      }
+    },
+    {
+      "name": "Quest CCS",
+      "where": "Near Edmonton, Alberta",
+      "type": "Capture from hydrogen production and saline aquifer storage",
+      "sector": "Carbon storage",
+      "stage": 7,
+      "last": "More than 10 Mt stored since 2015; Bristol study links felt ML 4.0 and 4.2 quakes in April and May 2026 to injection (coverage Nov 27)",
+      "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+      "source": {
+        "name": "Int. J. Greenhouse Gas Control, Oct 2026",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1750583626002288"
+      }
+    },
+    {
+      "name": "Clearwater lithium brine",
+      "where": "Near Olds, Alberta",
+      "type": "Direct lithium extraction from Leduc brine",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Demonstration moved to Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review phase (Nov 27)",
+      "url": "https://www.e3lithium.ca/",
+      "source": {
+        "name": "Wisevoter via Mining Weekly, Nov 27, 2026",
+        "url": "https://wisevoter.com/world/ca/ab/2026/11/27/e3-lithium-clearwater-brine-project-phase-3"
+      }
+    },
+    {
+      "name": "Castellón green hydrogen plant",
+      "where": "Castellón, Spain",
+      "type": "25 MW electrolyser for refinery hydrogen",
+      "sector": "Hydrogen",
+      "stage": 7,
+      "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "name": "Paula Conboy",
+      "role": "Board chair, PJM Interconnection",
+      "text": "Said delaying the capacity auction this late would disrupt markets and that cutting capacity would harm reliability.",
+      "source": {
+        "name": "Daily Energy Insider, Nov 30, 2026",
+        "url": "https://dailyenergyinsider.com/data-centers/54595-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns/"
+      }
+    },
+    {
+      "name": "Maureen Willis",
+      "role": "Ohio Consumers' Counsel",
+      "text": "Said data centers should pay for the costs they create on the grid.",
+      "source": {
+        "name": "Daily Energy Insider, Nov 30, 2026",
+        "url": "https://dailyenergyinsider.com/data-centers/54595-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns/"
+      }
+    },
+    {
+      "name": "Olivia Waterton",
+      "role": "Climate policy analyst, Climate Analytics",
+      "text": "Said carbon capture is a minor player in cutting emissions today and is likely to stay one.",
+      "source": {
+        "name": "The Energy Mix, Nov 30, 2026",
+        "url": "https://theenergymix.com/wind-and-solar-avoid-65x-more-co2than-carbon-capture-new-analysis-finds"
+      }
+    }
+  ],
+  "research": [
+    {
+      "title": "Data centres, energy burdens and wholesale prices",
+      "by": "Cheng Feng and Fengqi You, Cornell University, in Nature Energy",
+      "date": "Nov 9, 2026",
+      "text": "Finds data centers lifted wholesale prices over 10% in exposed hubs and that households got a median 47% of transmission upgrade costs.",
+      "url": "https://casrai.org/news/nature-energy-data-centres-energy-burdens-wholesale-price-regressive-grid-cost-2026"
+    },
+    {
+      "title": "Wind and solar versus carbon capture",
+      "by": "Climate Analytics",
+      "date": "Nov 20, 2026",
+      "text": "Estimates 4.3 Gt of CO2 avoided by wind and solar in 2025 against 62 Mt a year of theoretical CCS capacity.",
+      "url": "https://theenergymix.com/wind-and-solar-avoid-65x-more-co2than-carbon-capture-new-analysis-finds"
+    },
+    {
+      "title": "London Register of Subsurface CO2 Storage, 2026 annual report",
+      "by": "Imperial College London",
+      "date": "Oct 27, 2026",
+      "text": "Counts a record 43.6 Mt stored in 2024 across 70 projects in 17 countries, and revises earlier totals down.",
+      "url": "https://www.chemeurope.com/en/news/1190176/global-underground-co-storage-hits-record-43-6-million-tonnes-as-london-register-expands-reach.html"
+    }
+  ],
+  "calendar": [],
+  "calendar_sources": [],
+  "social": {
+    "kicker": "Morning: the nexus",
+    "headline": "House set to vote on permitting overhaul",
+    "points": [
+      "Senate passed it 62 to 33",
+      "150 days to sue, not six years",
+      "State water reviews capped"
+    ],
+    "watch": "Whether the floor vote holds this week.",
+    "caption": "62 to 33: that was the Senate vote on the permitting overhaul the House takes up this week. It sets review deadlines, speeds big power lines and narrows state water reviews of pipelines.\n\nWhy it matters for capital and water: carbonenergynexus.com\n\n#Permitting #Transmission #CleanWaterAct #Energy #Pipelines"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: the money",
+      "headline": "Mexico's biggest solar and storage project funded",
+      "points": [
+        "$990M of debt from five banks",
+        "313 MW, 1,501 MWh battery",
+        "Operation expected in 2028"
+      ],
+      "watch": "Whether more storage deals close in Mexico.",
+      "caption": "How do you finance Mexico's largest solar and storage cluster? With about $990 million of bank debt for La Alegria Solar in Campeche, which pairs 864 MWdc of solar with a 1,501 MWh battery.\n\nTrack the project at carbonenergynexus.com\n\n#EnergyStorage #Solar #Mexico #ProjectFinance"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "headline": "Copper heads for its worst month in 15 years",
+      "points": [
+        "Down over 14% in November",
+        "18% below September record",
+        "LME stocks highest since June"
+      ],
+      "watch": "Whether China demand steadies in December.",
+      "caption": "Copper rode the data center boom to a record in September, but November undid much of it as warehouse stocks swelled.\n\nMore at carbonenergynexus.com\n\n#Copper #Metals #Commodities #DataCenters"
+    }
+  },
+  "minerals": {
+    "intro": "A US buyer signs for Brazilian rare earths, a magnet recycler picks a German site, copper has its worst month in 15 years, Chinese cobalt prices jump as Congo's halt begins, lithium carbonate hits a 2026 low and an Indonesian nickel stake closes.",
+    "items": [
+      {
+        "symbol": "Nd",
+        "name": "Rare earths",
+        "headline": "Phoenix Tailings signs five year deal for rare earths from Brazil's Araxá project",
+        "text": "US refiner Phoenix Tailings agreed a binding offtake with ASX listed St George Mining for at least 1,625 tonnes a year of rare earth oxides from 2029, with an option to double, including neodymium, praseodymium, dysprosium and terbium, The Rio Times reported Dec 1 citing St George's ASX release. Prices follow market indices with a floor. Araxá is not yet a mine and its economic studies are unfinished.",
+        "sources": [
+          {
+            "name": "The Rio Times, Dec 1, 2026",
+            "url": "https://www.riotimesonline.com/us-firm-signs-brazil-rare-earths-supply-deal-araxa/"
+          }
+        ]
+      },
+      {
+        "symbol": "Dy",
+        "name": "Rare earths",
+        "headline": "Cyclic Materials reserves land in Germany for a 25,000 tonne magnet recycling plant",
+        "text": "The Canadian recycler signed a land reservation agreement in Schkopau for its first European plant, sized for 25,000 tonnes a year of end of life products containing rare earth magnets, from e-motors to hard drives, SMM reported Dec 1.",
+        "sources": [
+          {
+            "name": "SMM, Dec 1, 2026",
+            "url": "https://news.metal.com/newscontent/SE7WS6KCCMG7VMQ5J66YPAX3HJNY7SDC6FRRSCY-cyclic-materials-plans-rare-earth-magnet-recycling-facility-in-germany-with-25000-tonne-capacity"
+          }
+        ]
+      },
+      {
+        "symbol": "Cu",
+        "name": "Copper",
+        "headline": "Copper heads for its worst month in 15 years",
+        "text": "LME copper was $12,122 a tonne on Nov 30, down more than 14% in November and about 18% below September's record, as registered stocks reached 346,175 tonnes, Reuters reported.",
+        "sources": [
+          {
+            "name": "Reuters via Kitco, Nov 30, 2026",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh"
+          },
+          {
+            "name": "Ecofin Agency, Dec 1, 2026",
+            "url": "https://www.ecofinagency.com/news-industry/0112-61326-copper-prices-fall-16-in-november-headed-for-their-worst-monthly-performance-in-15-years"
+          }
+        ]
+      },
+      {
+        "symbol": "Co",
+        "name": "Cobalt",
+        "headline": "Chinese cobalt prices climb as Congo's export halt takes effect",
+        "text": "Congo's suspension of all cobalt exports began Nov 30 until further notice, AP reported. In China, refined cobalt was quoted at 350,000 yuan a tonne ex works and cobalt sulphate at 74,000 to 76,000 yuan, with some miners asking over $20 a pound for intermediates, SMM said Dec 1.",
+        "sources": [
+          {
+            "name": "AP via ABC News, Nov 30, 2026",
+            "url": "https://abcnews.com/Business/wireStory/worlds-biggest-producer-congo-suspends-export-cobalt-critical-138526418"
+          },
+          {
+            "name": "SMM, Dec 1, 2026",
+            "url": "https://news.metal.com/newscontent/NHHPTWNTXRKYSEYK3I3ZB3XSYUQM4NK7YEWMNIQ-smm-cobalt-lithium-morning-meeting-summary-lithium-ore-under-pressure-cobalt-prices-surging-nickel-salts-weak-new-energy-demand-still-diverging"
+          }
+        ]
+      },
+      {
+        "symbol": "Li",
+        "name": "Lithium",
+        "headline": "Chinese lithium carbonate hits a 2026 low on oversupply",
+        "text": "Mysteel data put Chinese lithium carbonate at its lowest this year on overseas ore shipments, and SQM said fourth quarter prices could be substantially lower than the third. SQM shares closed at $47.89 on Nov 30, Wisevoter reported Dec 1.",
+        "sources": [
+          {
+            "name": "Wisevoter via The Rio Times, Dec 1, 2026",
+            "url": "https://wisevoter.com/world/2026/12/01/lithium-fund-rises-albemarle-sqm-slide"
+          }
+        ]
+      },
+      {
+        "symbol": "Ni",
+        "name": "Nickel",
+        "headline": "Nickel Industries completes its 17.5% stake in Indonesia's TMI HPAL project",
+        "text": "The company paid $169 million, with nameplate capacity due by September 2027, and expects first commercial sales from its ENC project in December, Discovery Alert reported Dec 1 from an ASX filing. LME nickel was $15,710 a tonne on Nov 30, per Reuters.",
+        "sources": [
+          {
+            "name": "Discovery Alert, Dec 1, 2026",
+            "url": "https://discoveryalert.com/asx-stock-news/mining/nic-nickel-industries-tmi-hpal-investment-november-2026"
+          },
+          {
+            "name": "Reuters via Kitco, Nov 30, 2026",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh"
+          }
+        ]
+      }
+    ]
+  },
+  "innovation": [
+    {
+      "name": "Data center cost burden model",
+      "org": "Cornell University, in Nature Energy",
+      "kind": "Academia",
+      "date": "Nov 9, 2026",
+      "text": "Links data center growth to wholesale price rises above 10% in exposed hubs and finds rural households face a 76% larger rise in energy burden.",
+      "url": "https://casrai.org/news/nature-energy-data-centres-energy-burdens-wholesale-price-regressive-grid-cost-2026"
+    },
+    {
+      "name": "Automated magnet recovery at scale",
+      "org": "Cyclic Materials",
+      "kind": "Private",
+      "date": "Dec 1, 2026",
+      "text": "Its MagCycle process automates pulling rare earth magnets from motors and electronics; a 25,000 tonne a year German plant is planned at Schkopau.",
+      "url": "https://news.metal.com/newscontent/SE7WS6KCCMG7VMQ5J66YPAX3HJNY7SDC6FRRSCY-cyclic-materials-plans-rare-earth-magnet-recycling-facility-in-germany-with-25000-tonne-capacity"
+    },
+    {
+      "name": "MOF that captures CO2 from humid gas",
+      "org": "Oregon State University, in Angewandte Chemie",
+      "kind": "Academia",
+      "date": "Nov 17, 2026",
+      "text": "A redox active framework called BVR-X captured CO2 from a humid stream with only 4% CO2 and held up over dozens of cycles in lab tests; a patent is filed.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261116023405.htm"
+    },
+    {
+      "name": "Subsea geothermal well at an active volcano",
+      "org": "Endurance Energy",
+      "kind": "Private",
+      "date": "Nov 28, 2026",
+      "text": "The startup reports its Adélie unit made net power at Axial Seamount off Oregon, peaking at 16.5 kW; figures are the company's own. It plans a 2 MW unit and a first project in Tonga.",
+      "url": "https://earth.com/science/nearly-a-mile-under-the-pacific-off-oregon-a-startup-turned-the-heat-of-an-undersea-volcano-into-electricity"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "when": "Week of Dec 1, 2026",
+      "type": "Policy",
+      "what": "House floor vote expected on the Senate passed permitting bill, H.R. 2347",
+      "where": "Washington, DC",
+      "url": "https://www.publicpower.org/periodical/article/house-scheduled-vote-permitting-bill-week"
+    },
+    {
+      "date": "2026-12-02",
+      "when": "Dec 2 to 3, 2026",
+      "type": "Carbon",
+      "what": "CCS 2026 conference, Norwegian Petroleum Society",
+      "where": "Fornebu, Oslo",
+      "url": "https://netzerocompare.com/events/carbon-capture-and-storage-conference-ccs-2026"
+    },
+    {
+      "date": "2026-12-07",
+      "when": "Dec 7, 2026",
+      "type": "Power",
+      "what": "Date consumer advocates asked FERC to answer their request to delay the PJM capacity auction",
+      "where": "FERC, Washington, DC",
+      "url": "https://energynewsbeat.co/energy-policy/cheap-gas-pricey-heat-and-a-grid-fight-that-landed-at-ferc-here-is-what-thanksgiving-weeks-energy-policy-means-for-you/"
+    },
+    {
+      "date": "2026-12-08",
+      "when": "About Dec 8, 2026",
+      "type": "Minerals",
+      "what": "US final antidumping determination on large graphite electrodes from China and India",
+      "where": "United States",
+      "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-policy-deadlines-reshape-us-graphite-supply-before-45220"
+    },
+    {
+      "date": "2026-12-09",
+      "when": "Dec 9 to 15, 2026",
+      "type": "Power",
+      "what": "PJM base capacity auction for 2029/30, unless FERC grants consumer advocates' request to delay",
+      "where": "PJM region, United States",
+      "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14, 2026",
+      "type": "Carbon",
+      "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+      "where": "Common auction platform",
+      "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+    },
+    {
+      "date": "2026-12-15",
+      "when": "Dec 15, 2026",
+      "type": "Renewables",
+      "what": "California CEC and Department of Conservation geothermal workshop on the $18 million drilling program",
+      "where": "Online (Zoom)",
+      "url": "https://www.energy.ca.gov/news/2026-11/california-announces-nearly-20-million-available-unlock-new-geothermal-energy"
+    },
+    {
+      "date": "2027-01-10",
+      "when": "Jan 10, 2027",
+      "type": "Minerals",
+      "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+      "where": "China and United States",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "date": "2027-01-27",
+      "when": "Jan 27, 2027",
+      "type": "Minerals",
+      "what": "China's suspension of its gallium, germanium and antimony export ban to the US, and of stricter graphite reviews, ends unless extended",
+      "where": "China and United States",
+      "url": "https://www.ibtimes.com/china-extends-us-critical-mineral-export-suspension-3810139"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "Feb 1, 2027",
+      "type": "Carbon",
+      "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+      "where": "European Union",
+      "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+    },
+    {
+      "date": "2027-02-08",
+      "when": "Feb 8 to 11, 2027",
+      "type": "Minerals",
+      "what": "Mining Indaba",
+      "where": "Cape Town",
+      "url": "https://miningindaba.com/Register-your-interest"
+    },
+    {
+      "date": "2027-03-07",
+      "when": "Mar 7 to 10, 2027",
+      "type": "Minerals",
+      "what": "PDAC, the largest mineral exploration convention",
+      "where": "Toronto",
+      "url": "https://www.pdac.ca/convention"
+    },
+    {
+      "date": "2027-04-20",
+      "when": "Apr 20 to 22, 2027",
+      "type": "Renewables",
+      "what": "WindEurope Annual Event, onshore and offshore wind",
+      "where": "Copenhagen",
+      "url": "https://windeurope.org/annual2027/information/"
+    },
+    {
+      "date": "2027-05-18",
+      "when": "May 18 to 20, 2027",
+      "type": "Hydrogen",
+      "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+      "where": "Rotterdam",
+      "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+    },
+    {
+      "date": "2027-06-08",
+      "when": "Jun 8 to 10, 2027",
+      "type": "Renewables",
+      "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+      "where": "Munich",
+      "url": "https://www.intersolar.de/en/about"
+    },
+    {
+      "date": "2027-10-06",
+      "when": "Oct 6 to 7, 2027",
+      "type": "Carbon",
+      "what": "Wood Mackenzie CCUS Conference",
+      "where": "Houston",
+      "url": "https://www.woodmac.com/es/events/carbon-capture-utilization-storage-conference"
+    },
+    {
+      "date": "2027-11-08",
+      "when": "Nov 8 to 19, 2027",
+      "type": "Policy",
+      "what": "COP32 UN climate conference",
+      "where": "Addis Ababa",
+      "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+    }
+  ]
+}
