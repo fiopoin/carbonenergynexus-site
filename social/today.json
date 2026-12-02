@@ -1,20 +1,20 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "slots": {
   "morning": {
-   "image": "https://carbonenergynexus.com/social/2026-12-01.png",
-   "story": "https://carbonenergynexus.com/social/2026-12-01-story.png",
-   "caption": "62 to 33: that was the Senate vote on the permitting overhaul the House takes up this week. It sets review deadlines, speeds big power lines and narrows state water reviews of pipelines.\n\nWhy it matters for capital and water: carbonenergynexus.com\n\n#Permitting #Transmission #CleanWaterAct #Energy #Pipelines"
+   "image": "https://carbonenergynexus.com/social/2026-12-02.png",
+   "story": "https://carbonenergynexus.com/social/2026-12-02-story.png",
+   "caption": "Washington, Dec 1: the House passed the Senate's permitting overhaul 249 to 176. It sets review deadlines, gives FERC backstop siting for big lines and caps state water quality reviews of pipelines at nine months.\n\nFull brief: carbonenergynexus.com\n\n#Permitting #Transmission #CleanWaterAct #Energy #Pipelines"
   },
   "midday": {
-   "image": "https://carbonenergynexus.com/social/2026-12-01-midday.png",
-   "story": "https://carbonenergynexus.com/social/2026-12-01-midday-story.png",
-   "caption": "How do you finance Mexico's largest solar and storage cluster? With about $990 million of bank debt for La Alegria Solar in Campeche, which pairs 864 MWdc of solar with a 1,501 MWh battery.\n\nTrack the project at carbonenergynexus.com\n\n#EnergyStorage #Solar #Mexico #ProjectFinance"
+   "image": "https://carbonenergynexus.com/social/2026-12-02-midday.png",
+   "story": "https://carbonenergynexus.com/social/2026-12-02-midday-story.png",
+   "caption": "$13.3 billion, debt included: Targa Resources is buying Kinetik, adding 2.8 Bcf/d of Delaware Basin gas processing.\n\nToday's edition: carbonenergynexus.com\n\n#Permian #Midstream #NaturalGas #MergersAndAcquisitions"
   },
   "evening": {
-   "image": "https://carbonenergynexus.com/social/2026-12-01-evening.png",
-   "story": "https://carbonenergynexus.com/social/2026-12-01-evening-story.png",
-   "caption": "Copper rode the data center boom to a record in September, but November undid much of it as warehouse stocks swelled.\n\nMore at carbonenergynexus.com\n\n#Copper #Metals #Commodities #DataCenters"
+   "image": "https://carbonenergynexus.com/social/2026-12-02-evening.png",
+   "story": "https://carbonenergynexus.com/social/2026-12-02-evening-story.png",
+   "caption": "Makers of bolts, pipes, radiators and appliances that sell into Europe will pay for embedded carbon from 2028, under a provisional EU deal that extends CBAM to 417 downstream goods.\n\nRead the nexus angle at carbonenergynexus.com\n\n#CBAM #CarbonPricing #Steel #Aluminium #EU"
   }
  }
 }

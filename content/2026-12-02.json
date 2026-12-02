@@ -1,0 +1,821 @@
+{
+  "date": "2026-12-02",
+  "date_long": "December 2, 2026",
+  "edition": 15,
+  "lead": {
+    "kicker": "Permitting",
+    "headline": "House passes permitting overhaul 249 to 176, sending new rules for lines, pipes and water reviews to Trump",
+    "dek": "The House approved the Senate's Bipartisan American Affordability and Jobs Act on Dec 1 without amendments. It sets review deadlines, a 150 day window to sue, backstop siting for big power lines, data center cost rules and tighter limits on state water quality reviews.",
+    "body": [
+      "The House passed the Bipartisan American Affordability and Jobs Act 249 to 176 on Dec 1, sending it to President Trump, who supports it, CBS News and the Deseret News reported. Forty six Democrats voted yes and 165 voted no; 11 Republicans voted no. The Senate passed the same text 62 to 33 in November. The Rules Committee brought it to the floor under a procedure that allowed no amendments, since any change would have sent it back to the Senate before the 119th Congress ends. Labor unions, the clean energy industry and fossil fuel groups backed it; House Democratic leaders, many environmental groups and Native American tribes opposed it.",
+      "The bill sets deadlines across federal reviews, gives challengers generally 150 days to sue against six years now, and has courts send flawed reviews back without voiding permits, according to Bipartisan Policy Center and C2ES summaries. FERC gets backstop siting authority for lines of 230 kV or more after a state has had a year to act, and data centers must pay for the new generation and transmission they need, CBS said. Independent analyses cited by the Deseret News put household savings at $50 to $78 a year by 2040 and data center contributions at about $55 billion toward transmission over the next decade.",
+      "Water is where the law changes most for states. Under the BPC summary, Clean Water Act Section 401 reviews would be limited to listed water quality sections, exclude indirect effects such as climate emissions, and run no longer than a year; for interstate gas pipelines and bulk power lines, states could look only at direct point source discharges, within nine months. Rep. Mike Levin said he could not support it as written over risks to clean air and water, and House Democratic leaders said there was still a chance to improve it in this Congress, CBS and the Deseret News reported."
+    ],
+    "nexus": {
+      "electrons": "FERC backstop siting for lines of 230 kV or more, and data centers paying for the new generation and transmission they require.",
+      "molecules": "Pipeline repairs and upgrades in existing corridors skip NEPA review, and state water reviews of interstate gas lines are capped at nine months.",
+      "pore": "Geothermal gets 60 day decisions after environmental review and annual lease sales on federal land, per the BPC summary.",
+      "water": "Section 401 reviews limited to direct water quality effects and capped at one year, or nine months for interstate pipelines and power lines."
+    },
+    "use": [
+      {
+        "who": "Investors",
+        "text": "A 150 day challenge window cuts litigation tail risk. Reprice permit heavy projects."
+      },
+      {
+        "who": "Regulators",
+        "text": "State water agencies face hard clocks on 401 reviews once it is signed. Staff up."
+      },
+      {
+        "who": "Industry",
+        "text": "Corridor upgrades on lines and pipelines move first. Ready those filings."
+      },
+      {
+        "who": "Founders",
+        "text": "Faster geothermal decisions and lease sales open federal subsurface plays."
+      }
+    ],
+    "sources": [
+      {
+        "name": "CBS News, Dec 1, 2026",
+        "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/"
+      },
+      {
+        "name": "Deseret News, Dec 1, 2026",
+        "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/"
+      },
+      {
+        "name": "Bipartisan Policy Center, updated Nov 20, 2026",
+        "url": "https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/"
+      },
+      {
+        "name": "C2ES, updated Nov 30, 2026",
+        "url": "https://www.c2es.org/document/comprehensive-summary-of-the-bipartisan-american-affordability-and-jobs-act/"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "label": "House permitting vote",
+      "value": "249 to 176",
+      "note": "Bill goes to the president",
+      "source": {
+        "name": "CBS News, Dec 1, 2026",
+        "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/"
+      }
+    },
+    {
+      "label": "LME copper",
+      "value": "$12,200/t",
+      "note": "Up 0.87% early Dec 1 after November slide",
+      "source": {
+        "name": "Reuters via Business Recorder, Dec 1, 2026",
+        "url": "https://www.brecorder.com/news/40451519/copper-edges-higher-as-tech-stock-gains-offset-rising-inventories"
+      }
+    },
+    {
+      "label": "Li-ion pack price",
+      "value": "$117/kWh",
+      "note": "Up 5% in 2026, per BNEF",
+      "source": {
+        "name": "TechCrunch, Dec 1, 2026",
+        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+      }
+    },
+    {
+      "label": "SpaceX fuel cells",
+      "value": "4.3 GW",
+      "note": "Bloom units in a Texas air permit filing",
+      "source": {
+        "name": "FinanceFeeds, Dec 1, 2026",
+        "url": "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/"
+      }
+    },
+    {
+      "label": "Targa and Kinetik",
+      "value": "$13.3B",
+      "note": "Includes about $4.1B of net debt",
+      "source": {
+        "name": "Targa Resources via SEC, Nov 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+      }
+    },
+    {
+      "label": "EU CBAM expansion",
+      "value": "417 goods",
+      "note": "Downstream steel and aluminium from 2028",
+      "source": {
+        "name": "Eunews, Dec 1, 2026",
+        "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/"
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "id": "money",
+      "lane": "Capital",
+      "headline": "Targa agrees to buy Kinetik for about $13.3 billion, lifting its Permian gas processing by a quarter",
+      "text": "Targa Resources will pay $56.00 per Kinetik share, made up of $26.25 in cash and 0.1042 Targa shares, in a deal valued at about $13.3 billion including about $4.1 billion of net debt, Targa said Nov 30. Kinetik adds about 2.8 Bcf/d of Delaware Basin processing, taking Targa's Permian capacity up about 25% to roughly 14 Bcf/d, plus a 55.5% stake in the Permian Highway pipeline and 33% of Shin Oak NGL. Targa expects leverage of about 4.0 times at closing, with financing fully committed. Closing, expected in the first quarter of 2027, needs a Kinetik shareholder vote and antitrust clearance.",
+      "use": [
+        {
+          "who": "Midstream investors",
+          "text": "Scale in the Delaware Basin is consolidating. Watch the Kinetik vote."
+        },
+        {
+          "who": "Permian producers",
+          "text": "Fewer, larger processors set gathering terms. Review contract renewals."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Targa Resources via SEC, Nov 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "lane": "Regulation",
+      "headline": "EU agrees to extend its carbon border levy to 417 downstream steel and aluminium goods from 2028",
+      "text": "European Parliament and Council negotiators reached a provisional deal to add 417 products, from screws, bolts and pipes to radiators, household appliances and metal furniture, to the Carbon Border Adjustment Mechanism from Jan 1, 2028, Eunews reported Dec 1. Goods sold online straight to EU consumers are covered from July 1, 2028. A safeguard lets the Commission act, or suspend CBAM for six months, if a good's average import price stays more than 62% above its five year average for six months. New anti-evasion rules target scrap claims and the shipping of cleaner output to the EU while dirtier output goes elsewhere. Parliament and Council still need to approve it.",
+      "use": [
+        {
+          "who": "Exporters to the EU",
+          "text": "Finished metal goods now carry embedded carbon costs. Gather supplier emissions data."
+        },
+        {
+          "who": "Carbon capture developers",
+          "text": "Lower embedded emissions now pay at the EU border. Price that into offtake."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Eunews, Dec 1, 2026",
+          "url": "https://www.eunews.it/en/2026/12/01/cbam-the-eu-extends-the-scope-of-the-industrial-sustainability-mechanism/"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "lane": "Markets",
+      "headline": "SpaceX filing lists 4.3 GW of Bloom fuel cells for a Texas AI data center",
+      "text": "SpaceX asked the Texas Commission on Environmental Quality on Nov 13 for an air permit covering about 4.3 GW of Bloom Energy fuel cells at its Starbase site, Bloomberg reported after a records request, FinanceFeeds and The Motley Fool said Dec 1. The units would power a data center training AI models. The filing is not an order, and no contract value or schedule has been disclosed. Bloom's systems run mostly on natural gas and emit CO2 without combustion; its Fremont factory makes 1 GW a year, rising to 2 GW by end 2026. Bloom shares closed up 18% on Nov 30.",
+      "use": [
+        {
+          "who": "Gas suppliers",
+          "text": "On site power for AI needs firm gas. Watch Texas pipeline capacity requests."
+        },
+        {
+          "who": "Grid planners",
+          "text": "Large loads are building behind the meter. Revisit load forecasts."
+        }
+      ],
+      "sources": [
+        {
+          "name": "FinanceFeeds, Dec 1, 2026",
+          "url": "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/"
+        },
+        {
+          "name": "The Motley Fool, Dec 1, 2026",
+          "url": "https://www.fool.com/investing/2026/12/01/why-fuelcell-energy-exploded-higher-today/"
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "lane": "Projects",
+      "headline": "NRC licenses the first commercial laser uranium enrichment plant, in Paducah, Kentucky",
+      "text": "The Nuclear Regulatory Commission licensed Global Laser Enrichment to build and operate the Paducah Laser Enrichment Facility, its first approval for a new commercial enrichment plant in more than a decade, the NRC said Nov 30. The review took 16 months, two months ahead of schedule. The plant would re-enrich depleted uranium stored at the Energy Department's Paducah site and could make fuel up to 8% U-235, World Nuclear News reported; Silex's CEO put capacity at up to 6 million separative work units a year. Site preparation has started, but operation depends on a final investment decision that has not been made. Cameco holds a long term offtake agreement.",
+      "use": [
+        {
+          "who": "Utilities",
+          "text": "A domestic LEU+ source is a step closer. Factor it into 2030s fuel buying."
+        },
+        {
+          "who": "Advanced reactor developers",
+          "text": "Fuel above 5% has a licensed US route. Track the FID."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NRC, Nov 30, 2026",
+          "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085"
+        },
+        {
+          "name": "World Nuclear News, Dec 1, 2026",
+          "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+        }
+      ]
+    },
+    {
+      "id": "batteries",
+      "lane": "Markets",
+      "headline": "Battery pack prices rise 5% to $117 a kWh, only the second annual increase since 2010",
+      "text": "Average lithium ion pack prices rose to $117 a kWh in 2026 from $111, BloombergNEF said, TechCrunch reported Dec 1. BNEF cited higher raw material costs, US tariffs, lower Chinese export tax rebates, a new Chinese consumption tax on cells and strong stationary storage demand in China. LFP packs average $88 a kWh. BNEF still expects packs to reach $88 by the end of the decade and $71 by 2035; prices are down 92% in real terms since 2010.",
+      "use": [
+        {
+          "who": "Storage developers",
+          "text": "Pack costs ticked up this year. Lock supply before 2027 contracts reset."
+        },
+        {
+          "who": "EV and grid buyers",
+          "text": "LFP stays the cheap option. Specify chemistry in tenders."
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch, Dec 1, 2026",
+          "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "lane": "Water",
+      "headline": "Belgium halts a Google data center that planned river cooling, as a study finds surface water falling worldwide",
+      "text": "Belgian authorities ordered Google to stop building a data center campus in the Farciennes area of Wallonia, saying it lacked permits, Circle of Blue reported Dec 1 citing Politico and The Guardian. Google had switched in 2025 to two data centers cooled with water from the River Sambre at more than 158,000 gallons an hour; regional authorities revoked the permit in August after local protests and drought. Separately, a study in Science found global river discharge in 2023 and 2024 was 5.7% below the 1991 to 2020 average and lake and reservoir storage 9.5% lower, with South American streamflow down 17.8%.",
+      "use": [
+        {
+          "who": "Data center developers",
+          "text": "Water permits can be revoked mid build. Plan air or reclaimed water cooling."
+        },
+        {
+          "who": "Water investors",
+          "text": "Reuse and dry cooling gain value where rivers run low. Screen sites by basin stress."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Circle of Blue, Dec 1, 2026",
+          "url": "https://www.circleofblue.org/newsletter/the-stream-december-1-2026-recent-hot-years-caused-unprecedented-decline-in-surface-freshwater-study-suggests/"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "name": "Mike Lee",
+      "role": "US Senator, Utah, a lead Senate author of the permitting bill",
+      "text": "Said projects need to move at a reasonable pace instead of being tied up in court for years or decades.",
+      "source": {
+        "name": "Deseret News, Dec 1, 2026",
+        "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/"
+      }
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "role": "House Minority Leader",
+      "text": "Objected that House amendments were blocked on a bill negotiated almost entirely in the Senate, and said Democrats still see a chance to improve it this Congress.",
+      "source": {
+        "name": "Deseret News, Dec 1, 2026",
+        "url": "https://www.deseret.com/politics/2026/12/01/house-passes-major-permitting-reform-bill/"
+      }
+    },
+    {
+      "name": "Ho Nieh",
+      "role": "Chairman, US Nuclear Regulatory Commission",
+      "text": "Said a stronger US nuclear fuel cycle is essential to national security, in licensing the Paducah laser enrichment plant.",
+      "source": {
+        "name": "World Nuclear News, Dec 1, 2026",
+        "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+      }
+    }
+  ],
+  "research": [
+    {
+      "title": "Recent hot years and the decline of global surface freshwater",
+      "by": "Study in Science",
+      "date": "Dec 2026",
+      "text": "Using 150 major rivers and satellite data on 1.2 million waterways, finds 2023 and 2024 river discharge 5.7% below the 1991 to 2020 average.",
+      "url": "https://www.science.org/doi/10.1126/science.aei2575"
+    },
+    {
+      "title": "Regulation of proton transference for stable and efficient reactive capture of CO2 from air",
+      "by": "Nature Energy",
+      "date": "Nov 2026",
+      "text": "An electrolyser ran 1,000 hours making carbon monoxide from air-captured CO2 at about 22 GJ a tonne, with over 90% carbon use.",
+      "url": "https://scienmag.com/regulating-proton-transference-enables-stable-reactive-capture-of-carbon-dioxide-from-air/"
+    },
+    {
+      "title": "Five decades of Williston Basin saltwater disposal well injectivity",
+      "by": "Farhad A. Bina and Hadi Jabbari, University of North Dakota, in Geoenergy Science and Engineering",
+      "date": "Dec 1, 2026",
+      "text": "Finds injection wells cycle through impairment, recovery and stability, with sulfate scaling a likely cause of losses, a baseline for geothermal reinjection.",
+      "url": "https://blogs.und.edu/und-today/2026/12/und-researchers-turn-oil-field-data-into-insights-for-geothermal-energy/"
+    },
+    {
+      "title": "Bridging the CDR Financing Gap, 2026 update",
+      "by": "ClimeFi",
+      "date": "Dec 1, 2026",
+      "text": "Counts 50.5 Mt of cumulative carbon removal commitments by the third quarter of 2026, up from 12.8 Mt at end 2024.",
+      "url": "https://carbonherald.com/climefi-releases-2026-update-to-its-cdr-financing-gap-report"
+    }
+  ],
+  "calendar": [],
+  "calendar_sources": [],
+  "social": {
+    "kicker": "Morning: the nexus",
+    "headline": "Permitting overhaul clears House, heads to Trump",
+    "points": [
+      "Passed 249 to 176 on Dec 1",
+      "150 days to sue, not six years",
+      "State water reviews capped"
+    ],
+    "watch": "When the president signs, and how states respond.",
+    "caption": "Washington, Dec 1: the House passed the Senate's permitting overhaul 249 to 176. It sets review deadlines, gives FERC backstop siting for big lines and caps state water quality reviews of pipelines at nine months.\n\nFull brief: carbonenergynexus.com\n\n#Permitting #Transmission #CleanWaterAct #Energy #Pipelines"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: the money",
+      "headline": "Targa strikes $13.3B deal for Kinetik",
+      "points": [
+        "$56 a share in cash and stock",
+        "Permian processing up 25%",
+        "Closing expected Q1 2027"
+      ],
+      "watch": "The Kinetik shareholder vote and antitrust review.",
+      "caption": "$13.3 billion, debt included: Targa Resources is buying Kinetik, adding 2.8 Bcf/d of Delaware Basin gas processing.\n\nToday's edition: carbonenergynexus.com\n\n#Permian #Midstream #NaturalGas #MergersAndAcquisitions"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "headline": "EU widens carbon border levy to 417 goods",
+      "points": [
+        "Screws to radiators covered",
+        "Starts January 1, 2028",
+        "Online sales from July 2028"
+      ],
+      "watch": "Final votes in Parliament and Council.",
+      "caption": "Makers of bolts, pipes, radiators and appliances that sell into Europe will pay for embedded carbon from 2028, under a provisional EU deal that extends CBAM to 417 downstream goods.\n\nRead the nexus angle at carbonenergynexus.com\n\n#CBAM #CarbonPricing #Steel #Aluminium #EU"
+    }
+  },
+  "minerals": {
+    "intro": "Thailand curbs four mining chemicals at the Myanmar border, Energy Fuels clears a heavy rare earth test, copper steadies, Indonesia guides to a smaller 2027 nickel quota, Congo's cobalt halt sets a four month review and the US licenses laser enrichment.",
+    "items": [
+      {
+        "symbol": "Dy",
+        "name": "Rare earths",
+        "headline": "Thailand restricts four mining chemicals in 15 districts on the Myanmar border",
+        "text": "A Defence Ministry notice published Nov 30 restricts ammonium sulphate, oxalic acid, ammonium nitrate and sulphuric acid in border districts of Kanchanaburi, Chiang Rai, Tak and Mae Hong Son, The Nation reported Dec 1, after arsenic was found above limits in the Sai River. Myanmar's mines are a source of heavy rare earths; MP Materials and USA Rare Earth shares rose about 6% on Dec 1.",
+        "sources": [
+          {
+            "name": "The Nation Thailand, Dec 1, 2026",
+            "url": "https://www.nationthailand.com/news/general/40074123"
+          },
+          {
+            "name": "24/7 Wall St., Dec 1, 2026",
+            "url": "https://247wallst.com/investing/2026/12/01/mp-materials-and-usa-rare-earth-climb-6-as-thailands-planned-mining-chemical-ban-keeps-non-china-supply-in-focus-united-states-antimony-surges-12/"
+          }
+        ]
+      },
+      {
+        "symbol": "Tb",
+        "name": "Rare earths",
+        "headline": "Energy Fuels gets terbium oxide validated by a Japanese magnet maker and makes 99.9% gadolinium",
+        "text": "The company said Dec 1 that an unnamed Japanese magnet manufacturer validated its terbium oxide, that it made 25 kg of 99.9% gadolinium oxide at pilot scale at Utah's White Mesa Mill, and that it will install commercial dysprosium and terbium circuits, due in early 2028.",
+        "sources": [
+          {
+            "name": "Energy Fuels, Dec 1, 2026",
+            "url": "https://investors.energyfuels.com/2026-12-01-Energy-Fuels-Achieves-Two-Key-Heavy-Rare-Earth-Milestones"
+          }
+        ]
+      },
+      {
+        "symbol": "Cu",
+        "name": "Copper",
+        "headline": "Copper steadies after its worst month since 2011 as US stocks top 1 million tonnes",
+        "text": "LME three month copper rose 0.87% to $12,200 a tonne early Dec 1, Reuters reported, while combined LME and COMEX warehouse stocks in the US passed 1 million tonnes for the first time.",
+        "sources": [
+          {
+            "name": "Reuters via Business Recorder, Dec 1, 2026",
+            "url": "https://www.brecorder.com/news/40451519/copper-edges-higher-as-tech-stock-gains-offset-rising-inventories"
+          }
+        ]
+      },
+      {
+        "symbol": "Ni",
+        "name": "Nickel",
+        "headline": "Indonesia expects a 2027 nickel ore quota of 225 to 250 million tonnes",
+        "text": "Minerals and coal director general Tri Winarno told reporters in Jakarta on Dec 1 that tighter output controls aim to keep prices stable and could support LME nickel at $18,000 to $19,000 a tonne, SMM reported.",
+        "sources": [
+          {
+            "name": "SMM, Dec 1, 2026",
+            "url": "https://news.metal.com/newscontent/W7QL3CRB5WSK6DLWZUWYBSHK5N4T4RAJTYMJO3A-smm-nickel-flash-indonesia-eyes-225%E2%80%93250-million-mt-nickel-ore-quota-for-2027"
+          }
+        ]
+      },
+      {
+        "symbol": "Co",
+        "name": "Cobalt",
+        "headline": "Congo's cobalt halt covers all producers, with a review after four months",
+        "text": "Regulator ARECOMS stopped all cobalt exports from Nov 30, including artisanal output, said unshipped quota volumes will not roll over, and will review the halt after four months, UAN World reported Dec 1. Congo exported 61,441 tonnes of contained cobalt in the first nine months of 2026.",
+        "sources": [
+          {
+            "name": "UAN World, Dec 1, 2026",
+            "url": "https://www.uanworld.com/story/drc-cobalt-export-suspension-takes-effect-2026"
+          }
+        ]
+      },
+      {
+        "symbol": "U",
+        "name": "Uranium",
+        "headline": "US licenses a laser enrichment plant that would re-enrich old Paducah tails",
+        "text": "The NRC licensed Global Laser Enrichment's Paducah plant on Nov 30 after a 16 month review. It would recover usable uranium from DOE depleted uranium stockpiles; an investment decision is still pending.",
+        "sources": [
+          {
+            "name": "NRC, Nov 30, 2026",
+            "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085"
+          },
+          {
+            "name": "World Nuclear News, Dec 1, 2026",
+            "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+          }
+        ]
+      }
+    ]
+  },
+  "innovation": [
+    {
+      "name": "1,000 hour electrolyser for CO2 captured from air",
+      "org": "Nature Energy paper",
+      "kind": "Academia",
+      "date": "Nov 27, 2026",
+      "text": "Keeping proton flow across the membrane balanced let the device run 1,000 hours at about 1 V, against roughly 100 hours for comparable systems, using about 22 GJ a tonne.",
+      "url": "https://scienmag.com/regulating-proton-transference-enables-stable-reactive-capture-of-carbon-dioxide-from-air/"
+    },
+    {
+      "name": "Disposal well records as a geothermal reinjection baseline",
+      "org": "University of North Dakota",
+      "kind": "Academia",
+      "date": "Dec 1, 2026",
+      "text": "More than five decades of Williston Basin injection data show sulfate scaling drives periods of lost injectivity, a lesson for geothermal loops.",
+      "url": "https://blogs.und.edu/und-today/2026/12/und-researchers-turn-oil-field-data-into-insights-for-geothermal-energy/"
+    },
+    {
+      "name": "Heavy rare earths from US mineral sands",
+      "org": "Energy Fuels",
+      "kind": "Private",
+      "date": "Dec 1, 2026",
+      "text": "Pilot runs at White Mesa made 99.9% gadolinium oxide from Georgia and Florida ore, and a Japanese magnet maker validated its terbium oxide.",
+      "url": "https://investors.energyfuels.com/2026-12-01-Energy-Fuels-Achieves-Two-Key-Heavy-Rare-Earth-Milestones"
+    },
+    {
+      "name": "Battery graphite from natural gas",
+      "org": "Molten Industries",
+      "kind": "Private",
+      "date": "Nov 18, 2026",
+      "text": "A 300 tonne a year methane pyrolysis reactor in Oakland makes anode graphite and hydrogen without a graphitization furnace; samples were due Dec 1. Cost claims are the company's.",
+      "url": "https://interestingengineering.com/energy/world-first-battery-graphite-natural-gas-plant"
+    },
+    {
+      "name": "Laser uranium enrichment licensed",
+      "org": "Global Laser Enrichment and Silex",
+      "kind": "Private",
+      "date": "Nov 30, 2026",
+      "text": "The SILEX process, validated at technology readiness level 6, won the first NRC licence for a commercial laser enrichment plant.",
+      "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant"
+    }
+  ],
+  "tracker": [
+    {
+      "name": "Northern Lights Phase II",
+      "where": "Norway",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+      },
+      "url": "https://norlights.com/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Porthos",
+      "where": "Netherlands",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+      "source": {
+        "name": "Porthos, Nov 19, 2026",
+        "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+      },
+      "url": "https://www.porthosco2.nl/en/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Pathways CCS",
+      "where": "Alberta, Canada",
+      "type": "Capture, pipeline, storage",
+      "stage": 3,
+      "last": "Definitive agreements targeted for about Nov 15 still not announced; Alberta now pays capture grants during construction, Nov 20",
+      "source": {
+        "name": "Canadian Press via BNN Bloomberg, Nov 20, 2026",
+        "url": "https://bnnbloomberg.ca/business/politics/2026/11/20/alberta-tweaks-carbon-capture-incentive-program-to-allow-grants-during-construction"
+      },
+      "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Havstjerne",
+      "where": "Norwegian North Sea",
+      "type": "Storage",
+      "stage": 3,
+      "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+      "source": {
+        "name": "World Oil",
+        "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+      },
+      "url": "https://harbourenergy.com/operations/ccs/norway",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Cape Station",
+      "where": "Beaver County, Utah",
+      "type": "Enhanced geothermal power",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "First 33 MW GeoBlock operating since Sept 30; a 105 MW Longroad transmission deal on Nov 18 lifts contracted firm transmission to 505 MW from 2028",
+      "url": "https://fervoenergy.com/",
+      "source": {
+        "name": "Fervo Energy, Nov 18, 2026",
+        "url": "https://fervoenergy.com/fervo-energy-and-longroad-energy-execute-105-megawatt-long-term-transmission-service-agreement-expanding-transmission-at-cape-station/"
+      }
+    },
+    {
+      "name": "Project Obsidian",
+      "where": "Central Oregon",
+      "type": "Superhot geothermal power",
+      "sector": "Geothermal",
+      "stage": 4,
+      "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+      "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "source": {
+        "name": "Bend Bulletin, Nov 17, 2026",
+        "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+      }
+    },
+    {
+      "name": "Tampere e-methane plant",
+      "where": "Tampere, Finland",
+      "type": "E-methane from renewable hydrogen and biogenic CO2",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+      "url": "https://ren-gas.com/",
+      "source": {
+        "name": "Hydrogen Central, Nov 21, 2026",
+        "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+      }
+    },
+    {
+      "name": "Long Mott Generating Station",
+      "where": "Seadrift, Texas",
+      "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the permitting bill, which drops mandatory NRC hearings when no one asks for one, passed the House 249 to 176 on Dec 1 and goes to the president",
+      "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+      "source": {
+        "name": "CBS News, Dec 1, 2026",
+        "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/"
+      }
+    },
+    {
+      "name": "Niron Magnetics Dothan complex",
+      "where": "Dothan, Alabama",
+      "type": "Rare earth free iron nitride permanent magnets",
+      "sector": "Minerals",
+      "stage": 1,
+      "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+      "url": "https://nironmagnetics.com/",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+      }
+    },
+    {
+      "name": "Acorn CCS",
+      "where": "North east Scotland",
+      "type": "CO2 transport and storage",
+      "sector": "Carbon storage",
+      "stage": 2,
+      "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+      "url": "https://theacornproject.uk/",
+      "source": {
+        "name": "Carbon Herald, Nov 23, 2026",
+        "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+      }
+    },
+    {
+      "name": "Quest CCS",
+      "where": "Near Edmonton, Alberta",
+      "type": "Capture from hydrogen production and saline aquifer storage",
+      "sector": "Carbon storage",
+      "stage": 7,
+      "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+      "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+      "source": {
+        "name": "Carbon Herald, Dec 1, 2026",
+        "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+      }
+    },
+    {
+      "name": "Clearwater lithium brine",
+      "where": "Near Olds, Alberta",
+      "type": "Direct lithium extraction from Leduc brine",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Demonstration moved to Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review phase (Nov 27)",
+      "url": "https://www.e3lithium.ca/",
+      "source": {
+        "name": "Wisevoter via Mining Weekly, Nov 27, 2026",
+        "url": "https://wisevoter.com/world/ca/ab/2026/11/27/e3-lithium-clearwater-brine-project-phase-3"
+      }
+    },
+    {
+      "name": "Castellón green hydrogen plant",
+      "where": "Castellón, Spain",
+      "type": "25 MW electrolyser for refinery hydrogen",
+      "sector": "Hydrogen",
+      "stage": 7,
+      "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    },
+    {
+      "name": "Paducah Laser Enrichment Facility",
+      "where": "Paducah, Kentucky",
+      "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC licence issued Nov 30 after a 16 month review; site preparation started; Cameco offtake signed; FID pending",
+      "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+      "source": {
+        "name": "NRC, Nov 30, 2026",
+        "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-085"
+      }
+    },
+    {
+      "name": "White Mesa heavy rare earth circuits",
+      "where": "Blanding, Utah",
+      "type": "Dysprosium and terbium oxide separation",
+      "sector": "Minerals",
+      "stage": 5,
+      "last": "Decision taken to install commercial Dy and Tb oxide equipment, completion early 2028; Tb oxide validated by a Japanese magnet maker (Dec 1)",
+      "url": "https://energyfuels.com/white-mesa-mill",
+      "source": {
+        "name": "Energy Fuels, Dec 1, 2026",
+        "url": "https://investors.energyfuels.com/2026-12-01-Energy-Fuels-Achieves-Two-Key-Heavy-Rare-Earth-Milestones"
+      }
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-02",
+      "when": "Dec 2 to 3, 2026",
+      "type": "Carbon",
+      "what": "CCS 2026 conference, Norwegian Petroleum Society",
+      "where": "Fornebu, Oslo",
+      "url": "https://netzerocompare.com/events/carbon-capture-and-storage-conference-ccs-2026"
+    },
+    {
+      "date": "2026-12-02",
+      "when": "Dec 2, 2026",
+      "type": "Carbon",
+      "what": "RGGI fourth quarter allowance auction, 26.1 million allowances on offer",
+      "where": "Online, 11 RGGI states",
+      "url": "https://www.qcintel.com/carbon/article/rggi-sets-q4-auction-with-26-1-million-allowances-on-offer-74653.html"
+    },
+    {
+      "date": "2026-12-07",
+      "when": "Dec 7, 2026",
+      "type": "Power",
+      "what": "Date consumer advocates asked FERC to answer their request to delay the PJM capacity auction",
+      "where": "FERC, Washington, DC",
+      "url": "https://energynewsbeat.co/energy-policy/cheap-gas-pricey-heat-and-a-grid-fight-that-landed-at-ferc-here-is-what-thanksgiving-weeks-energy-policy-means-for-you/"
+    },
+    {
+      "date": "2026-12-08",
+      "when": "About Dec 8, 2026",
+      "type": "Minerals",
+      "what": "US final antidumping determination on large graphite electrodes from China and India",
+      "where": "United States",
+      "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/will-policy-deadlines-reshape-us-graphite-supply-before-45220"
+    },
+    {
+      "date": "2026-12-09",
+      "when": "Dec 9 to 15, 2026",
+      "type": "Power",
+      "what": "PJM base capacity auction for 2029/30, unless FERC grants consumer advocates' request to delay",
+      "where": "PJM region, United States",
+      "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14, 2026",
+      "type": "Carbon",
+      "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+      "where": "Common auction platform",
+      "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+    },
+    {
+      "date": "2026-12-15",
+      "when": "Dec 15, 2026",
+      "type": "Renewables",
+      "what": "California CEC and Department of Conservation geothermal workshop on the $18 million drilling program",
+      "where": "Online (Zoom)",
+      "url": "https://www.energy.ca.gov/news/2026-11/california-announces-nearly-20-million-available-unlock-new-geothermal-energy"
+    },
+    {
+      "date": "2026-12-28",
+      "when": "Dec 28, 2026",
+      "type": "Minerals",
+      "what": "Bids due in KHNP's tender for about 15.6 million lb of uranium for 2028 to 2037",
+      "where": "South Korea",
+      "url": "https://discoveryalert.com/analysis/uranium-stocks-spot-price-selloff-november-2026/"
+    },
+    {
+      "date": "2027-01-10",
+      "when": "Jan 10, 2027",
+      "type": "Minerals",
+      "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+      "where": "China and United States",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "date": "2027-01-27",
+      "when": "Jan 27, 2027",
+      "type": "Minerals",
+      "what": "China's suspension of its gallium, germanium and antimony export ban to the US, and of stricter graphite reviews, ends unless extended",
+      "where": "China and United States",
+      "url": "https://www.ibtimes.com/china-extends-us-critical-mineral-export-suspension-3810139"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "Feb 1, 2027",
+      "type": "Carbon",
+      "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+      "where": "European Union",
+      "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+    },
+    {
+      "date": "2027-02-08",
+      "when": "Feb 8 to 11, 2027",
+      "type": "Minerals",
+      "what": "Mining Indaba",
+      "where": "Cape Town",
+      "url": "https://miningindaba.com/Register-your-interest"
+    },
+    {
+      "date": "2027-03-07",
+      "when": "Mar 7 to 10, 2027",
+      "type": "Minerals",
+      "what": "PDAC, the largest mineral exploration convention",
+      "where": "Toronto",
+      "url": "https://www.pdac.ca/convention"
+    },
+    {
+      "date": "2027-04-20",
+      "when": "Apr 20 to 22, 2027",
+      "type": "Renewables",
+      "what": "WindEurope Annual Event, onshore and offshore wind",
+      "where": "Copenhagen",
+      "url": "https://windeurope.org/annual2027/information/"
+    },
+    {
+      "date": "2027-05-18",
+      "when": "May 18 to 20, 2027",
+      "type": "Hydrogen",
+      "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+      "where": "Rotterdam",
+      "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+    },
+    {
+      "date": "2027-06-08",
+      "when": "Jun 8 to 10, 2027",
+      "type": "Renewables",
+      "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+      "where": "Munich",
+      "url": "https://www.intersolar.de/en/about"
+    },
+    {
+      "date": "2027-10-06",
+      "when": "Oct 6 to 7, 2027",
+      "type": "Carbon",
+      "what": "Wood Mackenzie CCUS Conference",
+      "where": "Houston",
+      "url": "https://www.woodmac.com/es/events/carbon-capture-utilization-storage-conference"
+    },
+    {
+      "date": "2027-11-08",
+      "when": "Nov 8 to 19, 2027",
+      "type": "Policy",
+      "what": "COP32 UN climate conference",
+      "where": "Addis Ababa",
+      "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+    }
+  ]
+}
