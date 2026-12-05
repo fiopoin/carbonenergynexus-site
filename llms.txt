@@ -7,12 +7,11 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/): December 4, 2026. Canada, Dec 3: Prime Minister Carney says the 2030 climate target is out of reach and swaps rules for investment, aiming to double clean power by 2050 with hydro, nuclear and wind.
-- [Capital: Apollo and CPP Investments agree to take Capital Power private in a C$21 billion deal](https://carbonenergynexus.com/news/2026-12-04/apollo-and-cpp-investments-agree-to-take-capital-power-private-in-a-c21.html)
-- [Projects: Ontario deals back up to 38 BWRX-300 reactors in the UK and Poland](https://carbonenergynexus.com/news/2026-12-04/ontario-deals-back-up-to-38-bwrx-300-reactors-in-the-uk-and-poland.html)
-- [Water: New Mexico's next governor will decide whether treated produced water can be discharged](https://carbonenergynexus.com/news/2026-12-04/new-mexico-s-next-governor-will-decide-whether-treated-produced-water.html)
-- [Capital: TotalEnergies buys 2 GW of operating German solar from insolvent Enerparc](https://carbonenergynexus.com/news/2026-12-04/totalenergies-buys-2-gw-of-operating-german-solar-from-insolvent.html)
-- [Capital: Captura raises $20 million led by Equinor Ventures to scale direct ocean capture](https://carbonenergynexus.com/news/2026-12-04/captura-raises-20-million-led-by-equinor-ventures-to-scale-direct-ocean.html)
+- [UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/): December 5, 2026. Nearly 3% of global emissions and still no global price: UN shipping talks in London ended Dec 4 without adopting the Net-Zero Framework, pushing any levy to 2029 at the earliest.
+- [Capital: Brazil's first battery auctions contract about 3 GW and R$20.4 billion of investment](https://carbonenergynexus.com/news/2026-12-05/brazil-s-first-battery-auctions-contract-about-3-gw-and-r20-4-billion.html)
+- [Regulation: UK regulator approves 16 long duration storage projects totalling 7.6 GW](https://carbonenergynexus.com/news/2026-12-05/uk-regulator-approves-16-long-duration-storage-projects-totalling-7-6-gw.html)
+- [Water: Malaysia's data centres use 28.68 million litres of water a day as connection fees rise tenfold](https://carbonenergynexus.com/news/2026-12-05/malaysia-s-data-centres-use-28-68-million-litres-of-water-a-day-as.html)
+- [Markets: EU buyers' club lines up over €120 million for 390,000 tonnes of carbon removals](https://carbonenergynexus.com/news/2026-12-05/eu-buyers-club-lines-up-over-120-million-for-390-000-tonnes-of-carbon.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +20,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 5, 2026: UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/archive/2026-12-05.html)
 - [December 4, 2026: Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/archive/2026-12-04.html)
 - [December 3, 2026: Vistra, Diamondback and Helix plan 486 MW AI power campus near Midland on Permian gas and recycled water](https://carbonenergynexus.com/archive/2026-12-03.html)
 - [December 2, 2026: House passes permitting overhaul 249 to 176, sending new rules for lines, pipes and water reviews to Trump](https://carbonenergynexus.com/archive/2026-12-02.html)
