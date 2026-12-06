@@ -7,11 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/): December 5, 2026. Nearly 3% of global emissions and still no global price: UN shipping talks in London ended Dec 4 without adopting the Net-Zero Framework, pushing any levy to 2029 at the earliest.
-- [Capital: Brazil's first battery auctions contract about 3 GW and R$20.4 billion of investment](https://carbonenergynexus.com/news/2026-12-05/brazil-s-first-battery-auctions-contract-about-3-gw-and-r20-4-billion.html)
-- [Regulation: UK regulator approves 16 long duration storage projects totalling 7.6 GW](https://carbonenergynexus.com/news/2026-12-05/uk-regulator-approves-16-long-duration-storage-projects-totalling-7-6-gw.html)
-- [Water: Malaysia's data centres use 28.68 million litres of water a day as connection fees rise tenfold](https://carbonenergynexus.com/news/2026-12-05/malaysia-s-data-centres-use-28-68-million-litres-of-water-a-day-as.html)
-- [Markets: EU buyers' club lines up over €120 million for 390,000 tonnes of carbon removals](https://carbonenergynexus.com/news/2026-12-05/eu-buyers-club-lines-up-over-120-million-for-390-000-tonnes-of-carbon.html)
+- [Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/): December 6, 2026. What happens when Europe's wind stops in a cold snap? On Dec 3 German power hit a record €994/MWh for one quarter hour, and 11 countries topped €500/MWh. Fraunhofer researchers say 2 GW of batteries would have cut the peak to €660.
+- [Capital: BHP and Lundin approve the $8.7 billion first stage of the Vicuña copper project](https://carbonenergynexus.com/news/2026-12-06/bhp-and-lundin-approve-the-8-7-billion-first-stage-of-the-vicu-a-copper.html)
+- [Regulation: US permitting overhaul becomes law with tighter reviews and power plans for data centers](https://carbonenergynexus.com/news/2026-12-06/us-permitting-overhaul-becomes-law-with-tighter-reviews-and-power-plans.html)
+- [Water: Utilities now account for a quarter of water risk incidents worldwide, RepRisk finds](https://carbonenergynexus.com/news/2026-12-06/utilities-now-account-for-a-quarter-of-water-risk-incidents-worldwide.html)
+- [Regulation: EU Parliament's environment committee votes Dec 7 on carbon market reform](https://carbonenergynexus.com/news/2026-12-06/eu-parliament-s-environment-committee-votes-dec-7-on-carbon-market.html)
+- [Projects: Batteries are going into 18 of Britain's former coal power sites, Ember finds](https://carbonenergynexus.com/news/2026-12-06/batteries-are-going-into-18-of-britain-s-former-coal-power-sites-ember.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -20,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 6, 2026: Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/archive/2026-12-06.html)
 - [December 5, 2026: UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/archive/2026-12-05.html)
 - [December 4, 2026: Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/archive/2026-12-04.html)
 - [December 3, 2026: Vistra, Diamondback and Helix plan 486 MW AI power campus near Midland on Permian gas and recycled water](https://carbonenergynexus.com/archive/2026-12-03.html)
