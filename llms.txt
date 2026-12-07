@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/): December 6, 2026. What happens when Europe's wind stops in a cold snap? On Dec 3 German power hit a record €994/MWh for one quarter hour, and 11 countries topped €500/MWh. Fraunhofer researchers say 2 GW of batteries would have cut the peak to €660.
-- [Capital: BHP and Lundin approve the $8.7 billion first stage of the Vicuña copper project](https://carbonenergynexus.com/news/2026-12-06/bhp-and-lundin-approve-the-8-7-billion-first-stage-of-the-vicu-a-copper.html)
-- [Regulation: US permitting overhaul becomes law with tighter reviews and power plans for data centers](https://carbonenergynexus.com/news/2026-12-06/us-permitting-overhaul-becomes-law-with-tighter-reviews-and-power-plans.html)
-- [Water: Utilities now account for a quarter of water risk incidents worldwide, RepRisk finds](https://carbonenergynexus.com/news/2026-12-06/utilities-now-account-for-a-quarter-of-water-risk-incidents-worldwide.html)
-- [Regulation: EU Parliament's environment committee votes Dec 7 on carbon market reform](https://carbonenergynexus.com/news/2026-12-06/eu-parliament-s-environment-committee-votes-dec-7-on-carbon-market.html)
-- [Projects: Batteries are going into 18 of Britain's former coal power sites, Ember finds](https://carbonenergynexus.com/news/2026-12-06/batteries-are-going-into-18-of-britain-s-former-coal-power-sites-ember.html)
+- [Next-gen geothermal heads into its proof year as Sage cuts water losses and Meta asks for 5 GW](https://carbonenergynexus.com/): December 7, 2026. 8.8% to under 5%: that is how far Sage Geosystems has cut water losses at its Texas geothermal plant. Meta asked for 5 GW in five years, which would take about 2,500 wells. 2027 pilots will show if enhanced geothermal can repeat.
+- [Capital: Orica gets an A$150 million government loan for its Hunter Valley hydrogen hub](https://carbonenergynexus.com/news/2026-12-07/orica-gets-an-a150-million-government-loan-for-its-hunter-valley.html)
+- [Regulation: EU Parliament's environment committee votes today on carbon market rules to 2040](https://carbonenergynexus.com/news/2026-12-07/eu-parliament-s-environment-committee-votes-today-on-carbon-market.html)
+- [Water: UN Water Conference opens in Abu Dhabi Dec 8 with lower energy desalination on show](https://carbonenergynexus.com/news/2026-12-07/un-water-conference-opens-in-abu-dhabi-dec-8-with-lower-energy.html)
+- [Markets: South Korea lets carbon storage and removal projects earn credits in its emissions market](https://carbonenergynexus.com/news/2026-12-07/south-korea-lets-carbon-storage-and-removal-projects-earn-credits-in.html)
+- [Projects: ReNew wins 85 MW of round the clock renewable supply for Noida for 25 years](https://carbonenergynexus.com/news/2026-12-07/renew-wins-85-mw-of-round-the-clock-renewable-supply-for-noida-for-25.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 7, 2026: Next-gen geothermal heads into its proof year as Sage cuts water losses and Meta asks for 5 GW](https://carbonenergynexus.com/archive/2026-12-07.html)
 - [December 6, 2026: Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/archive/2026-12-06.html)
 - [December 5, 2026: UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/archive/2026-12-05.html)
 - [December 4, 2026: Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/archive/2026-12-04.html)
