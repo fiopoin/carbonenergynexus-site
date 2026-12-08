@@ -142,7 +142,8 @@ open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset 
     + "\n".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls) + "\n</urlset>\n")
 bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
         "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher",
-        "FacebookBot", "CCBot", "Amazonbot", "cohere-ai"]
+        "FacebookBot", "CCBot", "Amazonbot", "cohere-ai",
+        "DuckAssistBot", "MistralAI-User", "YouBot", "YandexBot", "SeznamBot", "Yeti", "PetalBot", "Bytespider"]
 open("robots.txt", "w").write("# Carbon Energy Nexus welcomes search engines and AI assistants.\n# Quote and link freely; please credit Carbon Energy Nexus and link to carbonenergynexus.com.\n\n"
     + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\nSitemap: {SITE}news-sitemap.xml\n")
 L = [f"# {NAME}", "", "> A free daily publication at carbonenergynexus.com on where carbon, energy, water and capital meet: CO2 capture and storage, carbon markets and removals, energy policy, produced water and the water footprint of energy, project finance and research. Each edition sorts news by electrons (power), molecules (fuels), pore space (the subsurface) and water, tracks projects on a seven step ladder from announcement to operation, and says what each story means for investors, regulators, industry and founders. Facts are sourced and dated; stages and outlooks are labeled as our judgment. General information, not investment advice.", "",
