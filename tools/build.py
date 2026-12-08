@@ -22,9 +22,12 @@ if not editions:
 data = [json.load(open(p)) for p in editions]
 latest = data[-1]
 CFG = json.load(open("site.json")) if os.path.exists("site.json") else {}
+_gc = CFG.get("goatcounter", "")
+GC_HOST = f"https://{_gc}.goatcounter.com" if _gc else ""
+GC_TAG = f'<script data-goatcounter="{GC_HOST}/count" async src="https://gc.zgo.at/count.js"></script>' if _gc else ""
 _ga = "https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com" if CFG.get("ga_id") else ""
-CSP = (f"default-src 'self'; script-src 'self' {('https://www.googletagmanager.com' if _ga else '')}; style-src 'self' 'unsafe-inline'; "
-       f"img-src 'self' data: https://upload.wikimedia.org {_ga}; font-src 'self'; connect-src 'self' {_ga}; object-src 'none'; "
+CSP = (f"default-src 'self'; script-src 'self' {('https://www.googletagmanager.com' if _ga else '')} {('https://gc.zgo.at' if _gc else '')}; style-src 'self' 'unsafe-inline'; "
+       f"img-src 'self' data: https://upload.wikimedia.org {_ga} {GC_HOST}; font-src 'self'; connect-src 'self' {_ga} {GC_HOST}; object-src 'none'; "
        "base-uri 'self'; form-action 'self'; upgrade-insecure-requests").replace("  ", " ").replace(" ;", ";")
 V = hashlib.md5("".join(open(f).read() for f in ["assets/style.css", "assets/calc.css", "assets/calc.js", "assets/ga.js"]).encode()).hexdigest()[:8]
 STAGES = ["Announced", "Feasibility", "Engineering (FEED)", "Permits and contracts", "Final investment decision", "Construction", "Operating"]
@@ -96,7 +99,7 @@ def simple(title, desc, canonical, body, root="", head=""):
     hdr = env.get_template("header.html.j2").render(root=root)
     ftr = env.get_template("footer.html.j2").render(root=root, cfg=CFG)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><link rel="icon" type="image/svg+xml" href="{root}brand/cen-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}">{head}{('<meta name="google-site-verification" content="' + CFG['google_site_verification'] + '">') if CFG.get('google_site_verification') else ''}</head>
+<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><link rel="icon" type="image/svg+xml" href="{root}brand/cen-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}">{head}{('<meta name="google-site-verification" content="' + CFG['google_site_verification'] + '">') if CFG.get('google_site_verification') else ''}{GC_TAG}</head>
 <body>{hdr}<main id="main" class="page"><div class="wrap">{body}</div></main>{ftr}</body></html>"""
 
 story_rows = permalinks.write(data, stories, site=SITE, name=NAME, me="cen", org=ORG, published=published, shell=simple,
@@ -117,7 +120,7 @@ open("archive/index.html", "w").write(simple("Past editions", "Every Carbon Ener
     f'<h1>Past editions</h1><p class="dek">Every edition, kept so you can check what we reported against what happened next.</p><ul class="archive-list">{items}</ul>', root="../"))
 
 _ga_text = ("""<h2>Analytics</h2><p>We use Google Analytics 4 to count visits and learn which pages are useful. It records pages viewed, the referring site, general location (city or region), and device and browser type, and it uses cookies to tell new visitors from returning ones. We see totals and trends, not who you are. You can block it with Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a> or by blocking cookies; the site works the same.</p>"""
-    if CFG.get("ga_id") else "<h2>Analytics</h2><p>We do not run analytics or tracking on this site. If we add visitor analytics, this page will say so first.</p>")
+    if CFG.get("ga_id") else ("<h2>Analytics</h2><p>We count visits with GoatCounter, an open source counter that sets no cookies and collects no personal data. It records the page viewed, the referring site, browser, screen size and country, derived from the IP address, which is not stored. We use the counts only to learn which pages are useful.</p>" if _gc else "<h2>Analytics</h2><p>We do not run analytics or tracking on this site. If we add visitor analytics, this page will say so first.</p>"))
 open("privacy.html", "w").write(simple("Privacy", "How Carbon Energy Nexus handles visitor data.", SITE + "privacy.html",
     f"""<div class="prose"><h1>Privacy</h1><p>Last updated {latest['date_long']}.</p><p>Carbon Energy Nexus is free to read. You do not need an account, and we do not sell, rent or share personal information.</p>{_ga_text}
 <h2>The calculator</h2><p>The footprint calculator runs entirely in your browser. Nothing you type is sent to us or stored.</p>

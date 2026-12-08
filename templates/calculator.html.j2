@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="brand/cen-icon-180.png">
 <link rel="stylesheet" href="assets/style.css?v={{ v }}">
 <link rel="stylesheet" href="assets/calc.css?v={{ v }}">
-{% if cfg.ga_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ cfg.ga_id }}"></script><script src="assets/ga.js?v={{ v }}" data-id="{{ cfg.ga_id }}"></script>{% endif %}
+{% if cfg.ga_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ cfg.ga_id }}"></script><script src="assets/ga.js?v={{ v }}" data-id="{{ cfg.ga_id }}"></script>{% endif %}{% if cfg.goatcounter %}<script data-goatcounter="https://{{ cfg.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 <script type="application/ld+json">{{ ld|safe }}</script>
 <script src="assets/calc.js?v={{ v }}" defer></script>
 </head>
