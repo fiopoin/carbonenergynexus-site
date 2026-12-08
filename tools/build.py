@@ -338,7 +338,17 @@ def fx_theme(th):
     return dict(th, F=F, head=SERIFB, quote=SERIF, label=SANSB, body=SANS, bodyM=SANSM, bodyB=SANSB, mono=SANSB,
                 upper=False, logo=logo, footer=foot)
 
+from cards import cen as BRAND  # "The Element" card system (Raj approved Dec 7, 2026)
+from cards.common import BRAND_FORMATS, prepare
+
 def render_slot(d, s, base, slot, fmt="classic"):
+    if fmt in BRAND_FORMATS:
+        bs = prepare(s, FX.stat_of)
+        feed = BRAND.card(fmt, d, bs, slot, 1080, 1350)
+        story = BRAND.card(fmt, d, bs, slot, 1080, 1920)
+        if feed and story:
+            feed.save(f"social/{base}.png", optimize=True); story.save(f"social/{base}-story.png", optimize=True)
+            return fmt
     n, lays, th = design_for(d, s, slot)
     if fmt != "classic":
         T = fx_theme(th)
