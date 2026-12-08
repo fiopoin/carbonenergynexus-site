@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Next-gen geothermal heads into its proof year as Sage cuts water losses and Meta asks for 5 GW](https://carbonenergynexus.com/): December 7, 2026. 8.8% to under 5%: that is how far Sage Geosystems has cut water losses at its Texas geothermal plant. Meta asked for 5 GW in five years, which would take about 2,500 wells. 2027 pilots will show if enhanced geothermal can repeat.
-- [Capital: Orica gets an A$150 million government loan for its Hunter Valley hydrogen hub](https://carbonenergynexus.com/news/2026-12-07/orica-gets-an-a150-million-government-loan-for-its-hunter-valley.html)
-- [Regulation: EU Parliament's environment committee votes today on carbon market rules to 2040](https://carbonenergynexus.com/news/2026-12-07/eu-parliament-s-environment-committee-votes-today-on-carbon-market.html)
-- [Water: UN Water Conference opens in Abu Dhabi Dec 8 with lower energy desalination on show](https://carbonenergynexus.com/news/2026-12-07/un-water-conference-opens-in-abu-dhabi-dec-8-with-lower-energy.html)
-- [Markets: South Korea lets carbon storage and removal projects earn credits in its emissions market](https://carbonenergynexus.com/news/2026-12-07/south-korea-lets-carbon-storage-and-removal-projects-earn-credits-in.html)
-- [Projects: ReNew wins 85 MW of round the clock renewable supply for Noida for 25 years](https://carbonenergynexus.com/news/2026-12-07/renew-wins-85-mw-of-round-the-clock-renewable-supply-for-noida-for-25.html)
+- [Malaysia's $2 billion H2ornbill hydrogen export plan is scrapped after missing Japan's subsidy](https://carbonenergynexus.com/): December 8, 2026. US$2 billion of export hydrogen is off the table: Malaysia's H2ornbill project with ENEOS and Sumitomo was cancelled after it missed Japan's subsidy, Bloomberg reported Dec 8.
+- [Capital: Centrus raises its capital plan and targets up to 96 enrichment cascades by 2033](https://carbonenergynexus.com/news/2026-12-08/centrus-raises-its-capital-plan-and-targets-up-to-96-enrichment.html)
+- [Regulation: EU environment committee backs carbon market reform 54 to 31, with removals in from 2029](https://carbonenergynexus.com/news/2026-12-08/eu-environment-committee-backs-carbon-market-reform-54-to-31-with.html)
+- [Water: UAE plans to more than double its desalinated water reserve as the UN Water Conference opens](https://carbonenergynexus.com/news/2026-12-08/uae-plans-to-more-than-double-its-desalinated-water-reserve-as-the-un.html)
+- [Capital: Korea's Eximbank lends Doosan $520 million for a factory built to make SMRs](https://carbonenergynexus.com/news/2026-12-08/korea-s-eximbank-lends-doosan-520-million-for-a-factory-built-to-make.html)
+- [Markets: Germany awards 2.52 GW of onshore wind at an average 4.48 cents a kWh](https://carbonenergynexus.com/news/2026-12-08/germany-awards-2-52-gw-of-onshore-wind-at-an-average-4-48-cents-a-kwh.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 8, 2026: Malaysia's $2 billion H2ornbill hydrogen export plan is scrapped after missing Japan's subsidy](https://carbonenergynexus.com/archive/2026-12-08.html)
 - [December 7, 2026: Next-gen geothermal heads into its proof year as Sage cuts water losses and Meta asks for 5 GW](https://carbonenergynexus.com/archive/2026-12-07.html)
 - [December 6, 2026: Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/archive/2026-12-06.html)
 - [December 5, 2026: UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/archive/2026-12-05.html)
