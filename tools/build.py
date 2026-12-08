@@ -330,8 +330,23 @@ def card(d, s, W, H, path, lay, th, n, pad=0):
     im.save(path, optimize=True)
     return end
 
-def render_slot(d, s, base, slot):
+import formats as FX  # story formats (Raj, Dec 7, 2026): number, versus, timeline, question, quote, classic
+
+def fx_theme(th):
+    def logo(im, x, y, w): return paste_logo(im, th["dark"], x, y, w)
+    def foot(im, dr, dd, W, H): footer(im, dr, dd, th, W, H, 84)
+    return dict(th, F=F, head=SERIFB, quote=SERIF, label=SANSB, body=SANS, bodyM=SANSM, bodyB=SANSB, mono=SANSB,
+                upper=False, logo=logo, footer=foot)
+
+def render_slot(d, s, base, slot, fmt="classic"):
     n, lays, th = design_for(d, s, slot)
+    if fmt != "classic":
+        T = fx_theme(th)
+        if FX.render(fmt, d, s, T, 1080, 1350, f"social/{base}.png"):
+            end = FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png")
+            free = (1920 - 84 - 150) - (end or 0)
+            if end and free > 80: FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png", pad=free // 2)
+            if end: return fmt
     for lay in lays:
         if card(d, s, 1080, 1350, f"social/{base}.png", lay, th, n) is None: continue
         end = card(d, s, 1080, 1920, f"social/{base}-story.png", lay, th, n)
@@ -344,11 +359,14 @@ def render_slot(d, s, base, slot):
 for d in data:
     if "social" not in d: continue
     if d is latest or not os.path.exists(f"social/{d['date']}.png"):
-        render_slot(d, d["social"], d["date"], "morning")
+        allslots = {"morning": d["social"], **d.get("social_slots", {})}
+        fm = FX.pick_formats(d, allslots) if d["date"] >= "2026-12-08" else {k: "classic" for k in allslots}
+        got = {"morning": render_slot(d, d["social"], d["date"], "morning", fm["morning"])}
         open(f"social/{d['date']}.txt", "w").write(d["social"]["caption"] + "\n")
         for slot, ss in d.get("social_slots", {}).items():
-            render_slot(d, ss, f"{d['date']}-{slot}", slot)
+            got[slot] = render_slot(d, ss, f"{d['date']}-{slot}", slot, fm[slot])
             open(f"social/{d['date']}-{slot}.txt", "w").write(ss["caption"] + "\n")
+        if d is latest: print("formats", got)
 
 slots = {"morning": {"image": f"{SITE}social/{latest['date']}.png", "story": f"{SITE}social/{latest['date']}-story.png", "caption": latest["social"]["caption"]}}
 for slot, ss in latest.get("social_slots", {}).items():
