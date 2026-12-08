@@ -48,7 +48,49 @@
     "name": "SolarQuarter, Dec 8, 2026",
     "url": "https://solarquarter.com/2026/12/08/jordan-green-ammonia-secures-30-hectare-land-lease-for-1-1-billion-renewable-ammonia-project"
    }
-  ]
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "ENEOS and Sumitomo signed a joint development agreement with SEDC Energy for H2ornbill in December 2023. JGC took the FEED contract in April 2024, and SEDC's 2024 annual report said electrolyser FEED was done while FEED on the MCH plant was under way. The project then waited on Japan's price gap support, created under the Hydrogen Society Promotion Act of October 2024. Sumitomo now says the decision to stop was taken in late August 2026."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "H2ornbill aimed at about 90,000 t of hydrogen a year by 2030. Japan certified six projects between Sept 30, 2025 and Mar 27, 2026, out of 27 applications. Three of them are domestic hydrogen hubs of 1,177 to 1,607 t a year. The three ammonia projects are far larger: Resonac at 20,815 t, Mitsui's US import plan at 280,000 t and JERA's Blue Point at 492,244 t a year. Australia's Orica shows another route to finance: its 50 MW Kooragang Island electrolyser, about 4,700 t of hydrogen a year from early 2029, stacks a A$150 million National Reconstruction Fund loan on federal and state grants and up to A$432 million of Hydrogen Headstart production credits."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "ENEOS and Sumitomo carry the sunk development and FEED spending. Sarawak loses a planned export customer for its hydropower; the state has about 3.6 GW of hydro capacity. JGC loses a follow on scope for a project that never reached a main construction contract. The separate H2biscus venture with South Korean partners is not automatically affected."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Jordan Green Ammonia is in FEED and targets FID in 2027 and operation in 2030, after an investment agreement with Jordan's government in May 2026, a solar and storage land lease in June and the 45 year plant lease announced Dec 8. In Japan, the certified hydrogen hubs at Yamanashi and Fukushima are scheduled to start supply in April 2028 under 15 year support terms, and Orica targets first hydrogen in early 2029."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "pv magazine Australia, Dec 7, 2026",
+     "url": "https://pv-magazine-australia.com/2026/12/07/orica-lands-150-million-loan-facility-to-support-50-mw-green-hydrogen-project"
+    },
+    {
+     "name": "Grafa, Dec 3, 2026",
+     "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+    },
+    {
+     "name": "gasworld, Dec 2026",
+     "url": "https://www.gasworld.com/story/developer-behind-1-1bn-jordan-green-ammonia-project-inks-45-year-land-lease/2264473.article/"
+    }
+   ]
+  }
  },
  "signals": [
   {
@@ -131,7 +173,51 @@
      "name": "American Nuclear Society, Nov 2, 2026",
      "url": "https://www.ans.org/news/2026-11-02/article-8548/centrus-sends-first-new-centrifuge-built-at-oak-ridge-to-piketon-plant/"
     }
-   ]
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "On Dec 19, 2025 Centrus said it had begun centrifuge manufacturing for commercial low enriched uranium at Piketon, Ohio, with machines built at its Oak Ridge, Tennessee factory. It then reported a $2.3 billion backlog of contingent LEU sales tied to construction milestones and more than $1.6 billion in cash at Sept 30, 2025. In November 2026 it shipped the first new centrifuge from Oak Ridge to Piketon, the first of thousands it plans to build.",
+       "Funding has come in layers. Centrus issued $1.2 billion of convertible notes in November 2024 and August 2025 and opened a $1 billion at the market offering. In January 2026 it announced plans to invest more than $560 million in the Oak Ridge factory, and it holds a $900 million Department of Energy award to produce HALEU at Piketon, the American Nuclear Society reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The Dec 7 update raised the top of 2026 capital deployment guidance by $150 million, to $650 million, and revenue guidance by $50 million at both ends, to $500 million to $550 million. The plan now runs to up to 96 cascades by 2033. Hiring targets rose to at least 225 net new employees across Oak Ridge and Piketon. The market still marked the shares down 10.05% to $75.11 on the day."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "US reactor operators that buy enrichment services are the end customers, and Centrus has said its sales contracts depend on meeting construction milestones. Other new US fuel cycle capacity is in a similar window: the Paducah laser enrichment plant received its NRC licence on Nov 30 and targets production in 2030, and DISA Uranium's planned Utah mill is expected to run by 2031.",
+       "Ohio is the main local beneficiary: Centrus has projected about 1,000 construction jobs and 300 operating jobs there, plus 150 existing jobs retained."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Centrus expects new Piketon capacity online in 2029. Its next earnings report is estimated for Feb 9, 2027, the first chance to see how the extra capital spend is funded."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Centrus Energy, Dec 19, 2025",
+      "url": "https://investors.centrusenergy.com/node/20536"
+     },
+     {
+      "name": "SP Angel market view, Dec 2, 2026",
+      "url": "https://www.share-talk.com/sp-angel-todays-market-view-wednesday-2nd-december-2026/"
+     },
+     {
+      "name": "Deseret News, Dec 3, 2026",
+      "url": "https://www.deseret.com/environment/2026/12/03/critical-minerals-recycling-plant-coming-to-utah/"
+     }
+    ]
+   }
   },
   {
    "id": "world",
@@ -161,7 +247,54 @@
      "name": "Tafs, Dec 7, 2026",
      "url": "https://tafs.uz/en/2026/12/07/eu-carbon-market-reform-clears-key-committee-stage-but-faces-epp-rebellion"
     }
-   ]
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Commission tabled its ETS revision on July 15, 2026. Rapporteur Peter Liese brokered a compromise with Renew, S&D, the Greens and the Left, announced around Dec 2. The committee approved all 15 compromise amendments before the final 54 to 31 vote. Without a revision, the current rules would cut permit supply to near zero by 2039, Reuters noted."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The Commission had proposed a 3.7% annual cap cut from 2031 and 1.7% from 2036. The committee version runs 3.8% from 2031, 3.7% from 2034, 2.7% from 2036 and 1.7% from 2039. It raises the share of revenue earmarked for decarbonisation to at least 75% from the Commission's 50%, and sets aside 400 million allowances for 2028 to 2030 for an Industrial Decarbonisation Bank and Investment Booster. EU carbon settled at €84.01 on Dec 4, within a 30 day range of €81.18 to €90.29, after the December contract fell 7.8% in one week in late November, CBAM News reported Nov 24.",
+       "The committee also cut the cap on international credits for 2036 to 2040 from 260 million to 140 million, would phase out free allocation for sectors exposed to competitors without a carbon price by 2038, more slowly than the Commission proposed, and added an export clause covering 114 million t of allowances."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Heavy industry: from 2031 free allowances need a board approved reduction plan, and the share tied only to that plan falls from 95% to zero by 2040. Waste incinerators enter from 2030, large yachts from 2029, and data centres face a Commission assessment by Jan 1, 2030. Permanent removal developers gain a compliance market from 2029, two years earlier than proposed. Within the EPP, the Italian, Spanish, French and Polish delegations opposed the deal."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Environment ministers meet Dec 11, where the presidency hopes to reach a Council position. The plenary vote is set for Dec 16 in Strasbourg, then trilogue talks begin. The last EU primary auction of 2026 is on Dec 14, and the Q4 CBAM certificate price is due Jan 4, 2027."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Wisevoter, Dec 7, 2026",
+      "url": "https://wisevoter.com/world/2026/12/07/eu-environment-committee-ets-reform-vote"
+     },
+     {
+      "name": "bsustainable, Dec 7, 2026",
+      "url": "https://bsustainable.today/articles/eu-carbon-slips-to-84-01-on-friday-ending-the-week-0-7-lower-daily-prices-auctions-and-ets-reform-compared"
+     },
+     {
+      "name": "CBAM News, Nov 24, 2026",
+      "url": "https://cbam.news/eu-carbon-allowances-fall-7-8-putting-fourth-quarter-cbam-price-in-focus/"
+     },
+     {
+      "name": "euperspectives, Dec 7, 2026",
+      "url": "https://euperspectives.eu/2026/12/eu-ets-reform-vote-industrial-investment/"
+     }
+    ]
+   }
   },
   {
    "id": "water",
