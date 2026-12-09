@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Malaysia's $2 billion H2ornbill hydrogen export plan is scrapped after missing Japan's subsidy](https://carbonenergynexus.com/): December 8, 2026. US$2 billion of export hydrogen is off the table: Malaysia's H2ornbill project with ENEOS and Sumitomo was cancelled after it missed Japan's subsidy, Bloomberg reported Dec 8.
-- [Capital: Centrus raises its capital plan and targets up to 96 enrichment cascades by 2033](https://carbonenergynexus.com/news/2026-12-08/centrus-raises-its-capital-plan-and-targets-up-to-96-enrichment.html)
-- [Regulation: EU environment committee backs carbon market reform 54 to 31, with removals in from 2029](https://carbonenergynexus.com/news/2026-12-08/eu-environment-committee-backs-carbon-market-reform-54-to-31-with.html)
-- [Water: UAE plans to more than double its desalinated water reserve as the UN Water Conference opens](https://carbonenergynexus.com/news/2026-12-08/uae-plans-to-more-than-double-its-desalinated-water-reserve-as-the-un.html)
-- [Capital: Korea's Eximbank lends Doosan $520 million for a factory built to make SMRs](https://carbonenergynexus.com/news/2026-12-08/korea-s-eximbank-lends-doosan-520-million-for-a-factory-built-to-make.html)
-- [Markets: Germany awards 2.52 GW of onshore wind at an average 4.48 cents a kWh](https://carbonenergynexus.com/news/2026-12-08/germany-awards-2-52-gw-of-onshore-wind-at-an-average-4-48-cents-a-kwh.html)
+- [Permian oil output could face limits within five years as wastewater disposal fills up, NPC study warns](https://carbonenergynexus.com/): December 9, 2026. Permian oil producers could face output limits within five years as disposal space for more than 20 million barrels a day of wastewater runs short. That is the warning in a National Petroleum Council study released Dec 7.
+- [Capital: Ormat and the Wilks family's Oriah team up on up to 1 GW of enhanced geothermal in Idaho and Oregon](https://carbonenergynexus.com/news/2026-12-09/ormat-and-the-wilks-family-s-oriah-team-up-on-up-to-1-gw-of-enhanced.html)
+- [Projects: France adds eight EPR2 reactors to its new build plan, bringing the total to 14](https://carbonenergynexus.com/news/2026-12-09/france-adds-eight-epr2-reactors-to-its-new-build-plan-bringing-the.html)
+- [Regulation: EU opens a €500 million hydrogen auction, its third under the Hydrogen Bank](https://carbonenergynexus.com/news/2026-12-09/eu-opens-a-500-million-hydrogen-auction-its-third-under-the-hydrogen.html)
+- [Water: UN Water Conference opens in Abu Dhabi with $43.2 billion in UAE water financing](https://carbonenergynexus.com/news/2026-12-09/un-water-conference-opens-in-abu-dhabi-with-43-2-billion-in-uae-water.html)
+- [Markets: PJM's 2029/30 capacity auction opens after FERC refuses to delay it over data center demand](https://carbonenergynexus.com/news/2026-12-09/pjm-s-2029-30-capacity-auction-opens-after-ferc-refuses-to-delay-it.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 9, 2026: Permian oil output could face limits within five years as wastewater disposal fills up, NPC study warns](https://carbonenergynexus.com/archive/2026-12-09.html)
 - [December 8, 2026: Malaysia's $2 billion H2ornbill hydrogen export plan is scrapped after missing Japan's subsidy](https://carbonenergynexus.com/archive/2026-12-08.html)
 - [December 7, 2026: Next-gen geothermal heads into its proof year as Sage cuts water losses and Meta asks for 5 GW](https://carbonenergynexus.com/archive/2026-12-07.html)
 - [December 6, 2026: Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/archive/2026-12-06.html)

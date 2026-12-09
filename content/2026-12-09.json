@@ -1,0 +1,1066 @@
+{
+ "date": "2026-12-09",
+ "date_long": "December 9, 2026",
+ "edition": 22,
+ "lead": {
+  "kicker": "Produced water",
+  "headline": "Permian oil output could face limits within five years as wastewater disposal fills up, NPC study warns",
+  "dek": "A National Petroleum Council study for the Energy Department says the basin makes more than 20 million barrels of salty water a day and is nearing the limits of underground disposal. It calls for basin wide water planning, more recycling and treated water for farms and data centers.",
+  "body": [
+   "The Permian Basin of West Texas and southeast New Mexico produces more than 20 million barrels a day of salt and chemical laden water and is nearing the limits of its disposal capacity, a 452 page National Petroleum Council study released Dec 7 found, Bloomberg reported. If nothing is done within five years, localized disposal limits could lower oil and gas output. \"If the situation continues unabated, curtailment of Permian Basin production will be necessary,\" the report says. Energy Secretary Chris Wright requested the study last year.",
+   "S&P Global put Permian produced water above 22 million barrels a day, with some wells making more than five barrels of water for every barrel of oil. Pipeline disposal in the Delaware Basin costs $3.75 to $7.50 per barrel of oil, more by truck. Devon Energy's Doug Klepacki, who worked on the study, said production impacts could come within five years and would be local. S&P Global Energy CERA expects Permian crude to average 6.7 million b/d in 2026 and 7.1 million b/d in 2031.",
+   "The council wants water managed as a basin scale system rather than well by well, along with modern rules, shared data, more recycling and advanced treatment so water can go to irrigation and to cooling for power plants and data centers. It says treatment and desalination are essential but not sufficient on their own, and that projects should publish data and accept independent review. Texas regulators are working on permits to release treated water into the Pecos River watershed."
+  ],
+  "nexus": {
+   "electrons": "Treated water is pitched for data center and power plant cooling; Texas Pacific's Orla desalination plant alone needs 5.5 MW.",
+   "molecules": "Permian crude is forecast at 6.7 million b/d in 2026, rising to 7.1 million b/d in 2031, per S&P Global Energy CERA.",
+   "pore": "Disposal zones are filling. Texas has cut injection where pressure rose and quakes followed.",
+   "water": "More than 20 million barrels of produced water a day; some wells make over five barrels per barrel of oil."
+  },
+  "use": [
+   {
+    "who": "Investors",
+    "text": "Disposal costs of $3.75 to $7.50 per barrel of oil sit inside Permian margins. Check each operator's water plan."
+   },
+   {
+    "who": "Regulators",
+    "text": "The council asks for basin wide planning, shared data and clear rules for discharge and land use."
+   },
+   {
+    "who": "Industry",
+    "text": "Recycling already meets about 70% of Permian frac water needs. The rest still goes underground."
+   },
+   {
+    "who": "Founders",
+    "text": "Treatment alone will not close the gap, the study says. Tools for data, monitoring and reuse are in scope too."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Insurance Journal, citing Bloomberg, Dec 8, 2026",
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/08/894861.htm"
+   },
+   {
+    "name": "S&P Global Commodity Insights, Dec 7, 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120726-permian-basin-oil-output-faces-threat-from-water-disposal-crunch-npc-report"
+   },
+   {
+    "name": "US Department of Energy, Dec 7, 2026",
+    "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Energy Secretary Chris Wright asked the National Petroleum Council for the study last year, and the council presented it on Dec 7, 2026 alongside a second report on natural gas storage. Texas has been building the legal path for reuse for five years. The state environmental agency, TCEQ, took over permitting of treated produced water discharges from EPA in 2021 and has accepted discharge applications since 2024, but had issued none as of August 2026. Texas Pacific Water Resources applied in 2024 to discharge into Salt Creek, a Pecos River tributary. The 2025 legislative session moved authority over land application of treated water from the Railroad Commission to TCEQ."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Bloomberg cited more than 20 million barrels a day; S&P Global put it above 22 million. That is nearly 1 billion gallons a day, the figure the Texas Tribune used in August. Recycling already covers about 70% of the Permian's fracking water needs, Forbes reported from the study, so the gap is the water that has nowhere to go but disposal wells. Desalination at scale is still small next to the flow: Texas Pacific's freeze desalination plant at Orla treats 10,000 barrels a day, recovers about half as clean water and sends the rest back underground as brine."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Operators in the most pressured parts of the basin face rising disposal costs first. Devon's Doug Klepacki said impacts would be localized. Water midstream companies and landowners with pore space and pipelines gain bargaining power. The Railroad Commission has already reduced injection in a seismic response area, which shows the limit is set by regulators as much as by geology. Farmers and data center developers are the proposed users of treated water, but the council says public confidence is needed and projects should publish data."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The first Pecos watershed discharge permits from TCEQ would mark the start of a new generation of treatment plants. The council's own warning window is five years. Watch Texas and New Mexico rulemaking on discharge and land application, and the recycling rates operators report in 2027."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Forbes, Dec 8, 2026",
+     "url": "https://www.forbes.com/sites/daneberhart/2026/12/08/infrastructure-behind-americas-energy-advantage-is-falling-behind/"
+    },
+    {
+     "name": "Texas Tribune and Inside Climate News, Aug 21, 2026",
+     "url": "https://www.texastribune.org/2026/08/21/texas-oil-gas-wastewater-produced-water-disposal/"
+    },
+    {
+     "name": "WaterTech Online, Dec 8, 2026",
+     "url": "https://www.watertechonline.com/news-reports/news/55423903/doe-releases-key-produced-water-study"
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "label": "Permian produced water",
+   "value": "20M+ bbl/d",
+   "note": "Disposal near limits, NPC study",
+   "source": {
+    "name": "Insurance Journal, citing Bloomberg, Dec 8, 2026",
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/08/894861.htm"
+   }
+  },
+  {
+   "label": "EU carbon auction",
+   "value": "€83.37/t",
+   "note": "2.792M spot permits sold Dec 8",
+   "source": {
+    "name": "Reuters via TradingView, Dec 8, 2026",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-12-08:newsml_APNBXWJW6:0-european-union-auctions-2-792-mln-spot-carbon-permits-at-83-37-eur-t/"
+   }
+  },
+  {
+   "label": "US gas storage deliverability",
+   "value": "+1%",
+   "note": "vs 37% demand growth in a decade",
+   "source": {
+    "name": "Forbes, Dec 8, 2026",
+    "url": "https://www.forbes.com/sites/daneberhart/2026/12/08/infrastructure-behind-americas-energy-advantage-is-falling-behind/"
+   }
+  },
+  {
+   "label": "Water financing, UAE",
+   "value": "$43.2bn",
+   "note": "Secured as UN Water Conference opens",
+   "source": {
+    "name": "UN Water Conference UAE, Dec 8, 2026",
+    "url": "https://www.unwaterconferenceuae.com/en/news/press-releases/uae-welcomes-the-world-2026-un-water-conference"
+   }
+  },
+  {
+   "label": "LME copper close",
+   "value": "$12,057.5/t",
+   "note": "Dec 7, down 2.65%",
+   "source": {
+    "name": "SMM, Dec 8, 2026",
+    "url": "https://news.metal.com/newscontent/HYPSI5SS65QPCIUYWUB5BZHWF3NUZYU64O323OY-us-government-shutdown-risk-rises-copper-prices-consolidate-and-edge-down-smm-copper-morning-meeting-summary"
+   }
+  },
+  {
+   "label": "Uranium spot",
+   "value": "$89.95/lb",
+   "note": "Week to Dec 4, up $0.95",
+   "source": {
+    "name": "FNArena, Dec 8, 2026",
+    "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+   }
+  }
+ ],
+ "briefs": [
+  {
+   "id": "money",
+   "lane": "Capital",
+   "headline": "Ormat and the Wilks family's Oriah team up on up to 1 GW of enhanced geothermal in Idaho and Oregon",
+   "text": "Ormat Technologies and Oriah Geothermal signed a joint development agreement on Dec 7 for up to two enhanced geothermal projects with combined capacity of up to 1 GW on private land in Idaho and Oregon, ThinkGeoEnergy reported. Ormat gets exclusive access to evaluate about 185,000 acres and can select up to 20,000 acres for development. Ormat leads engineering, permitting, interconnection, offtake, financing, construction and operation; Oriah, part of Dan and Farris Wilks' Leon Power platform, supplies the land, invests as a minority partner and leads any data center development on adjacent land. Ormat may take a minority stake in those data centers.",
+   "use": [
+    {
+     "who": "Investors",
+     "text": "Ormat now pairs land deals, acquisitions and partner wells. The 1 GW depends on resource tests."
+    },
+    {
+     "who": "Data center developers",
+     "text": "Powered land next to geothermal plants is becoming a product. Expect more landowner deals."
+    }
+   ],
+   "sources": [
+    {
+     "name": "ThinkGeoEnergy, Dec 7, 2026",
+     "url": "https://www.thinkgeoenergy.com/ormat-and-oriah-sign-join-development-agreement-for-enhanced-geothermal-in-western-us/"
+    },
+    {
+     "name": "SMM, Dec 9, 2026",
+     "url": "https://news.metal.com/newscontent/7KV7JSL2IGMRA6YWKLSJTTRH365GOZIN5MADX7A-ormat-and-oriah-announce-us-geothermal-development-deal-for-up-to-1-gw"
+    },
+    {
+     "name": "Blackridge Research, Dec 2026",
+     "url": "https://www.blackridgeresearch.com/news-releases/ormat-signs-a-joint-development-deal-with-wilks-linked-oriah-to-pursue-up-to-1-gw-of-enhanced-geothermal-power"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Ormat has been building an enhanced geothermal pipeline in three ways. It partners at existing Nevada fields, with SLB at Desert Peak and Sage Geosystems at Blue Mountain. It buys assets: on Dec 2 it filed an 8-K for the purchase of the Coso complex in California at a $290 million base price, with an earnout of $200,000 per MW of enhanced geothermal operating there by 2035. And it now signs land deals, starting with Oriah on Dec 7."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Ormat's generating portfolio is 1,853 MW, of which 1,358 MW is geothermal and solar and 495 MW is US energy storage, Blackridge Research reported. Its stated targets are 100 MW of operating enhanced geothermal in 2030 to 2031 and 1 GW by 2033 to 2035, so the Oriah land alone is sized to match the long range goal. For scale, Coso ran at about 105 MW net in 2025, and Fervo's first 33 MW GeoBlock at Cape Station in Utah has operated since Sept 30, Fortune reported Dec 5."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Ormat carries the resource risk, permitting and grid connection, and the capital. Oriah and the Wilks family, which built the Frac Tech and ProFrac fracking businesses, contribute land and a minority investment. Data center developers that want firm, low carbon power in the interior West are the intended buyers, though Ormat keeps the right to sell power elsewhere. Next generation geothermal shares have been volatile: Fervo stock was down about 65% from its May IPO as of Dec 5 while up nearly 40% in the prior month."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "No timetable for the Idaho and Oregon projects has been published; development depends on resource evaluation. Coso still needs FERC and antitrust approvals before it closes. Ormat's next checkpoint is its 2030 to 2031 target of 100 MW of operating enhanced geothermal."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+     },
+     {
+      "name": "Fortune, Dec 5, 2026",
+      "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "lane": "Projects",
+   "headline": "France adds eight EPR2 reactors to its new build plan, bringing the total to 14",
+   "text": "President Emmanuel Macron confirmed eight more EPR2 reactors on Dec 8 after a Nuclear Policy Council meeting at the Élysée, AFP reported. Euronews named the sites as Chinon, Nogent-sur-Seine, Blayais and Creys-Mépieu, two reactors each, and EDF was asked to study more units at Belleville, Tricastin and Golfech. The first six, at Penly, Gravelines and Bugey, are due to enter service between 2038 and 2043. EDF estimates those six at nearly €73 billion in 2020 prices, about €100 billion with inflation. No cost or timetable has been given for the eight. A public loan would cover 60% of construction costs.",
+   "use": [
+    {
+     "who": "Suppliers",
+     "text": "Fourteen large reactors over two decades means a long order book. Capacity, not demand, is the constraint."
+    },
+    {
+     "who": "Investors",
+     "text": "Cost and schedule for the eight are open. The financing model of the first six is the template."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Arab News, citing AFP, Dec 8, 2026",
+     "url": "https://www.arabnews.com/world/macron-sets-france-on-course-for-major-nuclear-expansion-3015696"
+    },
+    {
+     "name": "Euronews, Dec 7, 2026",
+     "url": "https://www.euronews.com/2026/12/07/macron-to-confirm-eight-new-reactors-amid-debate-over-frances-nuclear-revival"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Macron announced six EPR2 reactors with an option for eight more in Belfort in February 2022. In March 2025 the Nuclear Policy Council agreed a subsidised state loan for at least half of the first six and a contract for difference capped at €100 per MWh in 2024 value, World Nuclear News reported. In March 2026 the council asked EDF for studies on the next eight by the end of 2026. Macron told Politico on Dec 1 that the announcement was days away."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The cost estimate for the first six has climbed from €51.7 billion to €67.4 billion in 2023 and €72.8 billion in December 2025, all in 2020 prices. France runs 57 reactors at 18 stations, which supplied about 68% of its electricity in 2025. The last new unit, Flamanville 3, connected to the grid in December 2024, 17 years after construction began. Grid operator RTE says demand could rise 80% by 2050, and France earned €5.4 billion net from power exports in 2025."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "EDF carries the build risk, and the Court of Auditors warned in November about its finances. Savers are indirectly exposed: the loan draws on Livret A savings through the Caisse des Dépôts, which critics say could squeeze social housing finance. EDF's finance chief says the programme would create 30,000 direct jobs. Cooling water for new units in a warmer climate is among the concerns raised."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "EDF is expected to take a final investment decision on the first six by the end of 2026. RTE's assessment of five energy scenarios is due in early 2027, and the presidential election is about five months away; France Unbowed has pledged to scrap the programme if its candidate wins."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "World Nuclear News, Mar 18, 2025",
+      "url": "https://world-nuclear-news.org/articles/edf-may-get-state-loan-for-six-new-reactors"
+     },
+     {
+      "name": "Nuclear Engineering International, Mar 17, 2026",
+      "url": "https://www.neimagazine.com/news/france-confirms-nuclear-expansion-plan/"
+     },
+     {
+      "name": "The Connexion, Dec 3, 2026",
+      "url": "https://www.connexionfrance.com/politics/macron-to-announce-eight-new-nuclear-reactors-in-france-where-will-they-be/833266"
+     }
+    ]
+   }
+  },
+  {
+   "id": "h2-auction",
+   "lane": "Regulation",
+   "headline": "EU opens a €500 million hydrogen auction, its third under the Hydrogen Bank",
+   "text": "The European Commission opened a €500 million hydrogen auction on Dec 8, pv magazine reported. €350 million is reserved for renewable hydrogen and €150 million for renewable or low carbon electrolytic hydrogen, funded from EU ETS revenue, with closing planned for February 2027. Draft terms published in July set a ceiling of €4 per kg, a minimum of 5 MW of new electrolysis, ten years of support and at least 75% of electrolysers and stacks from outside China. The last round shows the risk: awarded electrolysis fell from 2.3 GW to 380 MW secured as projects withdrew.",
+   "use": [
+    {
+     "who": "Developers",
+     "text": "Winners need financial close 2.5 years after signing, under the draft terms. Bid what you can build."
+    },
+    {
+     "who": "Electrolyser makers",
+     "text": "The 75% non-China rule favours European and other suppliers. Check stack origin early."
+    }
+   ],
+   "sources": [
+    {
+     "name": "pv magazine, Dec 8, 2026",
+     "url": "https://www.pv-magazine.com/2026/12/08/european-commission-opens-e500-million-hydrogen-auction/"
+    },
+    {
+     "name": "European Commission, IF26 Hydrogen Auction",
+     "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if26-hydrogen-auction_en"
+    },
+    {
+     "name": "HYZ Energy, Dec 2026",
+     "url": "https://www.hyzenergy.com/blog/european-hydrogen-bank-auction-results"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "lane": "Water",
+   "headline": "UN Water Conference opens in Abu Dhabi with $43.2 billion in UAE water financing",
+   "text": "The 2026 UN Water Conference opened Dec 8 at ADNEC in Abu Dhabi, co-hosted by the UAE and Senegal, and runs to Dec 10. The UAE said its financial, development and philanthropic institutions have secured $43.2 billion in water financing, without a breakdown by recipient. The UN General Assembly adopted a resolution to hold the conference every three years; the next is in Dushanbe, Tajikistan, in 2028. About 2.1 billion people lack safely managed drinking water and 3.4 billion lack safely managed sanitation, The National reported.",
+   "use": [
+    {
+     "who": "Water utilities",
+     "text": "Ask which projects the $43.2 billion reaches. No allocation has been published."
+    },
+    {
+     "who": "Founders",
+     "text": "A three year conference cycle gives water tech a fixed global calendar to build to."
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN Water Conference UAE, Dec 8, 2026",
+     "url": "https://www.unwaterconferenceuae.com/en/news/press-releases/uae-welcomes-the-world-2026-un-water-conference"
+    },
+    {
+     "name": "The National, Dec 9, 2026",
+     "url": "https://www.thenationalnews.com/news/uae/2026/12/09/president-sheikh-mohamed-and-senegal-leader-say-abu-dhabi-water-summit-can-bring-world-together/"
+    }
+   ]
+  },
+  {
+   "id": "pjm",
+   "lane": "Markets",
+   "headline": "PJM's 2029/30 capacity auction opens after FERC refuses to delay it over data center demand",
+   "text": "PJM's base residual auction for the 2029/30 delivery year opens Dec 9 after FERC, in a Dec 3 order, denied a motion from five consumer advocates to postpone it. The Maryland, Ohio, Pennsylvania, Delaware and Illinois advocates filed a complaint Nov 27 asking that data center demand be split into its own auction, with data center companies paying for their own capacity. FERC also denied PJM's request for more time to answer. Comments are due Dec 17, and results are expected Dec 22.",
+   "use": [
+    {
+     "who": "Data center developers",
+     "text": "Who pays for new load is now before FERC. Plan for capacity costs that land on you."
+    },
+    {
+     "who": "Generators",
+     "text": "The auction runs on current rules. A FERC ruling could change future rounds."
+    }
+   ],
+   "sources": [
+    {
+     "name": "News USA Today, Dec 8, 2026",
+     "url": "https://news-usa.today/ferc-denies-delay-of-pjm-capacity-auction-sets-dec-17-briefing-deadline/"
+    },
+    {
+     "name": "Energy News Beat, Nov 2026",
+     "url": "https://energynewsbeat.co/electrical-generation/five-consumer-advocates-ask-ferc-to-delay-pjm-auction-over-data-center-costs/"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "name": "Doug Klepacki",
+   "role": "Devon Energy, on the NPC produced water study",
+   "text": "Said the Permian could see impacts on oil and gas production within five years, and that they would be localized.",
+   "source": {
+    "name": "S&P Global Commodity Insights, Dec 7, 2026",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120726-permian-basin-oil-output-faces-threat-from-water-disposal-crunch-npc-report"
+   }
+  },
+  {
+   "name": "Doron Blachar",
+   "role": "CEO, Ormat Technologies",
+   "text": "Called the Oriah deal an important step for Ormat's next generation geothermal strategy and said the model could be repeated with other large Western landowners.",
+   "source": {
+    "name": "ThinkGeoEnergy, Dec 7, 2026",
+    "url": "https://www.thinkgeoenergy.com/ormat-and-oriah-sign-join-development-agreement-for-enhanced-geothermal-in-western-us/"
+   }
+  },
+  {
+   "name": "Claude Laruelle",
+   "role": "Chief financial officer, EDF",
+   "text": "Said the reactor programme would create 30,000 direct jobs.",
+   "source": {
+    "name": "Euronews, Dec 7, 2026",
+    "url": "https://www.euronews.com/2026/12/07/macron-to-confirm-eight-new-reactors-amid-debate-over-frances-nuclear-revival"
+   }
+  }
+ ],
+ "research": [
+  {
+   "title": "Produced Water: Rethinking Challenges and Expanding Solutions",
+   "by": "National Petroleum Council, for the US Department of Energy",
+   "date": "Dec 7, 2026",
+   "text": "Finds Permian disposal near capacity and says production curtailment will be needed if nothing changes. Calls for basin scale management, more recycling and treated water for reuse.",
+   "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas"
+  },
+  {
+   "title": "Recognizing the Value of Natural Gas Storage in Delivering Energy Reliability and Affordability",
+   "by": "National Petroleum Council",
+   "date": "Dec 7, 2026",
+   "text": "US gas demand including exports grew about 37% in a decade while storage deliverability grew about 1%. Six recommendations, including regional stress tests and clearer cost recovery for generators.",
+   "url": "https://www.forbes.com/sites/daneberhart/2026/12/08/infrastructure-behind-americas-energy-advantage-is-falling-behind/"
+  },
+  {
+   "title": "Emissions from gas powered data centres in Alberta",
+   "by": "DeSmog, with Carleton University's Energy and Emissions Research Lab",
+   "date": "Dec 3, 2026",
+   "text": "Estimates 76 to 128 Mt CO2e a year if proposed gas powered data centres are built, with methane counted over 20 years. The authors call the estimates rough.",
+   "url": "https://www.desmog.com/2026/12/03/revealed-alberta-ai-data-centre-emissions-could-exceed-entire-oil-patch/"
+  }
+ ],
+ "calendar": [],
+ "calendar_sources": [],
+ "social": {
+  "kicker": "Morning: the nexus",
+  "format": "question",
+  "question": {
+   "ask": "What should the Permian do with its oilfield wastewater?",
+   "a": "Treat it and reuse it above ground",
+   "b": "Keep injecting it underground",
+   "fact": "NPC study, Dec 7: over 20 million barrels a day."
+  },
+  "headline": "Permian wastewater could cap oil output",
+  "points": [
+   "20M+ barrels of water a day",
+   "Over 5 barrels per barrel in some wells",
+   "Curbs possible within five years"
+  ],
+  "watch": "Recycling already meets about 70% of frac needs.",
+  "caption": "Permian oil producers could face output limits within five years as disposal space for more than 20 million barrels a day of wastewater runs short. That is the warning in a National Petroleum Council study released Dec 7.\n\nWhat should the Permian do with its oilfield wastewater? A: treat it and reuse it above ground. B: keep injecting it underground. A or B?\n\nRead the nexus angle at carbonenergynexus.com\n\n#ProducedWater #Permian #OilAndGas #Water #Energy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "number",
+   "stat": {
+    "value": "1 GW",
+    "label": "Enhanced geothermal that Ormat and Oriah may build on private land in Idaho and Oregon."
+   },
+   "headline": "Ormat eyes up to 1 GW of new geothermal",
+   "points": [
+    "185,000 acres to evaluate",
+    "Data centers planned next door",
+    "Wilks family is minority investor"
+   ],
+   "watch": "Ormat targets 100 MW of operating EGS by 2030 to 2031.",
+   "caption": "Idaho and Oregon, Dec 7: Ormat and the Wilks family's Oriah Geothermal agreed to evaluate up to 1 GW of enhanced geothermal on 185,000 acres, with data centers planned next door. Ormat leads the build; Oriah brings the land.\n\nWhy it matters for capital: carbonenergynexus.com\n\n#Geothermal #DataCenters #EnergyTransition #Capital #Power"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "versus": {
+    "title": "France's EPR2 reactor plan",
+    "a": {
+     "label": "Planned before Dec 8",
+     "value": "6",
+     "n": 6
+    },
+    "b": {
+     "label": "Planned now",
+     "value": "14",
+     "n": 14
+    },
+    "note": "Macron confirmed eight more EPR2 units on Dec 8. The first six are due to enter service between 2038 and 2043."
+   },
+   "headline": "France raises its new reactor plan to 14",
+   "points": [
+    "Eight more EPR2 units confirmed",
+    "First six near €73bn, 2020 prices",
+    "Service from 2038 to 2043"
+   ],
+   "watch": "EDF's FID on the first six is due by end 2026.",
+   "caption": "14 new reactors: France added eight EPR2 units on Dec 8 to the six already planned, at Chinon, Nogent-sur-Seine, Blayais and Creys-Mépieu. The first six alone are estimated at nearly €73 billion in 2020 prices.\n\nToday's edition: carbonenergynexus.com\n\n#Nuclear #France #EDF #EnergySecurity #Power"
+  }
+ },
+ "minerals": {
+  "intro": "India starts its first rare earth magnet plant next week, a South African rare earths study shows a 68% margin, Pentagon waivers weigh on US rare earth stocks, Congo's cobalt export halt holds, copper slips and uranium spot edges up.",
+  "items": [
+   {
+    "symbol": "Nd",
+    "name": "Rare earths",
+    "headline": "India's first rare earth magnet plant starts production Dec 14",
+    "text": "Midwest Energy's plant at Bollaram near Hyderabad will begin NdFeB magnet production on Dec 14 with 500 t a year of initial capacity and commercial sales from January 2027, Coal and Mines Minister G Kishan Reddy said Dec 8. The Rs 250 crore plant uses oxides from state owned IREL. Midwest holds a letter of intent for 1,200 t a year under India's Rs 7,280 crore magnet scheme, which targets 6,000 t a year.",
+    "sources": [
+     {
+      "name": "PSU Watch, Dec 8, 2026",
+      "url": "https://psuwatch.com/newsupdates/indias-first-rare-earth-permanent-magnet-plant-to-begin-production-on-december-14"
+     }
+    ]
+   },
+   {
+    "symbol": "Pr",
+    "name": "Rare earths",
+    "headline": "Phalaborwa study shows a 68% EBITDA margin for NdPr from gypsum stacks",
+    "text": "A prefeasibility study for Rainbow Rare Earths' Phalaborwa project in South Africa, released Dec 9, shows a 14.1 year life, average output of 1,629 t a year of separated NdPr oxide and average EBITDA of US$203.8 million at a 68% margin. A definitive study is targeted for the second half of 2027; capex was not published in the report summary.",
+    "sources": [
+     {
+      "name": "Mining.com.au, Dec 9, 2026",
+      "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+     }
+    ]
+   },
+   {
+    "symbol": "§",
+    "name": "Minerals policy",
+    "headline": "Pentagon plans case by case waivers on the Jan 1 Chinese magnet ban",
+    "text": "The Pentagon plans case by case waivers for Chinese sourced material despite the defense ban that starts Jan 1, 2027, Bloomberg reported Dec 4. MP Materials closed down 4.9% at $39.78 and USA Rare Earth down 4.1% at $7.67 that day. Contractors must show exhaustive efforts to find compliant supply. China's pause on parts of its export controls runs to Jan 10.",
+    "sources": [
+     {
+      "name": "Discovery Alert, citing Bloomberg, Dec 7, 2026",
+      "url": "https://discoveryalert.com/analysis/rare-earth-stocks-pentagon-waivers-december-2026/"
+     }
+    ]
+   },
+   {
+    "symbol": "Co",
+    "name": "Cobalt",
+    "headline": "Congo's cobalt export halt takes hold as intermediate prices slip",
+    "text": "Congo's ARECOMS suspended all cobalt exports from Nov 30 with no end date and will reassess after four months; unshipped volumes from the 96,600 t 2026 quota do not carry over, Ecofin reported. Cobalt had fallen to $33,525 a tonne by Nov 20. On Dec 8 SMM said hydroxide targets slipped to $18 to $19 per lb from about $20, and refined futures fell to around 330,000 yuan.",
+    "sources": [
+     {
+      "name": "Ecofin Agency, Nov 24, 2026",
+      "url": "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply"
+     },
+     {
+      "name": "SMM, Dec 8, 2026",
+      "url": "https://news.metal.com/newscontent/DWC2ORVE2SKREFADC34FOUCCZMLZIDPBKKDR72A-smm-cobalt-lithium-morning-meeting-summary-lithium-prices-consolidate-at-lows-cobalt-prices-pull-back-and-new-energy-demand-remains-under-pressure"
+     }
+    ]
+   },
+   {
+    "symbol": "Cu",
+    "name": "Copper",
+    "headline": "LME copper falls 2.65% as Deutsche Bank sees flat mine supply",
+    "text": "LME copper closed at $12,057.5 a tonne on Dec 7, down 2.65%, after touching $12,406.5, SMM reported Dec 8, citing US government shutdown risk. Deutsche Bank sees global copper ore supply nearly flat for a second year because of weather, operating problems and falling grades. Lithium carbonate held near 86,000 yuan a tonne in China.",
+    "sources": [
+     {
+      "name": "SMM, Dec 8, 2026",
+      "url": "https://news.metal.com/newscontent/HYPSI5SS65QPCIUYWUB5BZHWF3NUZYU64O323OY-us-government-shutdown-risk-rises-copper-prices-consolidate-and-edge-down-smm-copper-morning-meeting-summary"
+     },
+     {
+      "name": "SMM, Dec 8, 2026",
+      "url": "https://news.metal.com/newscontent/DWC2ORVE2SKREFADC34FOUCCZMLZIDPBKKDR72A-smm-cobalt-lithium-morning-meeting-summary-lithium-prices-consolidate-at-lows-cobalt-prices-pull-back-and-new-energy-demand-remains-under-pressure"
+     }
+    ]
+   },
+   {
+    "symbol": "U",
+    "name": "Uranium",
+    "headline": "Uranium spot edges up to $89.95 while term price holds at $99",
+    "text": "TradeTech's weekly spot indicator rose $0.95 to $89.95 a pound in the week to Dec 4, inside the $89 to $93 range held since September, and the long term indicator stayed at $99, FNArena reported Dec 8. GLE's Paducah laser enrichment project has up to $28.5 million from the Energy Department and a $98.9 million Kentucky incentive package.",
+    "sources": [
+     {
+      "name": "FNArena, Dec 8, 2026",
+      "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+     }
+    ]
+   }
+  ]
+ },
+ "innovation": [
+  {
+   "name": "Reactive carbon capture electrolyser runs 1,000 hours",
+   "org": "Northwestern University and Caltech",
+   "kind": "Academia",
+   "date": "Dec 3, 2026",
+   "text": "A Nature Energy paper from Ted Sargent's lab reports an electrolyser that turned captured CO2 into carbon monoxide for 1,000 hours at about 1 volt, using 22 GJ per tonne of CO against 35 to 40 GJ for conventional routes. Earlier versions typically failed within about 100 hours. Cost estimates are modeled.",
+   "url": "https://www.mccormick.northwestern.edu/news/articles/2026/12/new-approach-improves-carbon-capture-conversion/"
+  },
+  {
+   "name": "Watching lithium metal batteries lose charge at rest",
+   "org": "UCLA and KAIST",
+   "kind": "Academia",
+   "date": "Dec 8, 2026",
+   "text": "A Science Advances study used electrified cryo electron microscopy to watch the protective layer on lithium metal thin during discharge and regrow on charging. A different electrolyte salt reduced the thinning, and a five minute electric field on a discharged cell sped capacity recovery.",
+   "url": "https://cnsi.ucla.edu/december-8-2026-ucla-led-study-uncovers-never-before-seen-battery-processes"
+  },
+  {
+   "name": "Direct air capture without high heat",
+   "org": "Northern Arizona University",
+   "kind": "Academia",
+   "date": "Dec 4, 2026",
+   "text": "Researchers Stephano Sinyangwe and Jennifer Wade described in Cell Press Blue a capture method built on a commercial ion exchange resin that avoids the high temperature step of liquid systems. No capture rates were published; a physical prototype is next.",
+   "url": "https://interestingengineering.com/innovation/new-tech-capture-carbon-without-heat"
+  },
+  {
+   "name": "Factory built sodium cooled reactors",
+   "org": "Aalo Atomics",
+   "kind": "Private",
+   "date": "Dec 8, 2026",
+   "text": "After its test reactor reached criticality in Idaho on July 4, the Austin company plans plants of five 10 to 20 MW reactors shipped by truck and a goal of 100 reactors a year by 2030, NPR reported.",
+   "url": "https://www.wbgo.org/npr-news/2026-12-08/inside-one-companys-plans-to-mass-produce-nuclear-power"
+  }
+ ],
+ "tracker": [
+  {
+   "name": "Northern Lights Phase II",
+   "where": "Norway",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+   "source": {
+    "name": "Briefs Finance, Nov 24, 2026",
+    "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+   },
+   "url": "https://norlights.com/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Porthos",
+   "where": "Netherlands",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+   "source": {
+    "name": "Porthos, Nov 19, 2026",
+    "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+   },
+   "url": "https://www.porthosco2.nl/en/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Pathways CCS",
+   "where": "Alberta, Canada",
+   "type": "Capture, pipeline, storage",
+   "stage": 3,
+   "last": "Carney's Dec 3 Net-Zero Action Agenda video cited Pathways; the Major Projects Office credits the strategy with 16 Mt a year of cuts by 2045 and the CCS project with about 6 Mt a year stored by 2035; definitive agreements still not announced",
+   "source": {
+    "name": "EnergyNow, Dec 3, 2026",
+    "url": "https://energynow.ca/2026/12/carney-releases-climate-action-plan-says-canada-can-build-major-energy-projects-while-cutting-greenhouse-gas-emissions-summary-watch-his-forward-guidance-video/"
+   },
+   "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Havstjerne",
+   "where": "Norwegian North Sea",
+   "type": "Storage",
+   "stage": 3,
+   "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+   },
+   "url": "https://harbourenergy.com/operations/ccs/norway",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Cape Station",
+   "where": "Beaver County, Utah",
+   "type": "Enhanced geothermal power",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "First 33 MW GeoBlock operating since Sept 30; Fervo has raised the site's potential to 8.4 GW; shares down about 65% since the May IPO amid disclosure litigation, though up nearly 40% in the past month (Fortune, Dec 5)",
+   "url": "https://fervoenergy.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "Project Obsidian",
+   "where": "Central Oregon",
+   "type": "Superhot geothermal power",
+   "sector": "Geothermal",
+   "stage": 4,
+   "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "source": {
+    "name": "Bend Bulletin, Nov 17, 2026",
+    "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+   }
+  },
+  {
+   "name": "Tampere e-methane plant",
+   "where": "Tampere, Finland",
+   "type": "E-methane from renewable hydrogen and biogenic CO2",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+   "url": "https://ren-gas.com/",
+   "source": {
+    "name": "Hydrogen Central, Nov 21, 2026",
+    "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+   }
+  },
+  {
+   "name": "Long Mott Generating Station",
+   "where": "Seadrift, Texas",
+   "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the federal permitting law, which revises nuclear licensing, was signed Dec 3",
+   "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+   "source": {
+    "name": "AP via AJC, Dec 3, 2026",
+    "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+   }
+  },
+  {
+   "name": "Niron Magnetics Dothan complex",
+   "where": "Dothan, Alabama",
+   "type": "Rare earth free iron nitride permanent magnets",
+   "sector": "Minerals",
+   "stage": 1,
+   "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+   "url": "https://nironmagnetics.com/",
+   "source": {
+    "name": "SMM, Nov 24, 2026",
+    "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+   }
+  },
+  {
+   "name": "Acorn CCS",
+   "where": "North east Scotland",
+   "type": "CO2 transport and storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+   "url": "https://theacornproject.uk/",
+   "source": {
+    "name": "Carbon Herald, Nov 23, 2026",
+    "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+   }
+  },
+  {
+   "name": "Quest CCS",
+   "where": "Near Edmonton, Alberta",
+   "type": "Capture from hydrogen production and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+   "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+   "source": {
+    "name": "Carbon Herald, Dec 1, 2026",
+    "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+   }
+  },
+  {
+   "name": "Clearwater lithium brine",
+   "where": "Near Olds, Alberta",
+   "type": "Direct lithium extraction from Leduc brine",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Demonstration moved to Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review phase (Nov 27)",
+   "url": "https://www.e3lithium.ca/",
+   "source": {
+    "name": "Wisevoter via Mining Weekly, Nov 27, 2026",
+    "url": "https://wisevoter.com/world/ca/ab/2026/11/27/e3-lithium-clearwater-brine-project-phase-3"
+   }
+  },
+  {
+   "name": "Castellón green hydrogen plant",
+   "where": "Castellón, Spain",
+   "type": "25 MW electrolyser for refinery hydrogen",
+   "sector": "Hydrogen",
+   "stage": 7,
+   "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+   "source": {
+    "name": "bp, Nov 27, 2026",
+    "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+   }
+  },
+  {
+   "name": "Paducah Laser Enrichment Facility",
+   "where": "Paducah, Kentucky",
+   "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC licence issued Nov 30; up to $28.5M DOE grant and a $98.9M Kentucky incentive package; Cameco offtake signed; production targeted for 2030; FID pending (FNArena, Dec 8)",
+   "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+   "source": {
+    "name": "FNArena, Dec 8, 2026",
+    "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+   }
+  },
+  {
+   "name": "White Mesa heavy rare earth circuits",
+   "where": "Blanding, Utah",
+   "type": "Dysprosium and terbium oxide separation",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "Commercial Dy and Tb circuits due early 2028; rare earth processing paused from December for a uranium campaign of up to 1 Mlb into early 2027 (Dec 3)",
+   "url": "https://energyfuels.com/white-mesa-mill",
+   "source": {
+    "name": "SMM, Dec 3, 2026",
+    "url": "https://news.metal.com/newscontent/ZIDU7SJBTGPMT52S625T2AXUMTOTCW6F74LHNJA-energy-fuels-to-launch-major-uranium-processing-campaign-pausing-rare-earths-production-temporarily"
+   }
+  },
+  {
+   "name": "Coso geothermal complex",
+   "where": "Inyo County, California",
+   "type": "Geothermal power, with EGS expansion potential",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Ormat agreed to buy it for $290 million base price (8-K, Dec 2); about 105 MW net in 2025; earnout of $200,000 per MW of EGS operating by 2035; FERC and antitrust approvals pending",
+   "url": "https://www.ormat.com/about-us",
+   "source": {
+    "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+   }
+  },
+  {
+   "name": "Darlington New Nuclear Project",
+   "where": "Clarington, Ontario, Canada",
+   "type": "Four BWRX-300 small modular reactors, 1,200 MW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Under construction since 2025; OPG is revising the end 2030 grid date for unit one and launched Origin Nuclear on Dec 3 to export its SMR expertise to the UK and Poland",
+   "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor",
+   "source": {
+    "name": "World Nuclear News, Dec 3, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs"
+   }
+  },
+  {
+   "name": "Loch Kemp Storage",
+   "where": "Scotland, UK",
+   "type": "Pumped storage hydro",
+   "stage": 4,
+   "last": "Up to 600 MW; one of three Statera pumped hydro schemes, totalling 1.6 GW and 24.4 GWh, given final Ofgem cap and floor approval Dec 4",
+   "source": {
+    "name": "ESS News, Dec 4, 2026",
+    "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/"
+   },
+   "url": "https://lochkempstorage.co.uk/",
+   "sector": "Power"
+  },
+  {
+   "name": "Tanbreez rare earth project",
+   "where": "Southern Greenland",
+   "type": "Rare earth mine",
+   "stage": 4,
+   "last": "Mining and closure plans approved in October; pilot plant of about 500 kg an hour completed Dec 4, with first concentrate to offtakers planned in Q1 2027",
+   "source": {
+    "name": "Wisevoter, Dec 4, 2026",
+    "url": "https://wisevoter.com/world/2026/12/04/critical-metals-tanbreez-rare-earth-pilot-plant"
+   },
+   "url": "https://criticalmetalscorp.com/about-us/",
+   "sector": "Minerals"
+  },
+  {
+   "name": "Vicuña Stage 1",
+   "where": "San Juan, Argentina, at the Chile border",
+   "type": "Copper and gold mine, 175,000 t a day mill",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "BHP and Lundin took FID Dec 3 at $8.7 billion; about 300,000 t a year of copper equivalent; first production targeted for the second half of 2030",
+   "url": "https://lundinmining.com/operations/vicuna/",
+   "source": {
+    "name": "Global Mining Review, Dec 3, 2026",
+    "url": "https://www.globalminingreview.com/mining/03122026/bhp-approves-vicua-stage-1-copper-project-and-investment/"
+   }
+  },
+  {
+   "name": "Hunter Valley Hydrogen Hub",
+   "where": "Kooragang Island, New South Wales",
+   "type": "50 MW electrolyser feeding an ammonia plant",
+   "sector": "Hydrogen",
+   "stage": 6,
+   "last": "Under construction since the July FID; A$150 million National Reconstruction Fund loan secured Dec 3; about 4,700 t of hydrogen a year from early 2029",
+   "url": "https://www.orica.com/about-us/locations/global-major-sites/kooragang-island/hunter-valley-hydrogen-project",
+   "source": {
+    "name": "Grafa, Dec 3, 2026",
+    "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+   }
+  },
+  {
+   "name": "SMECI geothermal plant",
+   "where": "Christine, Texas",
+   "type": "Geopressured geothermal power and storage, 3 MW",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Selling power since Q2 2026; water loss cut from 8.8% to under 5%, goal below 2%; not yet profitable; next project 100 MW (Fortune, Dec 5)",
+   "url": "https://www.sagegeosystems.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "American Centrifuge Plant expansion",
+   "where": "Piketon, Ohio",
+   "type": "Uranium enrichment (LEU and HALEU) centrifuge cascades",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First new centrifuge shipped from Oak Ridge in November; on Dec 7 Centrus targeted up to 96 cascades by 2033 and raised capital guidance to $500M to $650M; first new capacity due 2029",
+   "url": "https://investors.centrusenergy.com/node/20536",
+   "source": {
+    "name": "Wisevoter, Dec 7, 2026",
+    "url": "https://wisevoter.com/world/us/2026/12/07/centrus-energy-accelerates-uranium-enrichment-expansion"
+   }
+  },
+  {
+   "name": "Phalaborwa rare earths",
+   "where": "Limpopo, South Africa",
+   "type": "NdPr oxide from phosphogypsum stacks",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Prefeasibility study Dec 9: 14.1 year life, 1,629 t a year of NdPr oxide, 68% EBITDA margin; definitive study targeted for H2 2027",
+   "url": "https://www.rainbowrareearths.com/project/phalaborwa",
+   "source": {
+    "name": "Mining.com.au, Dec 9, 2026",
+    "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-08",
+   "when": "Dec 8 to 10, 2026",
+   "type": "Water",
+   "what": "2026 UN Water Conference, co-hosted by the UAE and Senegal",
+   "where": "Abu Dhabi",
+   "url": "https://sdgs.un.org/conferences/water2026/about"
+  },
+  {
+   "date": "2026-12-09",
+   "when": "Dec 9 to 15, 2026 (results Dec 22)",
+   "type": "Power",
+   "what": "PJM base capacity auction for 2029/30; FERC denied a delay on Dec 3, and comments on the consumer advocates' complaint are due Dec 17",
+   "where": "PJM region, United States",
+   "url": "https://news-usa.today/ferc-denies-delay-of-pjm-capacity-auction-sets-dec-17-briefing-deadline/"
+  },
+  {
+   "date": "2026-12-11",
+   "when": "Dec 11, 2026",
+   "type": "Carbon",
+   "what": "EU environment ministers meet; the presidency seeks a Council position on ETS reform",
+   "where": "Brussels",
+   "url": "https://tafs.uz/en/2026/12/07/eu-carbon-market-reform-clears-key-committee-stage-but-faces-epp-rebellion"
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec 14, 2026",
+   "type": "Carbon",
+   "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+   "where": "Common auction platform",
+   "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+  },
+  {
+   "date": "2026-12-16",
+   "when": "Dec 16, 2026",
+   "type": "Carbon",
+   "what": "European Parliament plenary vote on its EU ETS reform mandate",
+   "where": "Strasbourg",
+   "url": "https://www.eunews.it/en/2026/12/07/parliament-approves-the-revision-of-the-ets-system-agreement-reached-betwee-epp-sd-greens-and-the-left/"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "US defense rule bars magnets, tungsten and tantalum from China, Russia, North Korea or Iran; Pentagon plans case-by-case waivers",
+   "where": "United States",
+   "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Policy",
+   "what": "EU ban on Russian LNG under long-term contracts takes effect",
+   "where": "European Union",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/012626-eu-finalizes-ban-on-russian-gas-lng-by-2027"
+  },
+  {
+   "date": "2027-01-10",
+   "when": "Jan 10, 2027",
+   "type": "Minerals",
+   "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+   "where": "China and United States",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "Feb 1, 2027",
+   "type": "Carbon",
+   "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+   "where": "European Union",
+   "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "February 2027 (planned)",
+   "type": "Hydrogen",
+   "what": "EU Innovation Fund IF26 hydrogen auction closes; €500 million for renewable and low carbon hydrogen",
+   "where": "European Union",
+   "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if26-hydrogen-auction_en"
+  },
+  {
+   "date": "2027-03-07",
+   "when": "Mar 7 to 10, 2027",
+   "type": "Minerals",
+   "what": "PDAC, the largest mineral exploration convention",
+   "where": "Toronto",
+   "url": "https://www.pdac.ca/convention"
+  },
+  {
+   "date": "2027-04-01",
+   "when": "April 2027",
+   "type": "Carbon",
+   "what": "IMO member states resume talks on the Net-Zero Framework and a shipping carbon price; another key meeting follows in October 2027",
+   "where": "IMO, London",
+   "url": "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813"
+  },
+  {
+   "date": "2027-04-20",
+   "when": "Apr 20 to 22, 2027",
+   "type": "Renewables",
+   "what": "WindEurope Annual Event, onshore and offshore wind",
+   "where": "Copenhagen",
+   "url": "https://windeurope.org/annual2027/information/"
+  },
+  {
+   "date": "2027-05-18",
+   "when": "May 18 to 20, 2027",
+   "type": "Hydrogen",
+   "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+   "where": "Rotterdam",
+   "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+  },
+  {
+   "date": "2027-06-08",
+   "when": "Jun 8 to 10, 2027",
+   "type": "Renewables",
+   "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+   "where": "Munich",
+   "url": "https://www.intersolar.de/en/about"
+  },
+  {
+   "date": "2027-10-06",
+   "when": "Oct 6 to 7, 2027",
+   "type": "Carbon",
+   "what": "Wood Mackenzie CCUS Conference",
+   "where": "Houston",
+   "url": "https://www.woodmac.com/es/events/carbon-capture-utilization-storage-conference"
+  },
+  {
+   "date": "2027-10-19",
+   "when": "Oct 19 to 21, 2027",
+   "type": "Carbon",
+   "what": "Carbon Capture Technology Expo Europe",
+   "where": "Hamburg Messe, Hamburg",
+   "url": "https://www.hamburg-messe.com/events/calendar/event-details/carbon-capture-technology-expo-europe-2027"
+  },
+  {
+   "date": "2027-11-08",
+   "when": "Nov 8 to 19, 2027",
+   "type": "Policy",
+   "what": "COP32 UN climate conference",
+   "where": "Addis Ababa",
+   "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+  }
+ ]
+}

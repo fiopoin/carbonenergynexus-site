@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://carbonenergynexus.com/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/2026-12-09.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-08.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-07.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-06.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -25,6 +26,12 @@
 <url><loc>https://carbonenergynexus.com/archive/2026-11-20.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-19.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/permian-oil-output-could-face-limits-within-five-years-as-wastewater.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/ormat-and-the-wilks-family-s-oriah-team-up-on-up-to-1-gw-of-enhanced.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/france-adds-eight-epr2-reactors-to-its-new-build-plan-bringing-the.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/eu-opens-a-500-million-hydrogen-auction-its-third-under-the-hydrogen.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/un-water-conference-opens-in-abu-dhabi-with-43-2-billion-in-uae-water.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-09/pjm-s-2029-30-capacity-auction-opens-after-ferc-refuses-to-delay-it.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-08/malaysia-s-2-billion-h2ornbill-hydrogen-export-plan-is-scrapped-after.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-08/centrus-raises-its-capital-plan-and-targets-up-to-96-enrichment.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-08/eu-environment-committee-backs-carbon-market-reform-54-to-31-with.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -154,6 +161,6 @@
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/at-cop31-governments-start-acting-like-carbon-removal-buyers.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/the-carbon-business-is-becoming-a-water-business.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/northern-lights-moves-its-second-phase-into-fabrication.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
