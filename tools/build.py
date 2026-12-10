@@ -386,5 +386,15 @@ slots = {"morning": {"image": f"{SITE}social/{latest['date']}.png", "story": f"{
 for slot, ss in latest.get("social_slots", {}).items():
     slots[slot] = {"image": f"{SITE}social/{latest['date']}-{slot}.png", "story": f"{SITE}social/{latest['date']}-{slot}-story.png", "caption": ss["caption"]}
 json.dump({"date": latest["date"], "slots": slots}, open("social/today.json", "w"), indent=1)
+# Spacing check (Raj, Dec 10, 2026): blank lines between paragraphs and after questions, short paragraphs
+import re as _re
+for _slot, _v in slots.items():
+    _ls = _v["caption"].split("\n")
+    for _i, _l in enumerate(_ls):
+        _nx = _ls[_i + 1].strip() if _i + 1 < len(_ls) else ""
+        _item = _re.compile(r"^(\d+[.)]|[A-D]:) ")
+        if _re.search(r"\?[\"\u201d]? +\S", _l): print("WARNING spacing", _slot, "text runs on after a question:", _l[:70])
+        if _l.strip() and _nx and not (_item.match(_l) and _item.match(_nx)): print("WARNING spacing", _slot, "no blank line after:", _l[:70])
+        if len(_re.findall(r"[a-z)%\d][.!?] +[A-Z\u20ac\u00a3$]", _l)) > 1: print("WARNING spacing", _slot, "more than two sentences in one paragraph:", _l[:70])
 Image.open(f"social/{latest['date']}.png").save("social/latest.png")
 print("built", latest["date"], "editions:", len(data))
