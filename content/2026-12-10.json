@@ -1,0 +1,1082 @@
+{
+ "date": "2026-12-10",
+ "date_long": "December 10, 2026",
+ "edition": 23,
+ "lead": {
+  "kicker": "Data centers and water",
+  "headline": "Data center lobby makes members report water use and bring their own power as US demand hits a record",
+  "dek": "The Data Center Coalition, whose members include Amazon, Google, Microsoft and Meta, has made six standards a condition of membership. They cover power, water and secrecy, but set no numeric targets. The government expects US power use to reach a record this year and next.",
+  "body": [
+   "The Data Center Coalition's board voted to require six standards for membership, its first in seven years, WIRED reported Dec 8. Members must \"build, bring, or buy\" their own power, disclose annual water use, pay for the water infrastructure that serves them, and stop asking elected officials to sign nondisclosure agreements. Companies that do not accept cannot stay in the group next year, VPM News reported.",
+   "The limits are plain. The pledges carry no numeric energy or water targets, and the coalition's own board judges compliance. Dan Diorio, who speaks for the group, said members may not have to publish water figures from January, because the board could accept disclosure to a regulator. The Piedmont Environmental Council's Chris Miller said voluntary pledges cannot replace law. A Virginia bill, SB843, would freeze state and local data center permits for three years from July 1, 2027.",
+   "The load behind the pledge keeps growing. The Energy Information Administration on Dec 8 forecast US power use at 4,311 billion kWh in 2026 and 4,368 billion in 2027, after a record 4,216 billion in 2025, citing AI data centers and electrification. Gas burned for power is forecast at a record 37.5 billion cubic feet a day this year. Gas keeps a 40% share of generation, with renewables at 25% and nuclear at 18%."
+  ],
+  "nexus": {
+   "electrons": "US power use is forecast at a record 4,311 billion kWh in 2026, with commercial users, which include data centers, at 1,562 billion.",
+   "molecules": "Gas for power generation is forecast at 37.5 bcf a day in 2026, above the 2024 record of 36.8.",
+   "pore": "Underground gas storage deliverability has grown about 1% in a decade while gas demand, exports included, grew about 37%.",
+   "water": "764 of 3,619 US data centers sit where water demand exceeds renewable supply at least one month a year."
+  },
+  "use": [
+   {
+    "who": "Investors",
+    "text": "Own power and own water pipes are now a stated cost of membership. Ask developers who funds each."
+   },
+   {
+    "who": "Regulators",
+    "text": "Disclosure to a state agency may satisfy the pledge. State rules will decide what the public sees."
+   },
+   {
+    "who": "Industry",
+    "text": "Expect local officials to cite the six standards in permit talks. Bring water numbers early."
+   },
+   {
+    "who": "Founders",
+    "text": "Metering, reuse and cleaner backup power all appear in the pledge. None has a target yet."
+   }
+  ],
+  "sources": [
+   {
+    "name": "VPM News, Dec 9, 2026",
+    "url": "https://vpm.org/news/2026-12-09/data-center-coalition-commitments-diorio-pecva-miller"
+   },
+   {
+    "name": "Let's Data Science, citing WIRED and The Verge, Dec 8, 2026",
+    "url": "https://letsdatascience.com/news/data-center-coalition-makes-six-standards-a-condition-of-mem-ece56cd9"
+   },
+   {
+    "name": "Reuters via BOE Report, citing EIA, Dec 8, 2026",
+    "url": "https://boereport.com/2026/12/08/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The coalition's power language follows a nonbinding White House pledge that most members signed earlier in 2026. Google, Oracle and Amazon had already said they would not ask local lawmakers for nondisclosure agreements, after letters from Representative Jamie Raskin. In one case, the Western Virginia Water Authority first redacted the planned water use of a Google data center, then released it in February 2026 after a lawsuit. The figure was 2 million gallons a day, rising to 8 million if the site expands.",
+      "Congress moved first on power. The Bipartisan American Affordability and Jobs Act, signed Dec 3, bars utilities from shifting a data center's retail incremental cost to other customers and sets no minimum size for the sites it covers."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "EIA's 2026 forecast is about 2% above 2025, and would be the third straight record. Commercial demand rises faster, by about 4%, from 1,503 to 1,562 billion kWh.",
+      "On water, a study in Environmental Science & Technology mapped 9,347 data centers worldwide and found 2,315, about one in four, in places where demand exceeds renewable supply at least one month a year. In the US the share is 21%, rising to 35% at 3°C of warming. The study measures exposure, not use, and leaves out reservoirs, transfers and desalination, so its shortfalls are an upper bound."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Operators in Texas face the sharpest gap between rule and practice: of 334 data centers in state records from 2020 to 2025, 233 never filed the required water survey, and the attorney general has written to 156 developments. Virginia water suppliers must report monthly volumes delivered to data centers from Jan 1, 2027. New Jersey and California passed disclosure laws in August and September. Developers outside the coalition are not bound by its pledge, but the state rules and the federal cost law still reach them."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Virginia's General Assembly opens its 2027 session on Jan 13. FERC must revise its transmission pricing policy and propose a rule within 90 days of the new law, by Mar 3, 2027, with a final rule due within a year after that. The coalition says it will review its standards every year."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "R&D World, on the Environmental Science & Technology study",
+     "url": "https://www.rdworldonline.com/1-in-4-data-centers-sits-in-a-water-stressed-area-few-states-track-how-much-water-they-use/"
+    },
+    {
+     "name": "National Law Review, December 2026",
+     "url": "https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid"
+    },
+    {
+     "name": "Forbes, Dec 8, 2026",
+     "url": "https://www.forbes.com/sites/daneberhart/2026/12/08/infrastructure-behind-americas-energy-advantage-is-falling-behind/"
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "label": "US power use, 2026 forecast",
+   "value": "4,311 TWh",
+   "note": "Record; EIA sees 4,368 in 2027",
+   "source": {
+    "name": "Reuters via BOE Report, citing EIA, Dec 8, 2026",
+    "url": "https://boereport.com/2026/12/08/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+   }
+  },
+  {
+   "label": "EU carbon, Polish auction",
+   "value": "€81.72/t",
+   "note": "1.944M spot permits sold Dec 9",
+   "source": {
+    "name": "Reuters via TradingView, Dec 9, 2026",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-12-09:newsml_APNBZ4UWV:0-poland-auctions-1-944-mln-spot-carbon-permits-at-81-72-eur-t/"
+   }
+  },
+  {
+   "label": "Fed funds range",
+   "value": "4.00 to 4.25%",
+   "note": "Up a quarter point Dec 9",
+   "source": {
+    "name": "Stock Analysis, Dec 9, 2026",
+    "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+   }
+  },
+  {
+   "label": "EU foreign mineral projects",
+   "value": "€16.6bn",
+   "note": "Cost of 19 projects, no EU money set aside",
+   "source": {
+    "name": "EUobserver, Dec 9, 2026",
+    "url": "https://euobserver.com/254398/eu-lists-19-strategic-foreign-mining-projects-but-leaves-e16-6bn-bill-unfunded/"
+   }
+  },
+  {
+   "label": "LME copper close",
+   "value": "$12,329/t",
+   "note": "Up 1.31% overnight to Dec 10",
+   "source": {
+    "name": "SMM, Dec 10, 2026",
+    "url": "https://news.metal.com/newscontent/AY4M732X5YKDW76IJAK22GC3OQDNILNITMA6R7I-imported-cargoes-continue-to-arrive-shanghai-spot-premiums-stabilize-at-lows-smm-copper-morning-meeting-summary"
+   }
+  },
+  {
+   "label": "Lithium carbonate, China",
+   "value": "87,050 yuan/t",
+   "note": "Battery grade, flat Dec 9",
+   "source": {
+    "name": "SMM, Dec 9, 2026",
+    "url": "https://news.metal.com/newscontent/VR4KNIIJ5W4RRS2FZDYPRG5QOCHA3BASZ4AX5WQ-smm-lithium-carbonate-daily-review-on-december-9-spot-lithium-carbonate-prices-held-steady-while-futures-opened-lower-moved-higher-and-closed-up-on-reduced-open-interest"
+   }
+  }
+ ],
+ "briefs": [
+  {
+   "id": "money",
+   "lane": "Capital",
+   "headline": "EU names 19 foreign mineral projects strategic, with a €16.6 billion bill and no EU money set aside",
+   "text": "The European Commission on Dec 8 gave strategic status to 19 mining, refining and recycling projects outside the EU under its Critical Raw Materials Act. They need about €16.6 billion, mostly from private investors, member states and banks, and EUobserver reported that the Commission has no money set aside to build them. Eight are in Canada. By material, five are graphite, four lithium and four rare earths. Support for all strategic projects over the past year and a half comes to just over €2 billion, of which EU grants are €680 million.",
+   "use": [
+    {
+     "who": "Investors",
+     "text": "Status brings help with finance and buyers, not cash. Read the offtake list before the label."
+    },
+    {
+     "who": "Miners",
+     "text": "68 complete applications produced 19 winners. Host country backing was required."
+    }
+   ],
+   "sources": [
+    {
+     "name": "EUobserver, Dec 9, 2026",
+     "url": "https://euobserver.com/254398/eu-lists-19-strategic-foreign-mining-projects-but-leaves-e16-6bn-bill-unfunded/"
+    },
+    {
+     "name": "European Commission, Dec 8, 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712"
+    },
+    {
+     "name": "The Oregon Group, December 2026",
+     "url": "https://theoregongroup.com/latest-news/eu-designates-19-overseas-mine-processing-projects-strategic-eight-in-canada/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The Commission named its first 13 strategic projects outside the EU on June 4, 2025, with an expected €5.5 billion of investment. It picked 46 more projects inside the bloc this October. The Dec 8 round brings the total to 125, of which 32 are overseas. The aim is supply that does not run through China, which provides almost all of the EU's imported rare earth magnets."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The new overseas list costs three times the first one, €16.6 billion against €5.5 billion. Against that, the support already given to strategic projects comes from three pots: €680 million from the Innovation Fund for six projects, €1.07 billion of member state aid for six, and €660 million from the European Investment Bank for eight. Seven of the 19 are extraction projects, four processing, one recycling and seven integrated. MiningSEE reported that the full portfolio should cover at least 35% of EU rare earth needs by 2030."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Canada gains most, with eight projects against one in the 2025 round. They include E3 Lithium's Clearwater brine project in Alberta, Nouveau Monde Graphite's Matawinie mine in Quebec and Northcliff's Sisson tungsten project in New Brunswick. Arafura's Nolans in Australia's Northern Territory is the first Australian project on the list and arrives with A$1.2 billion of Australian public funding and a Siemens Energy offtake. Norway's Fen rare earth deposit is at the other end, with a pilot plant due in 2027 and underground mining only in the early 2030s. Labels alone have not closed the gap: in August, 23 projects named in 2025 warned of acute liquidity pressure."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "For overseas projects the label opens talks with lenders through the Act's financing subgroup and helps find European buyers; faster permits apply only inside the EU. The Commission is also exploring a joint stockpile. Watch for the first binding offtake from this list. China's pause on its wider rare earth export controls runs to Jan 10."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "MiningSEE, Dec 9, 2026",
+      "url": "https://www.miningsee.eu/eu-extends-critical-minerals-net-abroad-with-19-new-strategic-projects/"
+     },
+     {
+      "name": "Global Policy Watch, June 2025",
+      "url": "https://www.globalpolicywatch.com/2025/06/eu-designates-13-non-eu-critical-raw-materials-projects-as-strategic/"
+     },
+     {
+      "name": "Mining.com.au, Dec 10, 2026",
+      "url": "https://mining.com.au/arafura-rare-earths-secures-eu-strategic-status-for-nolans"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "lane": "Projects",
+   "headline": "Romania drops NuScale from its small reactor project and looks for another US supplier",
+   "text": "Romania's state nuclear company Nuclearelectrica said Dec 9 it has ended its partnership with NuScale on the 462 MW Doicești project and will pick another US technology partner. It said two conditions of the February investment decision were not met: a binding agreement on sharing risk, and a firm commitment on buying the modules. NuScale had asked for six more months after a 30 day deadline set in early November; Romania refused. No replacement has been named. World Nuclear News said NuScale had been approached for comment.",
+   "use": [
+    {
+     "who": "Investors",
+     "text": "A conditional FID is not an FID. Check which conditions are still open."
+    },
+    {
+     "who": "Utilities",
+     "text": "Nuclearelectrica blames risk sharing and purchase terms, not the reactor design."
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Nuclear News, Dec 9, 2026",
+     "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project"
+    },
+    {
+     "name": "Construction Review, Dec 9, 2026",
+     "url": "https://constructionreviewonline.com/romania-terminates-nuscale-partnership-for-planned-doicesti-smr-nuclear-power-plant-project/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Nuclearelectrica and NuScale signed a first memorandum in March 2019 and agreed in 2021 to build a six module plant by the end of the decade. The site, a former coal plant about 90 km northwest of Bucharest, was chosen in 2022. The first engineering phase finished in late 2023 and Fluor completed the second. Shareholders approved the investment decision on Feb 12, 2026, but tied it to conditions. POWER magazine reported at the time that the conditions were mandatory and unpublished, and were shown to investors only under an eight year confidentiality agreement."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The plan was six modules of 77 MW each. The US Export-Import Bank approved a $98 million loan for early work in 2024, and it and the US International Development Finance Corporation issued letters of interest for up to $3 billion and $1 billion. Letters of interest are not commitments. By comparison, Westinghouse has six AP1000 reactors operating and 14 under construction, and said the same day that its board had approved an offer of two for Saudi Arabia, about 2.3 GW."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "RoPower, owned equally by Nuclearelectrica and Nova Power & Gas, holds the project and the sunk engineering cost. NuScale loses a project it had worked on since 2019. The site carries its own question: RoPower is still investigating natural gas there and the status of a nearby well, and Construction Review reported it is unclear whether Doicești will be kept. US lenders that backed an American design still have a client, since Romania says it wants American technology."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Nuclearelectrica will assess other US suppliers and has given no date. A new design would mean new engineering and licensing work, so the target of operation at the start of the next decade is open. Its other reactor work continues: Cernavoda Unit 1 is due for a refurbishment outage around 2029, at an estimated €1.85 billion before financing and inflation."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "POWER Magazine, February 2026",
+      "url": "https://www.powermag.com/romanias-coal-to-nuscale-smr-conversion-secures-fid-moves-into-implementation-with-caveats/"
+     },
+     {
+      "name": "World Nuclear News, Dec 9, 2026",
+      "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "saudi-ap1000",
+   "lane": "Projects",
+   "headline": "Westinghouse board clears an offer of two AP1000 reactors for Saudi Arabia",
+   "text": "Westinghouse said Dec 9 its board approved a proposal to supply two AP1000 reactors, about 2.3 GW, to Saudi Arabia's Duwaiheen Nuclear Energy Company. The company was left out of the earlier bidding, which drew China's CNNC, France's EDF, South Korea's KEPCO and Russia's Rosatom, because no US nuclear cooperation agreement existed. The two countries signed one in July 2026. It is subject to review by Congress.",
+   "use": [
+    {
+     "who": "Suppliers",
+     "text": "Fourteen AP1000s are already under construction. Forging and fuel slots are the thing to watch."
+    },
+    {
+     "who": "Regulators",
+     "text": "The 123 Agreement review in Congress decides whether US equipment can ship."
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Nuclear News, Dec 9, 2026",
+     "url": "https://www.world-nuclear-news.org/articles/westinghouse-ready-to-make-reactor-offer-to-saudi-arabia"
+    }
+   ]
+  },
+  {
+   "id": "big-sky",
+   "lane": "Regulation",
+   "headline": "EPA clears the CO2 monitoring plan for a Montana helium plant, opening the way to 45Q credits",
+   "text": "The EPA approved the monitoring, reporting and verification plan for Big Sky Industrial's Wolf Gas Plant in Montana, Carbon Herald reported Dec 9. The plant would store about 125,000 tonnes of CO2 a year while producing more than 14 million cubic feet of high purity helium. The plan is a key step toward 45Q credits, which the company values at $85 a tonne; credits are possible, not guaranteed. Commissioning is targeted for the end of 2026. In Canada, Fluor won the engineering and procurement contract for Federated Co-operatives' Saskatchewan capture project on Dec 8, value undisclosed.",
+   "use": [
+    {
+     "who": "Developers",
+     "text": "An approved monitoring plan is a key step to claiming 45Q for stored CO2. Start it early."
+    },
+    {
+     "who": "Investors",
+     "text": "Helium sales, due spring 2027, carry the plant. Treat the tax credit as upside."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Carbon Herald, Dec 9, 2026",
+     "url": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light/"
+    },
+    {
+     "name": "Fluor via Yahoo Finance, Dec 8, 2026",
+     "url": "https://finance.yahoo.com/energy/articles/fluor-awarded-engineering-procurement-contract-211100732.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "lane": "Markets",
+   "headline": "Fed lifts rates to 4.00 to 4.25%, raising the cost of capital for long build energy projects",
+   "text": "The Federal Reserve raised its key rate by a quarter point on Dec 9, by 12 votes to 0, to 4.00 to 4.25%. It was the second rise in three meetings. Inflation on the Fed's preferred measure ran at 3.8% in the year to October. Officials' median forecast is two more quarter point rises in 2027, to about 4.6%. Wind, solar, storage, geothermal and nuclear projects spend most of their money before they earn any, so they feel higher rates more than fuel heavy plants do.",
+   "use": [
+    {
+     "who": "Developers",
+     "text": "Power prices set before September assumed cheaper debt. Two more rises are in the Fed's forecast."
+    },
+    {
+     "who": "Investors",
+     "text": "Ask which projects have locked their debt. The next decision is Jan 27."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Stock Analysis, Dec 9, 2026",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "name": "Dan Diorio",
+   "role": "Data Center Coalition",
+   "text": "Called the water disclosure pledge a minimum that members can go beyond.",
+   "source": {
+    "name": "Let's Data Science, citing WIRED and The Verge, Dec 8, 2026",
+    "url": "https://letsdatascience.com/news/data-center-coalition-makes-six-standards-a-condition-of-mem-ece56cd9"
+   }
+  },
+  {
+   "name": "Chris Miller",
+   "role": "President, Piedmont Environmental Council",
+   "text": "Said voluntary commitments cannot take the place of new laws, and wants a statewide pause on new data centers in Virginia.",
+   "source": {
+    "name": "VPM News, Dec 9, 2026",
+    "url": "https://vpm.org/news/2026-12-09/data-center-coalition-commitments-diorio-pecva-miller"
+   }
+  },
+  {
+   "name": "Mihai Laurențiu Gioară",
+   "role": "CEO, Nuclearelectrica",
+   "text": "Said the aim remains a small reactor project that works technically, economically and commercially.",
+   "source": {
+    "name": "World Nuclear News, Dec 9, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project"
+   }
+  }
+ ],
+ "research": [
+  {
+   "title": "Data center exposure to water scarcity",
+   "by": "Lorenzo Rosa, Carnegie Institution for Science, and co-authors, in Environmental Science & Technology",
+   "date": "November 2026",
+   "text": "Finds 2,315 of 9,347 data centers worldwide in water scarce areas, rising to about a third at 3°C of warming. Measures exposure, not water use.",
+   "url": "https://www.rdworldonline.com/1-in-4-data-centers-sits-in-a-water-stressed-area-few-states-track-how-much-water-they-use/"
+  },
+  {
+   "title": "Short-Term Energy Outlook, December 2026",
+   "by": "US Energy Information Administration",
+   "date": "Dec 8, 2026",
+   "text": "Forecasts record US power use in 2026 and 2027, coal at 15% of generation by 2027 and renewables at 28%.",
+   "url": "https://boereport.com/2026/12/08/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+  }
+ ],
+ "calendar": [],
+ "calendar_sources": [],
+ "social": {
+  "kicker": "Morning: the nexus",
+  "format": "number",
+  "stat": {
+   "value": "4,311 TWh",
+   "label": "US power use forecast for 2026, a record. Data centers now pledge to report water."
+  },
+  "headline": "Data centers pledge to report water use",
+  "points": [
+   "4,311 TWh: record US power use in 2026",
+   "Members must bring their own power",
+   "No numeric water or energy targets"
+  ],
+  "watch": "Virginia's 2027 session opens Jan 13.",
+  "caption": "US power use is set to hit a record 4,311 TWh in 2026, and the biggest data center companies now have to report their water. The Data Center Coalition made six standards a condition of membership, but set no numeric targets.\n\nFull brief: carbonenergynexus.com\n\n#DataCenters #Water #Power #Energy #AI"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "versus",
+   "versus": {
+    "title": "EU strategic mineral projects abroad, cost by round",
+    "a": {
+     "label": "13 projects, June 2025",
+     "value": "€5.5bn",
+     "n": 5.5
+    },
+    "b": {
+     "label": "19 projects, Dec 2026",
+     "value": "€16.6bn",
+     "n": 16.6
+    },
+    "note": "Strategic status brings help with lenders and buyers. EUobserver says no EU money is set aside to build the new 19."
+   },
+   "headline": "EU backs 19 mineral projects without cash",
+   "points": [
+    "€16.6bn needed for 19 projects",
+    "Eight are in Canada",
+    "Five graphite, four lithium"
+   ],
+   "watch": "First binding offtake from the new list.",
+   "caption": "€16.6 billion is what 19 newly named foreign mineral projects need, and Brussels has set none of it aside. Eight are in Canada; graphite, lithium and rare earths lead the list. EU grants to all strategic projects so far: €680 million.\n\nTrack the projects at carbonenergynexus.com\n\n#CriticalMinerals #RareEarths #Lithium #Graphite #Mining"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "timeline",
+   "timeline": [
+    {
+     "when": "2019",
+     "what": "Romania and NuScale sign first memorandum"
+    },
+    {
+     "when": "Feb 2026",
+     "what": "Investors approve 462 MW, with conditions"
+    },
+    {
+     "when": "Nov 2026",
+     "what": "NuScale gets 30 days, asks for six months"
+    },
+    {
+     "when": "Dec 9",
+     "what": "Romania ends it, seeks new US partner"
+    }
+   ],
+   "headline": "Romania drops NuScale's small reactors",
+   "points": [
+    "462 MW at a former coal site",
+    "Two conditions were not met",
+    "New US supplier sought"
+   ],
+   "watch": "Which US reactor maker Romania picks next.",
+   "caption": "Seven years of work, but no binding contract: Romania has dropped NuScale from its 462 MW small reactor project. Nuclearelectrica said Dec 9 that risk sharing and module purchase terms were never settled. It still wants a US design.\n\nWhy it matters for power and capital: carbonenergynexus.com\n\n#Nuclear #SMR #Romania #NuScale #Power"
+  }
+ },
+ "minerals": {
+  "intro": "Arafura's Nolans wins EU strategic status, neodymium oxide sellers hold out for more in China, five graphite projects make the EU list, copper rebounds, lithium sits still and Congo's export halt lifts Indonesian cobalt.",
+  "items": [
+   {
+    "symbol": "Nd",
+    "name": "Rare earths",
+    "headline": "Nolans becomes the first Australian project with EU strategic status",
+    "text": "The European Commission named Arafura's Nolans project in the Northern Territory among 19 strategic projects on Dec 8. It has A$1.2 billion of Australian public funding and a Siemens Energy offtake, and would produce mainly neodymium praseodymium oxide over a 38 year mine life. Norway's Fen deposit is also listed, with a pilot plant due in the third quarter of 2027.",
+    "sources": [
+     {
+      "name": "Mining.com.au, Dec 10, 2026",
+      "url": "https://mining.com.au/arafura-rare-earths-secures-eu-strategic-status-for-nolans"
+     },
+     {
+      "name": "MiningSEE, Dec 9, 2026",
+      "url": "https://www.miningsee.eu/eu-extends-critical-minerals-net-abroad-with-19-new-strategic-projects/"
+     }
+    ]
+   },
+   {
+    "symbol": "Pr",
+    "name": "Rare earths",
+    "headline": "Chinese NdPr oxide holds its gains as sellers step back",
+    "text": "NdPr oxide kept its morning gains on Dec 9 as suppliers were reluctant to sell and cheap material grew scarce, SMM reported. Metal plants placed few firm orders, and magnet makers bought only what they needed. Gadolinium oxide was stable in slow trade.",
+    "sources": [
+     {
+      "name": "SMM, Dec 9, 2026",
+      "url": "https://news.metal.com/newscontent/BAEBOBHJDBYMS742XVXCOSU4MSGAW7AQO2TSHEI-smm-rare-earth-afternoon-trading-comment-on-december-9"
+     }
+    ]
+   },
+   {
+    "symbol": "C",
+    "name": "Graphite",
+    "headline": "Graphite leads the EU's foreign project list with five of 19",
+    "text": "Five of the 19 projects are graphite, three of them in Canada: Focus Graphite's Lac Knife and Nouveau Monde's Matawinie in Quebec, and Vianode's Via TWO synthetic plant in Ontario. Vianode's battery graphite plant at Herøya, Norway, with potential of 2,400 tonnes a year, is also listed. China's pause on graphite anode controls runs to Jan 10.",
+    "sources": [
+     {
+      "name": "The Oregon Group, December 2026",
+      "url": "https://theoregongroup.com/latest-news/eu-designates-19-overseas-mine-processing-projects-strategic-eight-in-canada/"
+     },
+     {
+      "name": "MiningSEE, Dec 9, 2026",
+      "url": "https://www.miningsee.eu/eu-extends-critical-minerals-net-abroad-with-19-new-strategic-projects/"
+     }
+    ]
+   },
+   {
+    "symbol": "Cu",
+    "name": "Copper",
+    "headline": "Copper rebounds 1.3% to $12,329 as short sellers close out",
+    "text": "LME copper closed at $12,329 a tonne in the session before Dec 10, up 1.31%, as bearish positions were reduced, SMM reported. China's copper ore imports for January to November were 26.39 million tonnes, down 4.4% on the year. Copper stocks in SMM's main Chinese regions were just over 50,000 tonnes on Dec 7, against about 160,000 a year earlier.",
+    "sources": [
+     {
+      "name": "SMM, Dec 10, 2026",
+      "url": "https://news.metal.com/newscontent/AY4M732X5YKDW76IJAK22GC3OQDNILNITMA6R7I-imported-cargoes-continue-to-arrive-shanghai-spot-premiums-stabilize-at-lows-smm-copper-morning-meeting-summary"
+     }
+    ]
+   },
+   {
+    "symbol": "Li",
+    "name": "Lithium",
+    "headline": "Lithium flat in China as Alsace project puts its cost at €4,500 a tonne",
+    "text": "Battery grade carbonate averaged 87,050 yuan a tonne on Dec 9, unchanged. In France, Lithium de France finished a feasibility study for a €1.8 billion geothermal lithium project in Alsace: a 1,900 tonne a year pilot in 2028, 27,000 tonnes by 2033, and direct costs near €4,500 a tonne. Renault has committed to 25,000 tonnes over five years; most of the money is still to be raised.",
+    "sources": [
+     {
+      "name": "SMM, Dec 9, 2026",
+      "url": "https://news.metal.com/newscontent/VR4KNIIJ5W4RRS2FZDYPRG5QOCHA3BASZ4AX5WQ-smm-lithium-carbonate-daily-review-on-december-9-spot-lithium-carbonate-prices-held-steady-while-futures-opened-lower-moved-higher-and-closed-up-on-reduced-open-interest"
+     },
+     {
+      "name": "electrive, Dec 8, 2026",
+      "url": "https://electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028"
+     }
+    ]
+   },
+   {
+    "symbol": "Co",
+    "name": "Cobalt and nickel",
+    "headline": "Congo's export halt lifts Indonesian cobalt while nickel slips",
+    "text": "Cobalt in Indonesian mixed hydroxide rose to $32,829 a tonne on Dec 9 while its nickel fell to $13,178, SMM reported. Sellers are holding back because of Congo's export suspension, in force since Nov 30. SMM said the cobalt payable could rebound in the near term.",
+    "sources": [
+     {
+      "name": "SMM, Dec 9, 2026",
+      "url": "https://news.metal.com/newscontent/P4VJD7COHNB2S4PZ2FJWHOW5P5DZQ7DHU3ZR5XA-smm-nickel-intermediate-product-daily-review-december-9-mhp-and-high-grade-nickel-matte-nickel-prices-fell-while-cobalt-prices-rose"
+     },
+     {
+      "name": "Ecofin Agency, Nov 24, 2026",
+      "url": "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply"
+     }
+    ]
+   }
+  ]
+ },
+ "innovation": [
+  {
+   "name": "Two cheap lithium salts made to store energy",
+   "org": "Oregon State University",
+   "kind": "Academia",
+   "date": "Dec 7, 2026",
+   "text": "A Nature Materials paper from David Ji's group shows that lithium carbonate and lithium sulfate, long thought inactive, can work together as a battery cathode once copper ions are added. The release gives no energy density or cycle life.",
+   "url": "https://www.eurekalert.org/news-releases/1154872"
+  },
+  {
+   "name": "Hydrogen and palladium break down PFAS in water",
+   "org": "Arizona State University",
+   "kind": "Academia",
+   "date": "Dec 7, 2026",
+   "text": "A PNAS study led by Bruce Rittmann removed more than 90% of each of six PFAS compounds over 58 days and stripped about 83% of their fluorine. The target is concentrated treatment waste. Palladium, near $50,000 a kilogram, is the cost barrier.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+  },
+  {
+   "name": "Geothermal lithium study completed in Alsace",
+   "org": "Lithium de France (Arverne Group)",
+   "kind": "Private",
+   "date": "Dec 8, 2026",
+   "text": "The feasibility study pairs 27,000 tonnes a year of lithium carbonate with 2.7 TWh of geothermal heat by 2033. The first phase costs about €200 million, of which €165 million is still to be raised.",
+   "url": "https://electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028"
+  },
+  {
+   "name": "Helium and stored CO2 from one Montana gas plant",
+   "org": "Big Sky Industrial",
+   "kind": "Private",
+   "date": "Dec 9, 2026",
+   "text": "The Wolf Gas Plant is designed to take helium out of raw gas and store about 125,000 tonnes a year of CO2, with commissioning targeted for year end. A second plant is under consideration for 2027.",
+   "url": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light/"
+  }
+ ],
+ "tracker": [
+  {
+   "name": "Northern Lights Phase II",
+   "where": "Norway",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+   "source": {
+    "name": "Briefs Finance, Nov 24, 2026",
+    "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+   },
+   "url": "https://norlights.com/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Porthos",
+   "where": "Netherlands",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+   "source": {
+    "name": "Porthos, Nov 19, 2026",
+    "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+   },
+   "url": "https://www.porthosco2.nl/en/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Pathways CCS",
+   "where": "Alberta, Canada",
+   "type": "Capture, pipeline, storage",
+   "stage": 3,
+   "last": "Carney's Dec 3 Net-Zero Action Agenda video cited Pathways; the Major Projects Office credits the strategy with 16 Mt a year of cuts by 2045 and the CCS project with about 6 Mt a year stored by 2035; definitive agreements still not announced",
+   "source": {
+    "name": "EnergyNow, Dec 3, 2026",
+    "url": "https://energynow.ca/2026/12/carney-releases-climate-action-plan-says-canada-can-build-major-energy-projects-while-cutting-greenhouse-gas-emissions-summary-watch-his-forward-guidance-video/"
+   },
+   "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Havstjerne",
+   "where": "Norwegian North Sea",
+   "type": "Storage",
+   "stage": 3,
+   "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+   },
+   "url": "https://harbourenergy.com/operations/ccs/norway",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Cape Station",
+   "where": "Beaver County, Utah",
+   "type": "Enhanced geothermal power",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "First 33 MW GeoBlock operating since Sept 30; Fervo has raised the site's potential to 8.4 GW; shares down about 65% since the May IPO amid disclosure litigation, though up nearly 40% in the past month (Fortune, Dec 5)",
+   "url": "https://fervoenergy.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "Project Obsidian",
+   "where": "Central Oregon",
+   "type": "Superhot geothermal power",
+   "sector": "Geothermal",
+   "stage": 4,
+   "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "source": {
+    "name": "Bend Bulletin, Nov 17, 2026",
+    "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+   }
+  },
+  {
+   "name": "Tampere e-methane plant",
+   "where": "Tampere, Finland",
+   "type": "E-methane from renewable hydrogen and biogenic CO2",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+   "url": "https://ren-gas.com/",
+   "source": {
+    "name": "Hydrogen Central, Nov 21, 2026",
+    "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+   }
+  },
+  {
+   "name": "Long Mott Generating Station",
+   "where": "Seadrift, Texas",
+   "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the federal permitting law, which revises nuclear licensing, was signed Dec 3",
+   "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+   "source": {
+    "name": "AP via AJC, Dec 3, 2026",
+    "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+   }
+  },
+  {
+   "name": "Niron Magnetics Dothan complex",
+   "where": "Dothan, Alabama",
+   "type": "Rare earth free iron nitride permanent magnets",
+   "sector": "Minerals",
+   "stage": 1,
+   "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+   "url": "https://nironmagnetics.com/",
+   "source": {
+    "name": "SMM, Nov 24, 2026",
+    "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+   }
+  },
+  {
+   "name": "Acorn CCS",
+   "where": "North east Scotland",
+   "type": "CO2 transport and storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+   "url": "https://theacornproject.uk/",
+   "source": {
+    "name": "Carbon Herald, Nov 23, 2026",
+    "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+   }
+  },
+  {
+   "name": "Quest CCS",
+   "where": "Near Edmonton, Alberta",
+   "type": "Capture from hydrogen production and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+   "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+   "source": {
+    "name": "Carbon Herald, Dec 1, 2026",
+    "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+   }
+  },
+  {
+   "name": "Clearwater lithium brine",
+   "where": "Near Olds, Alberta",
+   "type": "Direct lithium extraction from Leduc brine",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Named an EU strategic project on Dec 8, one of eight in Canada; demonstration in Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review",
+   "url": "https://www.e3lithium.ca/",
+   "source": {
+    "name": "The Oregon Group, December 2026",
+    "url": "https://theoregongroup.com/latest-news/eu-designates-19-overseas-mine-processing-projects-strategic-eight-in-canada/"
+   }
+  },
+  {
+   "name": "Castellón green hydrogen plant",
+   "where": "Castellón, Spain",
+   "type": "25 MW electrolyser for refinery hydrogen",
+   "sector": "Hydrogen",
+   "stage": 7,
+   "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+   "source": {
+    "name": "bp, Nov 27, 2026",
+    "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+   }
+  },
+  {
+   "name": "Paducah Laser Enrichment Facility",
+   "where": "Paducah, Kentucky",
+   "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC licence issued Nov 30; up to $28.5M DOE grant and a $98.9M Kentucky incentive package; Cameco offtake signed; production targeted for 2030; FID pending (FNArena, Dec 8)",
+   "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+   "source": {
+    "name": "FNArena, Dec 8, 2026",
+    "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+   }
+  },
+  {
+   "name": "White Mesa heavy rare earth circuits",
+   "where": "Blanding, Utah",
+   "type": "Dysprosium and terbium oxide separation",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "Commercial Dy and Tb circuits due early 2028; rare earth processing paused from December for a uranium campaign of up to 1 Mlb into early 2027 (Dec 3)",
+   "url": "https://energyfuels.com/white-mesa-mill",
+   "source": {
+    "name": "SMM, Dec 3, 2026",
+    "url": "https://news.metal.com/newscontent/ZIDU7SJBTGPMT52S625T2AXUMTOTCW6F74LHNJA-energy-fuels-to-launch-major-uranium-processing-campaign-pausing-rare-earths-production-temporarily"
+   }
+  },
+  {
+   "name": "Coso geothermal complex",
+   "where": "Inyo County, California",
+   "type": "Geothermal power, with EGS expansion potential",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Ormat agreed to buy it for $290 million base price (8-K, Dec 2); about 105 MW net in 2025; earnout of $200,000 per MW of EGS operating by 2035; FERC and antitrust approvals pending",
+   "url": "https://www.ormat.com/about-us",
+   "source": {
+    "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+   }
+  },
+  {
+   "name": "Darlington New Nuclear Project",
+   "where": "Clarington, Ontario, Canada",
+   "type": "Four BWRX-300 small modular reactors, 1,200 MW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Under construction since 2025; OPG is revising the end 2030 grid date for unit one and launched Origin Nuclear on Dec 3 to export its SMR expertise to the UK and Poland",
+   "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor",
+   "source": {
+    "name": "World Nuclear News, Dec 3, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs"
+   }
+  },
+  {
+   "name": "Loch Kemp Storage",
+   "where": "Scotland, UK",
+   "type": "Pumped storage hydro",
+   "stage": 4,
+   "last": "Up to 600 MW; one of three Statera pumped hydro schemes, totalling 1.6 GW and 24.4 GWh, given final Ofgem cap and floor approval Dec 4",
+   "source": {
+    "name": "ESS News, Dec 4, 2026",
+    "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/"
+   },
+   "url": "https://lochkempstorage.co.uk/",
+   "sector": "Power"
+  },
+  {
+   "name": "Tanbreez rare earth project",
+   "where": "Southern Greenland",
+   "type": "Rare earth mine",
+   "stage": 4,
+   "last": "Mining and closure plans approved in October; pilot plant of about 500 kg an hour completed Dec 4, with first concentrate to offtakers planned in Q1 2027",
+   "source": {
+    "name": "Wisevoter, Dec 4, 2026",
+    "url": "https://wisevoter.com/world/2026/12/04/critical-metals-tanbreez-rare-earth-pilot-plant"
+   },
+   "url": "https://criticalmetalscorp.com/about-us/",
+   "sector": "Minerals"
+  },
+  {
+   "name": "Vicuña Stage 1",
+   "where": "San Juan, Argentina, at the Chile border",
+   "type": "Copper and gold mine, 175,000 t a day mill",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "BHP and Lundin took FID Dec 3 at $8.7 billion; about 300,000 t a year of copper equivalent; first production targeted for the second half of 2030",
+   "url": "https://lundinmining.com/operations/vicuna/",
+   "source": {
+    "name": "Global Mining Review, Dec 3, 2026",
+    "url": "https://www.globalminingreview.com/mining/03122026/bhp-approves-vicua-stage-1-copper-project-and-investment/"
+   }
+  },
+  {
+   "name": "Hunter Valley Hydrogen Hub",
+   "where": "Kooragang Island, New South Wales",
+   "type": "50 MW electrolyser feeding an ammonia plant",
+   "sector": "Hydrogen",
+   "stage": 6,
+   "last": "Under construction since the July FID; A$150 million National Reconstruction Fund loan secured Dec 3; about 4,700 t of hydrogen a year from early 2029",
+   "url": "https://www.orica.com/about-us/locations/global-major-sites/kooragang-island/hunter-valley-hydrogen-project",
+   "source": {
+    "name": "Grafa, Dec 3, 2026",
+    "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+   }
+  },
+  {
+   "name": "SMECI geothermal plant",
+   "where": "Christine, Texas",
+   "type": "Geopressured geothermal power and storage, 3 MW",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Selling power since Q2 2026; water loss cut from 8.8% to under 5%, goal below 2%; not yet profitable; next project 100 MW (Fortune, Dec 5)",
+   "url": "https://www.sagegeosystems.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "American Centrifuge Plant expansion",
+   "where": "Piketon, Ohio",
+   "type": "Uranium enrichment (LEU and HALEU) centrifuge cascades",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First new centrifuge shipped from Oak Ridge in November; on Dec 7 Centrus targeted up to 96 cascades by 2033 and raised capital guidance to $500M to $650M; first new capacity due 2029",
+   "url": "https://investors.centrusenergy.com/node/20536",
+   "source": {
+    "name": "Wisevoter, Dec 7, 2026",
+    "url": "https://wisevoter.com/world/us/2026/12/07/centrus-energy-accelerates-uranium-enrichment-expansion"
+   }
+  },
+  {
+   "name": "Phalaborwa rare earths",
+   "where": "Limpopo, South Africa",
+   "type": "NdPr oxide from phosphogypsum stacks",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Prefeasibility study Dec 9: 14.1 year life, 1,629 t a year of NdPr oxide, 68% EBITDA margin; definitive study targeted for H2 2027",
+   "url": "https://www.rainbowrareearths.com/project/phalaborwa",
+   "source": {
+    "name": "Mining.com.au, Dec 9, 2026",
+    "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+   }
+  },
+  {
+   "name": "Nolans rare earths",
+   "where": "Northern Territory, Australia",
+   "type": "NdPr oxide mine and processing plant",
+   "sector": "Minerals",
+   "stage": 6,
+   "last": "FID taken in May 2026 and listed as in construction by the Northern Territory government; named an EU strategic project on Dec 8, the first in Australia; A$1.2 billion of Australian public funding",
+   "url": "https://australiasnorthernterritory.com.au/invest/investment-opportunities/minerals/nolans-rare-earths-project",
+   "source": {
+    "name": "Mining.com.au, Dec 10, 2026",
+    "url": "https://mining.com.au/arafura-rare-earths-secures-eu-strategic-status-for-nolans"
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-08",
+   "when": "To Dec 10, 2026",
+   "type": "Water",
+   "what": "2026 UN Water Conference, final day",
+   "where": "Abu Dhabi",
+   "url": "https://sdgs.un.org/conferences/water2026/about"
+  },
+  {
+   "date": "2026-12-09",
+   "when": "Dec 9 to 15, 2026 (results Dec 22)",
+   "type": "Power",
+   "what": "PJM base capacity auction for 2029/30; FERC denied a delay on Dec 3, and comments on the consumer advocates' complaint are due Dec 17",
+   "where": "PJM region, United States",
+   "url": "https://news-usa.today/ferc-denies-delay-of-pjm-capacity-auction-sets-dec-17-briefing-deadline/"
+  },
+  {
+   "date": "2026-12-11",
+   "when": "Dec 11, 2026",
+   "type": "Carbon",
+   "what": "EU environment ministers meet; the presidency seeks a Council position on ETS reform",
+   "where": "Brussels",
+   "url": "https://tafs.uz/en/2026/12/07/eu-carbon-market-reform-clears-key-committee-stage-but-faces-epp-rebellion"
+  },
+  {
+   "date": "2026-12-14",
+   "when": "Dec 14, 2026",
+   "type": "Carbon",
+   "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+   "where": "Common auction platform",
+   "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+  },
+  {
+   "date": "2026-12-16",
+   "when": "Dec 16, 2026",
+   "type": "Carbon",
+   "what": "European Parliament plenary vote on its EU ETS reform mandate",
+   "where": "Strasbourg",
+   "url": "https://www.eunews.it/en/2026/12/07/parliament-approves-the-revision-of-the-ets-system-agreement-reached-betwee-epp-sd-greens-and-the-left/"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "US defense rule bars magnets, tungsten and tantalum from China, Russia, North Korea or Iran; Pentagon plans case-by-case waivers",
+   "where": "United States",
+   "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+  },
+  {
+   "date": "2027-01-10",
+   "when": "Jan 10, 2027",
+   "type": "Minerals",
+   "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+   "where": "China and United States",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+  },
+  {
+   "date": "2027-01-13",
+   "when": "Jan 13, 2027",
+   "type": "Power",
+   "what": "Virginia General Assembly opens; a three year pause on data center permits (SB843) is among the bills",
+   "where": "Richmond, Virginia",
+   "url": "https://vpm.org/news/2026-12-09/data-center-coalition-commitments-diorio-pecva-miller"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "Feb 1, 2027",
+   "type": "Carbon",
+   "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+   "where": "European Union",
+   "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "February 2027 (planned)",
+   "type": "Hydrogen",
+   "what": "EU Innovation Fund IF26 hydrogen auction closes; €500 million for renewable and low carbon hydrogen",
+   "where": "European Union",
+   "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if26-hydrogen-auction_en"
+  },
+  {
+   "date": "2027-03-03",
+   "when": "By Mar 3, 2027",
+   "type": "Policy",
+   "what": "FERC must propose transmission pricing rules for data centers under the new federal law",
+   "where": "United States",
+   "url": "https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid"
+  },
+  {
+   "date": "2027-03-07",
+   "when": "Mar 7 to 10, 2027",
+   "type": "Minerals",
+   "what": "PDAC, the largest mineral exploration convention",
+   "where": "Toronto",
+   "url": "https://www.pdac.ca/convention"
+  },
+  {
+   "date": "2027-04-01",
+   "when": "April 2027",
+   "type": "Carbon",
+   "what": "IMO member states resume talks on the Net-Zero Framework and a shipping carbon price; another key meeting follows in October 2027",
+   "where": "IMO, London",
+   "url": "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813"
+  },
+  {
+   "date": "2027-04-20",
+   "when": "Apr 20 to 22, 2027",
+   "type": "Renewables",
+   "what": "WindEurope Annual Event, onshore and offshore wind",
+   "where": "Copenhagen",
+   "url": "https://windeurope.org/annual2027/information/"
+  },
+  {
+   "date": "2027-05-18",
+   "when": "May 18 to 20, 2027",
+   "type": "Hydrogen",
+   "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+   "where": "Rotterdam",
+   "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+  },
+  {
+   "date": "2027-06-08",
+   "when": "Jun 8 to 10, 2027",
+   "type": "Renewables",
+   "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+   "where": "Munich",
+   "url": "https://www.intersolar.de/en/about"
+  },
+  {
+   "date": "2027-10-19",
+   "when": "Oct 19 to 21, 2027",
+   "type": "Carbon",
+   "what": "Carbon Capture Technology Expo Europe",
+   "where": "Hamburg Messe, Hamburg",
+   "url": "https://www.hamburg-messe.com/events/calendar/event-details/carbon-capture-technology-expo-europe-2027"
+  },
+  {
+   "date": "2027-11-08",
+   "when": "Nov 8 to 19, 2027",
+   "type": "Policy",
+   "what": "COP32 UN climate conference",
+   "where": "Addis Ababa",
+   "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+  }
+ ]
+}
