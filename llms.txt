@@ -7,12 +7,13 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Data center lobby makes members report water use and bring their own power as US demand hits a record](https://carbonenergynexus.com/): December 10, 2026. US power use is set to hit a record 4,311 TWh in 2026, and the biggest data center companies now have to report their water.
-- [Capital: EU names 19 foreign mineral projects strategic, with a €16.6 billion bill and no EU money set aside](https://carbonenergynexus.com/news/2026-12-10/eu-names-19-foreign-mineral-projects-strategic-with-a-16-6-billion-bill.html)
-- [Projects: Romania drops NuScale from its small reactor project and looks for another US supplier](https://carbonenergynexus.com/news/2026-12-10/romania-drops-nuscale-from-its-small-reactor-project-and-looks-for.html)
-- [Projects: Westinghouse board clears an offer of two AP1000 reactors for Saudi Arabia](https://carbonenergynexus.com/news/2026-12-10/westinghouse-board-clears-an-offer-of-two-ap1000-reactors-for-saudi.html)
-- [Regulation: EPA clears the CO2 monitoring plan for a Montana helium plant, opening the way to 45Q credits](https://carbonenergynexus.com/news/2026-12-10/epa-clears-the-co2-monitoring-plan-for-a-montana-helium-plant-opening.html)
-- [Markets: Fed lifts rates to 4.00 to 4.25%, raising the cost of capital for long build energy projects](https://carbonenergynexus.com/news/2026-12-10/fed-lifts-rates-to-4-00-to-4-25-percent-raising-the-cost-of-capital-for.html)
+- [Google-backed Illinois gas plant with carbon capture reaches FID on $2.9 billion of bank debt](https://carbonenergynexus.com/): December 11, 2026. $2.9 billion of bank debt now backs a 400 MW Illinois gas plant built to capture over 2 million tonnes of CO2 a year, with Google buying most of its power.
+- [Capital: US clean power cancellations reach 14.7 GW in nine months, more than in all of 2025](https://carbonenergynexus.com/news/2026-12-11/us-clean-power-cancellations-reach-14-7-gw-in-nine-months-more-than-in.html)
+- [Regulation: EU Parliament pushes its carbon market reform vote into 2027 as ministers seek a deal](https://carbonenergynexus.com/news/2026-12-11/eu-parliament-pushes-its-carbon-market-reform-vote-into-2027-as.html)
+- [Water: Texas drafts permits for three companies to release treated oilfield water into the Pecos basin](https://carbonenergynexus.com/news/2026-12-11/texas-drafts-permits-for-three-companies-to-release-treated-oilfield.html)
+- [Projects: UK awards five offshore CO2 storage licences with up to 300 million tonnes of capacity](https://carbonenergynexus.com/news/2026-12-11/uk-awards-five-offshore-co2-storage-licences-with-up-to-300-million.html)
+- [Regulation: EU delays methane rules for oil, gas and coal imports by two years](https://carbonenergynexus.com/news/2026-12-11/eu-delays-methane-rules-for-oil-gas-and-coal-imports-by-two-years.html)
+- [Projects: Dutch police investigate possible foul play in Rotterdam hydrogen pipeline fire](https://carbonenergynexus.com/news/2026-12-11/dutch-police-investigate-possible-foul-play-in-rotterdam-hydrogen.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +22,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 11, 2026: Google-backed Illinois gas plant with carbon capture reaches FID on $2.9 billion of bank debt](https://carbonenergynexus.com/archive/2026-12-11.html)
 - [December 10, 2026: Data center lobby makes members report water use and bring their own power as US demand hits a record](https://carbonenergynexus.com/archive/2026-12-10.html)
 - [December 9, 2026: Permian oil output could face limits within five years as wastewater disposal fills up, NPC study warns](https://carbonenergynexus.com/archive/2026-12-09.html)
 - [December 8, 2026: Malaysia's $2 billion H2ornbill hydrogen export plan is scrapped after missing Japan's subsidy](https://carbonenergynexus.com/archive/2026-12-08.html)
