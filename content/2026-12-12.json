@@ -1,0 +1,1199 @@
+{
+  "date": "2026-12-12",
+  "date_long": "December 12, 2026",
+  "edition": 25,
+  "lead": {
+    "kicker": "Power, gas and water",
+    "headline": "Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year",
+    "dek": "ERCOT's Dec 10 survey of 429 planned facilities counts what the data center wave wants from the Texas grid and its water systems. ERCOT calls the numbers unverified and an upper bound: two thirds of the sites have no customer under contract.",
+    "body": [
+      "The Texas grid operator published the results on Dec 10 of a request for information it sent to 465 data center facilities after the governor's letters of Aug 3 and Sept 14. The 429 usable answers ask for 177.4 GW of grid demand, about 131 GW of it by the end of 2028. With those loads, ERCOT's 2032 gross peak comes to 184.3 GW, about twice the record 91.1 GW set on July 22. The same day ERCOT struck 18 projects totalling 11.2 GW from its first batch of large load connections, leaving 344 qualified loads of 180.1 GW, The Energy Mag reported. ERCOT stresses that the survey answers are self reported and that about two thirds of facilities have no end use customer signed.",
+      "Water is the second ask. The facilities plan to withdraw about 4.4 billion gallons a year, roughly 0.1% of Texas use in 2024, and to consume about 82% of it. About 65% would come from municipal supplies and under 3% from reclaimed water. Community Impact found that nine sites account for about two thirds of the demand and that the Dallas and Fort Worth area holds 57%, while 104 facilities gave no water figure. Of 232 facilities that described their cooling, 89% plan closed loop systems that do not evaporate water. Cooling is expected to take about 23% of their projected energy, which is the trade: less water, more power.",
+      "The gas and storage side is large too. Developers list about 185 GW of on site generation nameplate, including about 71 GW of diesel, 51 GW of batteries and 39 GW of natural gas, with about 60 GW meant to run as primary supply. Senate Bill 6 of 2025 lets ERCOT curtail large loads whose backup can carry at least half their demand in an emergency. Capture on any of that gas would need Class VI storage permits from the Railroad Commission of Texas, which took over that permitting when EPA granted primacy on Nov 12, 2025. Markets noticed: copper fell to a two week low of $11,913 on Dec 11, with Reuters citing the ERCOT disqualifications among the reasons."
+    ],
+    "nexus": {
+      "electrons": "177.4 GW requested by 429 data centers against a record peak of 91.1 GW; about 131 GW is wanted by the end of 2028.",
+      "molecules": "About 39 GW of on site gas and 71 GW of diesel in the plans; about 60 GW of all on site generation would run as primary supply.",
+      "pore": "Capture on any of that gas would need Class VI permits from the Railroad Commission of Texas, which gained primacy on Nov 12, 2025.",
+      "water": "About 4.4 billion gallons a year, 65% from city supplies; 89% of sites that reported cooling plan closed loop systems that trade water for power."
+    },
+    "use": [
+      {
+        "who": "Investors",
+        "text": "Two thirds of the sites have no signed customer. Treat pipeline totals built on this survey as a ceiling until contracts appear."
+      },
+      {
+        "who": "Regulators",
+        "text": "104 facilities gave no water figure and the answers are unverified. The PUC meets on Dec 17 with that gap on the table."
+      },
+      {
+        "who": "Industry",
+        "text": "Closed loop cooling shifts demand from water to power. Cooling, backup generation and grid equipment suppliers all sit in this queue."
+      },
+      {
+        "who": "Founders",
+        "text": "Reclaimed water is under 3% of planned supply. Reuse and treatment for data center cooling is an open gap in Texas."
+      }
+    ],
+    "sources": [
+      {
+        "name": "ERCOT Data Center State and Community Impact Report, Dec 10, 2026",
+        "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      },
+      {
+        "name": "Community Impact, Dec 11, 2026",
+        "url": "https://communityimpact.com/central-austin/texas-legislature/data-centers-could-triple-texas-power-demand-in-5-years-here-are-5-things-to-know-about-ercot-s-findings/"
+      },
+      {
+        "name": "The Energy Mag, Dec 11, 2026",
+        "url": "https://www.theenergymag.com/news/market-news/ercot-cut-large-load-audit-data-center"
+      },
+      {
+        "name": "Reuters via Business Recorder, Dec 11, 2026",
+        "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh"
+      },
+      {
+        "name": "Railroad Commission of Texas, Nov 12, 2025",
+        "url": "https://www.rrc.texas.gov/news/texas-granted-primacy-over-class-vi-wells"
+      }
+    ],
+    "deep": {
+      "sections": [
+        {
+          "title": "How we got here",
+          "paras": [
+            "Senate Bill 6, passed in 2025, set a 75 MW threshold for large loads in Texas, added disclosure rules and gave ERCOT the right to curtail big loads with substantial backup in emergencies. By July 2026 ERCOT chief executive Pablo Vegas was telling state senators that demand could reach 175 GW by 2032, E&E News reported. The governor then ordered a pause on new large load studies in August and asked ERCOT for a full survey; the report published on Dec 10 is the answer, alongside the audit of the first connection batch."
+          ]
+        },
+        {
+          "title": "The numbers in context",
+          "paras": [
+            "ERCOT customers used 488 TWh in 2025. The report puts expected grid consumption in 2032 at about 1,100 TWh, more than double. The 177.4 GW of requests is almost twice the 91.1 GW record peak. On water, the 4.4 billion gallons a year is about 0.1% of statewide use but lands on a few systems: Austin uses about 45 billion gallons a year and Denton about 7 billion, so a single 100 million gallon campus is a visible share of a city supply. Only 51 of 429 projects plan to rely mainly on their own generation, and 14 expect no net draw from the grid in 2032."
+          ]
+        },
+        {
+          "title": "Who is exposed",
+          "paras": [
+            "Dallas and Fort Worth carry 57% of the planned water demand and most of the municipal exposure. Ratepayers and the state budget are exposed through incentives: 150 facilities plan public assistance worth about $167 billion in state sales tax exemptions and $42 billion in local property tax breaks, Community Impact reported. Metals markets are exposed to the pace of building; Reuters tied part of the Dec 11 copper drop to the disqualification of 18 projects."
+          ]
+        },
+        {
+          "title": "What comes next",
+          "paras": [
+            "The Public Utility Commission meets on Dec 17, and the first batch of large load studies resumes in January. The incoming governor takes office on Jan 19. Any data center gas plant that adds carbon capture would go through the Railroad Commission's Class VI program, which had 18 applications when EPA granted primacy in November 2025."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ERCOT Data Center State and Community Impact Report, Dec 10, 2026",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+        },
+        {
+          "name": "Community Impact, Dec 11, 2026",
+          "url": "https://communityimpact.com/central-austin/texas-legislature/data-centers-could-triple-texas-power-demand-in-5-years-here-are-5-things-to-know-about-ercot-s-findings/"
+        },
+        {
+          "name": "The Energy Mag, Dec 11, 2026",
+          "url": "https://www.theenergymag.com/news/market-news/ercot-cut-large-load-audit-data-center"
+        },
+        {
+          "name": "E&E News, Jul 30, 2026",
+          "url": "https://www.eenews.net/articles/texas-power-demand-could-double-with-data-center-surge/"
+        },
+        {
+          "name": "Reuters via Business Recorder, Dec 11, 2026",
+          "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh"
+        },
+        {
+          "name": "Railroad Commission of Texas, Nov 12, 2025",
+          "url": "https://www.rrc.texas.gov/news/texas-granted-primacy-over-class-vi-wells"
+        }
+      ]
+    }
+  },
+  "signals": [
+    {
+      "label": "Texas data center grid asks",
+      "value": "177.4 GW",
+      "note": "429 facilities; record peak is 91.1 GW",
+      "source": {
+        "name": "ERCOT Data Center State and Community Impact Report, Dec 10, 2026",
+        "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      }
+    },
+    {
+      "label": "Texas data center water",
+      "value": "4.4bn gal/yr",
+      "note": "Planned withdrawals; 65% from city supplies",
+      "source": {
+        "name": "ERCOT Data Center State and Community Impact Report, Dec 10, 2026",
+        "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+      }
+    },
+    {
+      "label": "EU allowance auction, Dec 10",
+      "value": "€81.81/t",
+      "note": "Last clearing before ministers failed to agree",
+      "source": {
+        "name": "Green Calculus, Dec 11, 2026",
+        "url": "https://greencalculus.com/data/carbon-credit-prices/"
+      }
+    },
+    {
+      "label": "LME copper, Dec 11",
+      "value": "$12,055/t",
+      "note": "Down 0.5%; two week low of $11,913 earlier",
+      "source": {
+        "name": "Reuters via Business Recorder, Dec 11, 2026",
+        "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh"
+      }
+    },
+    {
+      "label": "Lithium carbonate, China",
+      "value": "85,600 yuan/t",
+      "note": "Dec 11, down 1,050 yuan on the day",
+      "source": {
+        "name": "Trading Economics, Dec 11, 2026",
+        "url": "https://tradingeconomics.com/commodity/lithium"
+      }
+    },
+    {
+      "label": "Uranium, Dec 10",
+      "value": "$90.00/lb",
+      "note": "Up 16% in a year",
+      "source": {
+        "name": "Trading Economics, Dec 10, 2026",
+        "url": "https://tradingeconomics.com/commodity/uranium"
+      }
+    }
+  ],
+  "briefs": [
+    {
+      "id": "money",
+      "lane": "Capital",
+      "headline": "Karman raises $320 million to cool data centers with CO2 heat pumps that use no water",
+      "text": "Karman Industries closed a $320 million Series B at a $1.6 billion post money valuation, TechCrunch reported Dec 11. Interlagos and Riot Ventures led, with Google, Microsoft and Jane Street joining. Karman's heat processing unit uses carbon dioxide as its working fluid and no water; the company says one 10 MW unit replaces five conventional chillers with 10% less power and 80% less space. It says customers want more than 3 GW, about 3,000 units. The money builds the Gigawerx-1 factory near Los Angeles, with first commercial units planned for summer 2027.",
+      "use": [
+        {
+          "who": "Investors",
+          "text": "Two of the largest data center buyers are now shareholders in a cooling supplier. Watch whether the 3 GW of interest turns into orders."
+        },
+        {
+          "who": "Operators",
+          "text": "Texas data shows 89% of sites choosing closed loop cooling. Compare water free options on power use, not only on water."
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch, Dec 11, 2026",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Karman started about two years ago with a $4 million pre seed round to replace natural gas in industrial heat with high power heat pumps built on turbomachinery, TechCrunch reported. It moved into data center cooling as the building wave grew. Water had become the visible cost of that wave: a Pacific Institute brief in September found single data centers withdrawing anywhere from 270 gallons to 3.9 million gallons a day."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "A UC Riverside analysis by Shaolei Ren, released Dec 7 and not yet peer reviewed, estimates that 1,451 US data centers consumed nearly 104 million gallons a day in 2024, on site and at power plants, Nature reported. In Texas, ERCOT's Dec 10 survey found 89% of facilities that reported cooling plan closed loop systems, and cooling is expected to take about 23% of projected energy. Karman's claim of 10% less power than chillers goes straight at that 23%.",
+              "Ren's analysis also finds that only 857 of the country's 86,733 water systems supply those 1,451 data centers, which puts the load on systems serving about 42.2 million residents. Homes and public supply consume about 12% of the water they withdraw. At the 36 sites in the Pacific Institute set that report both figures, up to 94% of the water drawn was consumed."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Google and Microsoft sit on both sides: investors in Karman and among the largest buyers of data center capacity. Water utilities serving data center clusters, such as Dallas and Fort Worth where 57% of planned Texas data center water demand sits, gain if water free cooling spreads. Grid operators carry the other side of the trade, since water saved in cooling is usually paid for in electricity."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "First commercial units from Gigawerx-1 are planned for summer 2027. The test is whether the 3 GW of stated demand converts into contracts. Texas regulators meet on large loads on Dec 17."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "TechCrunch, Dec 11, 2026",
+            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+          },
+          {
+            "name": "Pacific Institute, Sept 2026",
+            "url": "https://pacinst.org/publication/how-much-water-do-data-centers-use-and-why-does-it-matter/"
+          },
+          {
+            "name": "Nature, Dec 9, 2026",
+            "url": "https://nature.com/articles/d41586-026-04017-8"
+          },
+          {
+            "name": "AI Weekly, Dec 10, 2026",
+            "url": "https://aiweekly.co/alerts/nature-ai-data-centres-consume-up-to-94-of-water-drawn"
+          },
+          {
+            "name": "ERCOT Data Center State and Community Impact Report, Dec 10, 2026",
+            "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+          },
+          {
+            "name": "Community Impact, Dec 11, 2026",
+            "url": "https://communityimpact.com/central-austin/texas-legislature/data-centers-could-triple-texas-power-demand-in-5-years-here-are-5-things-to-know-about-ercot-s-findings/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "world",
+      "lane": "Regulation",
+      "headline": "EU ministers fail to agree carbon market reform after Italy rejects the compromise",
+      "text": "EU environment ministers ended talks late on Dec 11 without a common position on the Emissions Trading System after Italy rejected the Irish presidency's compromise, backed by the Visegrad countries, Greece and Romania, Euronews reported. The presidency made four attempts to bridge the gap. Germany wanted a 4.4% linear reduction factor to 2035, while Poland, Italy, Bulgaria, Hungary, Cyprus and Slovakia called for postponing ETS2 for buildings and road transport, Agence Europe reported. The Lithuanian presidency inherits the file, Italy wants a political deal in the first three months of 2027, and Parliament has already moved its plenary vote from Dec 16 to early 2027. The Dec 10 allowance auction cleared at €81.81.",
+      "use": [
+        {
+          "who": "Industry",
+          "text": "Rules for free allowances after 2030 stay open into 2027. Keep capex plans that depend on them flexible."
+        },
+        {
+          "who": "Investors",
+          "text": "Both EU institutions have now slipped. Price risk on post 2030 supply stays high until a Council text exists."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews, Dec 12, 2026",
+          "url": "https://euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+        },
+        {
+          "name": "Agence Europe, Dec 11, 2026",
+          "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system"
+        },
+        {
+          "name": "Green Calculus, Dec 11, 2026",
+          "url": "https://greencalculus.com/data/carbon-credit-prices/"
+        }
+      ],
+      "deep": {
+        "sections": [
+          {
+            "title": "How we got here",
+            "paras": [
+              "Parliament's environment committee adopted its position on Dec 7 by 54 votes to 31, with annual cap cuts of 3.8% from 2031 falling to 1.7% from 2039, permanent removals in the system from 2029 and international credits for 2036 to 2040 capped at 140 million, down from 260 million, Eunews reported. A centre right rebellion then pushed the plenary vote out of December. Ministers met on Dec 11 under the last council of the Irish presidency, from 10 am into the night."
+            ]
+          },
+          {
+            "title": "The numbers in context",
+            "paras": [
+              "The Council text would have directed 40% of ETS revenues to investment in covered sectors; the Netherlands wanted at least 75%, Euronews reported. Under the current path, energy intensive industry would approach near zero emissions by 2039, and the Visegrad countries want that pushed closer to 2050. Carbon has been soft through the fight: the benchmark contract hit a four month low and closed the week near €81.08 in late November, and the Dec 10 auction cleared at €81.81."
+            ]
+          },
+          {
+            "title": "Who is exposed",
+            "paras": [
+              "Heavy industry in Italy and Central Europe pushed hardest for relief; Euronews reported Italian heavy industry production halted until Jan 15 over electricity prices. Shipping is exposed too: Greek owned ships hold 61% of EU member states' deadweight tonnage. The Nordic countries, Spain, Portugal, Luxembourg and the Netherlands pushed for more ambition, Agence Europe reported.",
+              "Germany backed bringing waste incinerators into the system, which at least five countries criticised, and Parliament's committee text would give industry 225 million more free allowances, bsustainable reported. Both points stay open with no Council text to negotiate against."
+            ]
+          },
+          {
+            "title": "What comes next",
+            "paras": [
+              "Lithuania takes over the Council presidency and the file. Italy has asked for a political solution in the first quarter of 2027. Parliament's plenary vote is expected in January or February. ETS2 auctions are due to start in 2027 with the system in force from 2028 unless the postponement camp wins."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Euronews, Dec 12, 2026",
+            "url": "https://euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+          },
+          {
+            "name": "Agence Europe, Dec 11, 2026",
+            "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system"
+          },
+          {
+            "name": "Eunews, Dec 7, 2026",
+            "url": "https://www.eunews.it/en/2026/12/07/parliament-approves-the-revision-of-the-ets-system-agreement-reached-betwee-epp-sd-greens-and-the-left/"
+          },
+          {
+            "name": "bsustainable, Dec 4, 2026",
+            "url": "https://bsustainable.today/articles/eu-carbon-slips-to-84-01-on-friday-ending-the-week-0-7-lower-daily-prices-auctions-and-ets-reform-compared"
+          },
+          {
+            "name": "CBAM News, Nov 23, 2026",
+            "url": "https://cbam.news/parliament-stalls-on-ets-reform-as-carbon-slides-to-a-four-month-low/"
+          },
+          {
+            "name": "Green Calculus, Dec 11, 2026",
+            "url": "https://greencalculus.com/data/carbon-credit-prices/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "lane": "Water",
+      "headline": "Washington cannot say how much water or power its data centers use, a state report finds",
+      "text": "Washington's Department of Ecology told legislators it is \"not possible\" to account for data center water use statewide, the Washington State Standard reported Dec 10. The state tracked water rights for only three data centers, all in the Quincy Basin, each allowed 55 to 227.5 acre feet a year, and cannot confirm whether it hosts 82 or 121 facilities. Data centers used an estimated 6,600 GWh of power in 2026, projected to reach 9,000 GWh by 2030. Utilities received about $285 million of no cost Climate Commitment Act allowances tied to data center load from 2023 to 2026. A transparency bill is planned for the 2027 session.",
+      "use": [
+        {
+          "who": "Regulators",
+          "text": "Texas and Washington both lack verified water data for data centers. Reporting rules are the cheapest first step."
+        },
+        {
+          "who": "Utilities",
+          "text": "Free carbon allowances tied to data center load are now public. Expect questions on who benefits."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Washington State Standard, Dec 10, 2026",
+          "url": "https://washingtonstatestandard.com/2026/12/10/how-much-power-do-wa-data-centers-use-how-much-water-the-state-doesnt-know-report-finds/"
+        }
+      ]
+    },
+    {
+      "id": "adm-wells",
+      "lane": "Regulation",
+      "headline": "EPA opens public review of ADM's bid for more Class VI wells under the Broadwing plant",
+      "text": "EPA issued draft permits that modify ADM's two existing Class VI permits in Decatur, Illinois, and add two new injection wells, Carbon Herald reported Dec 11. A public hearing is set for Jan 12 in Decatur and comments close Jan 24, 2027. The wells would take CO2 from the 400 MW Broadwing gas plant, which reached its investment decision on Dec 9 and plans to store more than 2 million tonnes a year. ADM suspended injection after a 2024 leak at a deep monitoring well and resumed in August 2025.",
+      "use": [
+        {
+          "who": "Lenders",
+          "text": "Broadwing's debt rests partly on these permits. The comment record is the risk register to read."
+        },
+        {
+          "who": "Residents",
+          "text": "The Jan 12 hearing is the formal place to raise monitoring and water questions."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Carbon Herald, Dec 11, 2026",
+          "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review"
+        }
+      ]
+    },
+    {
+      "id": "h2-tarragona",
+      "lane": "Projects",
+      "headline": "Repsol orders 150 MW of electrolysers for Spain's largest green hydrogen plant",
+      "text": "Repsol and Enagás Renovable signed thyssenkrupp nucera to engineer and supply alkaline electrolyser modules for the 150 MW T-HYNET plant at Tarragona, announced Dec 11. The partners took the investment decision in mid November on about €400 million. The plant is to make more than 22,000 tonnes of renewable hydrogen a year for Repsol's Ecoplanta and refinery units, with start up planned from 2028 and up to €104 million of Hydrogen Valleys aid.",
+      "use": [
+        {
+          "who": "Industry",
+          "text": "Refinery demand is carrying Europe's large electrolysers. Watch utilisation once power prices are known."
+        },
+        {
+          "who": "Suppliers",
+          "text": "An order of this size after FID is a sign that European electrolyser demand is moving from plans to equipment."
+        }
+      ],
+      "sources": [
+        {
+          "name": "ad hoc news, Dec 11, 2026",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/repsol-stock-tarragona-hydrogen-project-moves-to-delivery/70666289"
+        },
+        {
+          "name": "Indian Chemical News, Nov 14, 2026",
+          "url": "https://www.indianchemicalnews.com/hydrogen/repsol-approves-400-million-investment-in-spains-largest-150-mw-electrolyzer-32650"
+        },
+        {
+          "name": "Repsol, T-HYNET project page",
+          "url": "https://www.repsol.com/en/about-us/our-operations/industrial/renewable-hydrogen/t-hynet/index.cshtml"
+        }
+      ]
+    },
+    {
+      "id": "egypt-bess",
+      "lane": "Capital",
+      "headline": "AMEA Power closes $326 million for Egypt's first standalone battery projects",
+      "text": "AMEA Power secured $326 million of financing for two standalone battery projects in Egypt with 750 MW and 1,500 MWh between them, Energy-Storage.news reported Dec 10. The EBRD is mandated lead arranger, with ILX Fund, Commercial International Bank and concessional money from the World Bank's Clean Technology Fund. Nefertiti, 500 MW near the Benban solar park in Aswan, and Horus, 250 MW at Zafrana, cost $446 million together and sell capacity to the national grid under 20 year agreements. Operation is expected in May 2027.",
+      "use": [
+        {
+          "who": "Investors",
+          "text": "Capacity contracts with a state buyer and development bank debt are the model for batteries in emerging markets."
+        },
+        {
+          "who": "Developers",
+          "text": "Pairing storage with existing solar hubs like Benban cuts grid build. Look for the same pattern elsewhere in Africa."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Energy-Storage.news, Dec 10, 2026",
+          "url": "https://energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects"
+        }
+      ]
+    }
+  ],
+  "voices": [
+    {
+      "name": "Darragh O'Brien",
+      "role": "Ireland's climate minister, chair of the Dec 11 council",
+      "text": "Told ministers that the only alternative to the compromise on the table was no agreement at all.",
+      "source": {
+        "name": "Euronews, Dec 12, 2026",
+        "url": "https://euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+      }
+    },
+    {
+      "name": "Monique Barbut",
+      "role": "France's environment minister",
+      "text": "Warned ministers against reopening the whole carbon market design, calling it a Pandora's box.",
+      "source": {
+        "name": "Euronews, Dec 12, 2026",
+        "url": "https://euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+      }
+    },
+    {
+      "name": "Richard Adams",
+      "role": "CEO, Ozona CCS",
+      "text": "Said buying the existing Trinity CO2 pipelines gives Ozona a ready base for a much larger Permian CO2 network.",
+      "source": {
+        "name": "Pipeline and Gas Journal, Dec 2026",
+        "url": "https://www.pgjonline.com/news/2026/december/181-mile-trinity-co2-pipeline-system-ozona-ccs-agrees-to-acquire-permian-network"
+      }
+    }
+  ],
+  "research": [
+    {
+      "title": "Data Center State and Community Impact Report 2026",
+      "by": "ERCOT",
+      "date": "Dec 10, 2026",
+      "text": "Surveys 429 planned Texas data centers: 177.4 GW of requested grid demand, about 185 GW of on site generation, 4.4 billion gallons of planned water withdrawals and 89% closed loop cooling among sites that reported it.",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+    },
+    {
+      "title": "AI's water use is colossal: scientists are now revealing just how big",
+      "by": "Nature news feature",
+      "date": "Dec 9, 2026",
+      "text": "Brings together Pacific Institute data on 65 data centers, with daily withdrawals from 270 to 3.9 million gallons, and a UC Riverside estimate of nearly 104 million gallons a day consumed by US data centers in 2024.",
+      "url": "https://nature.com/articles/d41586-026-04017-8"
+    },
+    {
+      "title": "How much power and water do Washington data centers use?",
+      "by": "Washington Department of Ecology, reported by the Washington State Standard",
+      "date": "Dec 2026",
+      "text": "Finds no statewide account of data center water use is possible today; estimates 6,600 GWh of data center power use in 2026 rising to 9,000 GWh by 2030.",
+      "url": "https://washingtonstatestandard.com/2026/12/10/how-much-power-do-wa-data-centers-use-how-much-water-the-state-doesnt-know-report-finds/"
+    }
+  ],
+  "calendar": [],
+  "calendar_sources": [],
+  "social": {
+    "kicker": "Morning: the nexus",
+    "format": "versus",
+    "versus": {
+      "title": "Texas grid: data center asks vs record peak",
+      "a": {
+        "label": "Data center requests",
+        "value": "177.4 GW",
+        "n": 177.4
+      },
+      "b": {
+        "label": "Record peak, July 2026",
+        "value": "91.1 GW",
+        "n": 91.1
+      },
+      "note": "Self reported and unverified, ERCOT says. About 131 GW is wanted by the end of 2028.",
+      "tag_a": "requested",
+      "tag_b": "record",
+      "arrow": false
+    },
+    "headline": "Texas data centers ask for twice the record peak",
+    "points": [
+      "177.4 GW requested by 429 sites",
+      "4.4bn gallons of water a year",
+      "Two thirds have no customer yet"
+    ],
+    "watch": "Texas PUC meets on large loads Dec 17.",
+    "caption": "Texas data centers want 177.4 GW of grid power, about twice the 91.1 GW record peak, plus 4.4 billion gallons of water a year.\n\nThe figures come from ERCOT's Dec 10 survey of 429 facilities, which it calls unverified and an upper bound.\n\nMost plan closed loop cooling, which saves water but uses more power.\n\nFull brief: carbonenergynexus.com\n\n#ERCOT #DataCenters #Texas #Water #Power"
+  },
+  "social_slots": {
+    "midday": {
+      "kicker": "Midday: the money",
+      "format": "question",
+      "question": {
+        "ask": "How should data centers cool when water and power are both tight?",
+        "a": "Save water, accept more power use",
+        "b": "Save power, accept more water use",
+        "fact": "89% of Texas sites that reported cooling plan closed loop systems (ERCOT)."
+      },
+      "headline": "Karman raises $320M to cool data centers with CO2",
+      "points": [
+        "$1.6bn valuation after Series B",
+        "Google and Microsoft invest",
+        "First units due summer 2027"
+      ],
+      "watch": "Whether 3 GW of interest becomes orders.",
+      "caption": "Karman Industries raised $320 million at a $1.6 billion valuation to cool data centers with CO2 heat pumps that use no water.\n\nGoogle, Microsoft and Jane Street joined the Series B, TechCrunch reported Dec 11.\n\nHow should data centers cool when water and power are both tight?\n\nA: Save water, accept more power use\nB: Save power, accept more water use\n\nA or B?\n\nWhy it matters for capital and water: carbonenergynexus.com\n\n#DataCenters #Cooling #ClimateTech #Water #VentureCapital"
+    },
+    "evening": {
+      "kicker": "Evening: the world",
+      "format": "timeline",
+      "timeline": [
+        {
+          "when": "Dec 7",
+          "what": "Parliament committee backs its reform text"
+        },
+        {
+          "when": "Dec 11",
+          "what": "Ministers end talks without a deal"
+        },
+        {
+          "when": "Early 2027",
+          "what": "Parliament plenary vote, moved from Dec 16"
+        },
+        {
+          "when": "Q1 2027",
+          "what": "Italy's window for a political deal"
+        }
+      ],
+      "headline": "EU ministers fail to agree carbon market reform",
+      "points": [
+        "Italy rejected the compromise",
+        "Lithuania inherits the file",
+        "Auction cleared at €81.81"
+      ],
+      "watch": "Whether a Council deal lands in Q1 2027.",
+      "caption": "Brussels, Dec 11: EU environment ministers broke up without a position on carbon market reform after Italy rejected the compromise.\n\nThe Visegrad countries, Greece and Romania backed Italy, Euronews reported.\n\nThe Dec 10 allowance auction cleared at €81.81, and Parliament's own vote has slipped to early 2027.\n\nToday's edition: carbonenergynexus.com\n\n#EUETS #CarbonMarkets #EU #ClimatePolicy #Italy"
+    }
+  },
+  "minerals": {
+    "intro": "Korea's LS lines up samarium metal for US defense buyers, ex China heavy rare earths slip, copper hits a two week low, Albemarle weighs selling its China refineries and cobalt eases.",
+    "items": [
+      {
+        "symbol": "Sm",
+        "name": "Rare earths",
+        "headline": "Korea's LS readies Vietnam samarium metal for US defense buyers, fed by Lynas oxide",
+        "text": "Korea Motion Works, part of the LS Group, will start commercial samarium metal production at its Vietnam plant in late January, SMM reported Dec 11, with the initial 240 tonnes a year going first to the United States and any surplus to LS's magnet plant in Korea. Bloomberg reported the US supply plan the same day. The plant cost 11.6 billion won and its output is enough for roughly 700 to 1,000 tonnes of samarium cobalt magnets used in jets and missiles, The Korea Times reported. US defense rules from next year look at where magnet raw materials come from.",
+        "sources": [
+          {
+            "name": "SMM, Dec 11, 2026",
+            "url": "https://news.metal.com/newscontent/Y6NOVYEJ3JE3IYILSVZ7X4SSV447YEPX3Y34NTI-ex-china-rare-earth-industry-accelerates-its-global-footprint-ex-china-market-rare-earth-prices-show-mixed-performance-smm-rare-earth-ex-china-weekly-review"
+          },
+          {
+            "name": "Bloomberg, Dec 11, 2026",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges"
+          },
+          {
+            "name": "The Korea Times, Nov 10, 2026",
+            "url": "https://www.koreatimes.co.kr/business/companies/20261110/ls-eco-energy-makes-push-for-worlds-1st-mass-production-of-samarium"
+          }
+        ]
+      },
+      {
+        "symbol": "Nd",
+        "name": "Rare earths",
+        "headline": "Ex China heavy rare earths slip while NdPr in Rotterdam edges up",
+        "text": "NdPr oxide delivered to Rotterdam rose $3 to $110 to $126 a kg in the week to Dec 11, SMM said, while dysprosium oxide FOB fell $17 to $283 to $335 a kg and terbium oxide fell $30 to $1,154 to $1,230 a kg. In China, NdPr oxide and alloy held flat on Dec 11 as suppliers kept offers firm against thin buying.",
+        "sources": [
+          {
+            "name": "SMM, Dec 11, 2026",
+            "url": "https://news.metal.com/newscontent/Y6NOVYEJ3JE3IYILSVZ7X4SSV447YEPX3Y34NTI-ex-china-rare-earth-industry-accelerates-its-global-footprint-ex-china-market-rare-earth-prices-show-mixed-performance-smm-rare-earth-ex-china-weekly-review"
+          },
+          {
+            "name": "SMM, Dec 11, 2026",
+            "url": "https://news.metal.com/newscontent/5DH3YRZZXUSNP6ONUIQPTG7GY4X62YYRXIPQJCQ-smm-rare-earth-afternoon-trading-comment-december-11"
+          }
+        ]
+      },
+      {
+        "symbol": "Cu",
+        "name": "Copper",
+        "headline": "Copper touches a two week low of $11,913 as Shanghai stocks jump a third",
+        "text": "LME three month copper traded at $12,055 a tonne in official trading on Dec 11, down 0.5%, after touching $11,913, Reuters reported. Traders cited rate rises, slowing growth and the disqualification of 18 Texas data center projects. Shanghai warehouse stocks rose a third in the week to 40,060 tonnes, the highest since late October.",
+        "sources": [
+          {
+            "name": "Reuters via Business Recorder, Dec 11, 2026",
+            "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh"
+          }
+        ]
+      },
+      {
+        "symbol": "Li",
+        "name": "Lithium",
+        "headline": "Albemarle said to explore selling its China lithium refineries",
+        "text": "Albemarle is reported to be exploring a sale of its four lithium refineries in China with JPMorgan sounding out buyers, SMM reported Dec 11; no decision has been made. Meishan, Qinzhou and Xinyu operate and Chengdu has been idle since 2025. Chinese lithium carbonate fell 1,050 yuan to 85,600 yuan a tonne on Dec 11.",
+        "sources": [
+          {
+            "name": "SMM, Dec 11, 2026",
+            "url": "https://news.metal.com/newscontent/PZBCXYJFPB75SJEJNLM2AHE6E47EX2HFACZEHSY-albemarle-said-to-explore-sale-of-lithium-refineries-in-china"
+          },
+          {
+            "name": "Trading Economics, Dec 11, 2026",
+            "url": "https://tradingeconomics.com/commodity/lithium"
+          }
+        ]
+      },
+      {
+        "symbol": "Co",
+        "name": "Cobalt",
+        "headline": "Refined cobalt retreats from its highs as buyers balk",
+        "text": "Refined cobalt futures in China slid from about 340,000 yuan a tonne at the start of the week to a low of 311,000 on Tuesday before trading at 315,000 to 320,000, SMM reported Dec 11. Miners hold hydroxide offers above $20 a lb while buyers bid $18 to $19. Congo's export suspension, in force since Nov 30, has no end date; regulators will review it after four months.",
+        "sources": [
+          {
+            "name": "SMM, Dec 11, 2026",
+            "url": "https://news.metal.com/newscontent/7BTX3GBI2FCKDDYWRFPG7ULXZWEPIGMLXD3ZQHY-smm-cobalt-morning-meeting-summary-cobalt-prices-retreat-from-highs-raw-material-prices-hold-firm-amid-stalemate-end-use-demand-remains-persistently-weak"
+          },
+          {
+            "name": "SMM analysis, Dec 2026",
+            "url": "https://news.metal.com/newscontent/DB3YVMTKX7ZOHJXNC2OAMVV6N2O57BWM2AMHH4Y-smm-analysis-the-drc-is-halting-cobalt-exports-again-how-long-can-the-rally-last"
+          }
+        ]
+      },
+      {
+        "symbol": "Ni",
+        "name": "Nickel",
+        "headline": "Nickel slips 0.7% to $15,220 with other base metals",
+        "text": "LME nickel fell 0.7% to $15,220 a tonne on Dec 11, while aluminium held at $2,755 after touching a near 14 month low of $2,724, Reuters reported.",
+        "sources": [
+          {
+            "name": "Reuters via Business Recorder, Dec 11, 2026",
+            "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh"
+          }
+        ]
+      }
+    ]
+  },
+  "innovation": [
+    {
+      "name": "Synthetic natural gas from off grid solar",
+      "org": "Rivan Industries",
+      "kind": "Private",
+      "date": "Dec 9, 2026",
+      "text": "The London startup raised a $100 million Series B led by Ribbit Capital to scale modular units that make synthetic natural gas from solar power. Its first 1 MW system is commissioning, a 10 MW UK plant is planned for 2027 and it targets 1 GW a year of manufacturing by 2028.",
+      "url": "https://www.uktech.news/climate-tech/rivan-industries-raises-100m-series-b-to-scale-synthetic-gas-production-20261209"
+    },
+    {
+      "name": "World's largest e-methanol plant starts up",
+      "org": "China Tianying and Carbon Recycling International",
+      "kind": "Private",
+      "date": "Dec 8, 2026",
+      "text": "A 170,000 tonne a year first phase in Liaoyuan, Jilin, makes methanol from biogenic CO2 captured at a farm residue power plant and hydrogen from wind powered electrolysers, using CRI's Emissions to Liquids process.",
+      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/worlds-largest-emethanol-plant-starts-up-using-cris-etl-technology/"
+    },
+    {
+      "name": "A contact first design for light driven electrodes",
+      "org": "Helmholtz-Zentrum Berlin",
+      "kind": "Academia",
+      "date": "Dec 11, 2026",
+      "text": "An ACS Energy Letters paper argues that selective contacts borrowed from solar cells, not only the electrode surface, drive charge separation in photoelectrochemical cells. That could open photocathodes to silicon, perovskites and other materials now ruled out.",
+      "url": "https://www.eurekalert.org/news-releases/1155667"
+    }
+  ],
+  "tracker": [
+    {
+      "name": "Broadwing Energy Center",
+      "where": "Decatur, Illinois",
+      "type": "400 MW gas power and steam with carbon capture and Class VI storage",
+      "sector": "Power",
+      "stage": 6,
+      "last": "EPA draft permits for two more ADM Class VI wells and changes to two existing ones out Dec 11; hearing Jan 12 in Decatur, comments to Jan 24. FID Dec 9 on $2.9 billion of debt; operation targeted early 2030",
+      "url": "https://www.broadwingenergy.com/",
+      "source": {
+        "name": "Carbon Herald, Dec 11, 2026",
+        "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review"
+      }
+    },
+    {
+      "name": "Northern Lights Phase II",
+      "where": "Norway",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+      "source": {
+        "name": "Briefs Finance, Nov 24, 2026",
+        "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+      },
+      "url": "https://norlights.com/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Porthos",
+      "where": "Netherlands",
+      "type": "Transport and storage",
+      "stage": 6,
+      "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+      "source": {
+        "name": "Porthos, Nov 19, 2026",
+        "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+      },
+      "url": "https://www.porthosco2.nl/en/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Pathways CCS",
+      "where": "Alberta, Canada",
+      "type": "Capture, pipeline, storage",
+      "stage": 3,
+      "last": "Carney's Dec 3 Net-Zero Action Agenda video cited Pathways; the Major Projects Office credits the strategy with 16 Mt a year of cuts by 2045 and the CCS project with about 6 Mt a year stored by 2035; definitive agreements still not announced",
+      "source": {
+        "name": "EnergyNow, Dec 3, 2026",
+        "url": "https://energynow.ca/2026/12/carney-releases-climate-action-plan-says-canada-can-build-major-energy-projects-while-cutting-greenhouse-gas-emissions-summary-watch-his-forward-guidance-video/"
+      },
+      "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Havstjerne",
+      "where": "Norwegian North Sea",
+      "type": "Storage",
+      "stage": 3,
+      "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+      "source": {
+        "name": "World Oil",
+        "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+      },
+      "url": "https://harbourenergy.com/operations/ccs/norway",
+      "sector": "Carbon storage"
+    },
+    {
+      "name": "Cape Station",
+      "where": "Beaver County, Utah",
+      "type": "Enhanced geothermal power",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "First 33 MW unit operating since Sept 30; second and third units targeted for commercial operation by Jan 1, 2027; Google units budgeted at about $2.2 billion with first power mid 2028; shares $12.83 on Dec 9, about 66% below the June 12 close",
+      "url": "https://fervoenergy.com/",
+      "source": {
+        "name": "GazeWire, Dec 10, 2026",
+        "url": "https://gazewire.com/energy-climate/renewables-and-nuclear/fervo-energy-shares-drop-two-thirds-despite-google-deal-and-plant-startup"
+      }
+    },
+    {
+      "name": "Project Obsidian",
+      "where": "Central Oregon",
+      "type": "Superhot geothermal power",
+      "sector": "Geothermal",
+      "stage": 4,
+      "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+      "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+      "source": {
+        "name": "Bend Bulletin, Nov 17, 2026",
+        "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+      }
+    },
+    {
+      "name": "Tampere e-methane plant",
+      "where": "Tampere, Finland",
+      "type": "E-methane from renewable hydrogen and biogenic CO2",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+      "url": "https://ren-gas.com/",
+      "source": {
+        "name": "Hydrogen Central, Nov 21, 2026",
+        "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+      }
+    },
+    {
+      "name": "Long Mott Generating Station",
+      "where": "Seadrift, Texas",
+      "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the federal permitting law, which revises nuclear licensing, was signed Dec 3",
+      "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+      "source": {
+        "name": "AP via AJC, Dec 3, 2026",
+        "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+      }
+    },
+    {
+      "name": "Niron Magnetics Dothan complex",
+      "where": "Dothan, Alabama",
+      "type": "Rare earth free iron nitride permanent magnets",
+      "sector": "Minerals",
+      "stage": 1,
+      "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+      "url": "https://nironmagnetics.com/",
+      "source": {
+        "name": "SMM, Nov 24, 2026",
+        "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+      }
+    },
+    {
+      "name": "Acorn CCS",
+      "where": "North east Scotland",
+      "type": "CO2 transport and storage",
+      "sector": "Carbon storage",
+      "stage": 2,
+      "last": "EnEarth agreed Nov 23 to buy Storegga's 30% stake and lead developer role; close due by end 2026; 5 to 10 Mt a year target",
+      "url": "https://theacornproject.uk/",
+      "source": {
+        "name": "Carbon Herald, Nov 23, 2026",
+        "url": "https://carbonherald.com/storegga-exits-acorn-ccs-project-as-enearth-acquires-30-stake/"
+      }
+    },
+    {
+      "name": "Quest CCS",
+      "where": "Near Edmonton, Alberta",
+      "type": "Capture from hydrogen production and saline aquifer storage",
+      "sector": "Carbon storage",
+      "stage": 7,
+      "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+      "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+      "source": {
+        "name": "Carbon Herald, Dec 1, 2026",
+        "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+      }
+    },
+    {
+      "name": "Clearwater lithium brine",
+      "where": "Near Olds, Alberta",
+      "type": "Direct lithium extraction from Leduc brine",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Named an EU strategic project on Dec 8, one of eight in Canada; demonstration in Phase 3 with up to C$36.5 million federal support; processing facility application in final AER review",
+      "url": "https://www.e3lithium.ca/",
+      "source": {
+        "name": "The Oregon Group, December 2026",
+        "url": "https://theoregongroup.com/latest-news/eu-designates-19-overseas-mine-processing-projects-strategic-eight-in-canada/"
+      }
+    },
+    {
+      "name": "Castellón green hydrogen plant",
+      "where": "Castellón, Spain",
+      "type": "25 MW electrolyser for refinery hydrogen",
+      "sector": "Hydrogen",
+      "stage": 7,
+      "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+      "source": {
+        "name": "bp, Nov 27, 2026",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+      }
+    },
+    {
+      "name": "Paducah Laser Enrichment Facility",
+      "where": "Paducah, Kentucky",
+      "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+      "sector": "Power",
+      "stage": 4,
+      "last": "NRC licence issued Nov 30; up to $28.5M DOE grant and a $98.9M Kentucky incentive package; Cameco offtake signed; production targeted for 2030; FID pending (FNArena, Dec 8)",
+      "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+      "source": {
+        "name": "FNArena, Dec 8, 2026",
+        "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+      }
+    },
+    {
+      "name": "White Mesa heavy rare earth circuits",
+      "where": "Blanding, Utah",
+      "type": "Dysprosium and terbium oxide separation",
+      "sector": "Minerals",
+      "stage": 5,
+      "last": "Commercial Dy and Tb circuits due early 2028; rare earth processing paused from December for a uranium campaign of up to 1 Mlb into early 2027 (Dec 3)",
+      "url": "https://energyfuels.com/white-mesa-mill",
+      "source": {
+        "name": "SMM, Dec 3, 2026",
+        "url": "https://news.metal.com/newscontent/ZIDU7SJBTGPMT52S625T2AXUMTOTCW6F74LHNJA-energy-fuels-to-launch-major-uranium-processing-campaign-pausing-rare-earths-production-temporarily"
+      }
+    },
+    {
+      "name": "Coso geothermal complex",
+      "where": "Inyo County, California",
+      "type": "Geothermal power, with EGS expansion potential",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "Ormat agreed to buy it for $290 million base price (8-K, Dec 2); about 105 MW net in 2025; earnout of $200,000 per MW of EGS operating by 2035; FERC and antitrust approvals pending",
+      "url": "https://www.ormat.com/about-us",
+      "source": {
+        "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+      }
+    },
+    {
+      "name": "Darlington New Nuclear Project",
+      "where": "Clarington, Ontario, Canada",
+      "type": "Four BWRX-300 small modular reactors, 1,200 MW",
+      "sector": "Power",
+      "stage": 6,
+      "last": "Under construction since 2025; OPG is revising the end 2030 grid date for unit one and launched Origin Nuclear on Dec 3 to export its SMR expertise to the UK and Poland",
+      "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor",
+      "source": {
+        "name": "World Nuclear News, Dec 3, 2026",
+        "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs"
+      }
+    },
+    {
+      "name": "Loch Kemp Storage",
+      "where": "Scotland, UK",
+      "type": "Pumped storage hydro",
+      "stage": 4,
+      "last": "Up to 600 MW; one of three Statera pumped hydro schemes, totalling 1.6 GW and 24.4 GWh, given final Ofgem cap and floor approval Dec 4",
+      "source": {
+        "name": "ESS News, Dec 4, 2026",
+        "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/"
+      },
+      "url": "https://lochkempstorage.co.uk/",
+      "sector": "Power"
+    },
+    {
+      "name": "Tanbreez rare earth project",
+      "where": "Southern Greenland",
+      "type": "Rare earth mine",
+      "stage": 4,
+      "last": "Mining and closure plans approved in October; pilot plant of about 500 kg an hour completed Dec 4, with first concentrate to offtakers planned in Q1 2027",
+      "source": {
+        "name": "Wisevoter, Dec 4, 2026",
+        "url": "https://wisevoter.com/world/2026/12/04/critical-metals-tanbreez-rare-earth-pilot-plant"
+      },
+      "url": "https://criticalmetalscorp.com/about-us/",
+      "sector": "Minerals"
+    },
+    {
+      "name": "Vicuña Stage 1",
+      "where": "San Juan, Argentina, at the Chile border",
+      "type": "Copper and gold mine, 175,000 t a day mill",
+      "sector": "Minerals",
+      "stage": 5,
+      "last": "BHP and Lundin took FID Dec 3 at $8.7 billion; about 300,000 t a year of copper equivalent; first production targeted for the second half of 2030",
+      "url": "https://lundinmining.com/operations/vicuna/",
+      "source": {
+        "name": "Global Mining Review, Dec 3, 2026",
+        "url": "https://www.globalminingreview.com/mining/03122026/bhp-approves-vicua-stage-1-copper-project-and-investment/"
+      }
+    },
+    {
+      "name": "Hunter Valley Hydrogen Hub",
+      "where": "Kooragang Island, New South Wales",
+      "type": "50 MW electrolyser feeding an ammonia plant",
+      "sector": "Hydrogen",
+      "stage": 6,
+      "last": "Under construction since the July FID; A$150 million National Reconstruction Fund loan secured Dec 3; about 4,700 t of hydrogen a year from early 2029",
+      "url": "https://www.orica.com/about-us/locations/global-major-sites/kooragang-island/hunter-valley-hydrogen-project",
+      "source": {
+        "name": "Grafa, Dec 3, 2026",
+        "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+      }
+    },
+    {
+      "name": "SMECI geothermal plant",
+      "where": "Christine, Texas",
+      "type": "Geopressured geothermal power and storage, 3 MW",
+      "sector": "Geothermal",
+      "stage": 7,
+      "last": "Selling power since Q2 2026; water loss cut from 8.8% to under 5%, goal below 2%; not yet profitable; next project 100 MW (Fortune, Dec 5)",
+      "url": "https://www.sagegeosystems.com/",
+      "source": {
+        "name": "Fortune, Dec 5, 2026",
+        "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+      }
+    },
+    {
+      "name": "American Centrifuge Plant expansion",
+      "where": "Piketon, Ohio",
+      "type": "Uranium enrichment (LEU and HALEU) centrifuge cascades",
+      "sector": "Power",
+      "stage": 6,
+      "last": "First new centrifuge shipped from Oak Ridge in November; on Dec 7 Centrus targeted up to 96 cascades by 2033 and raised capital guidance to $500M to $650M; first new capacity due 2029",
+      "url": "https://investors.centrusenergy.com/node/20536",
+      "source": {
+        "name": "Wisevoter, Dec 7, 2026",
+        "url": "https://wisevoter.com/world/us/2026/12/07/centrus-energy-accelerates-uranium-enrichment-expansion"
+      }
+    },
+    {
+      "name": "Phalaborwa rare earths",
+      "where": "Limpopo, South Africa",
+      "type": "NdPr oxide from phosphogypsum stacks",
+      "sector": "Minerals",
+      "stage": 2,
+      "last": "Prefeasibility study Dec 9: 14.1 year life, 1,629 t a year of NdPr oxide, 68% EBITDA margin; definitive study targeted for H2 2027",
+      "url": "https://www.rainbowrareearths.com/project/phalaborwa",
+      "source": {
+        "name": "Mining.com.au, Dec 9, 2026",
+        "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+      }
+    },
+    {
+      "name": "Nolans rare earths",
+      "where": "Northern Territory, Australia",
+      "type": "NdPr oxide mine and processing plant",
+      "sector": "Minerals",
+      "stage": 6,
+      "last": "FID taken in May 2026 and listed as in construction by the Northern Territory government; named an EU strategic project on Dec 8, the first in Australia; A$1.2 billion of Australian public funding",
+      "url": "https://australiasnorthernterritory.com.au/invest/investment-opportunities/minerals/nolans-rare-earths-project",
+      "source": {
+        "name": "Mining.com.au, Dec 10, 2026",
+        "url": "https://mining.com.au/arafura-rare-earths-secures-eu-strategic-status-for-nolans"
+      }
+    },
+    {
+      "name": "T-HYNET electrolyser",
+      "where": "Tarragona, Spain",
+      "type": "150 MW alkaline electrolyser for refinery and e-methanol hydrogen",
+      "sector": "Hydrogen",
+      "stage": 5,
+      "last": "FID mid November on about €400 million; thyssenkrupp nucera signed Dec 11 to supply the electrolyser modules; more than 22,000 t of hydrogen a year, start up planned from 2028",
+      "url": "https://www.repsol.com/en/about-us/our-operations/industrial/renewable-hydrogen/t-hynet/index.cshtml",
+      "source": {
+        "name": "ad hoc news, Dec 11, 2026",
+        "url": "https://ad-hoc-news.de/boerse/news/corporate-news/repsol-stock-tarragona-hydrogen-project-moves-to-delivery/70666289"
+      }
+    },
+    {
+      "name": "He Dreiht offshore wind farm",
+      "where": "German North Sea",
+      "type": "960 MW offshore wind, 64 turbines, built without state support",
+      "sector": "Power",
+      "stage": 7,
+      "last": "Inaugurated Sept 17 and feeding the grid; Apple disclosed Dec 8 a long term deal for 100 MW, its first offshore wind purchase; full operation expected 2027",
+      "url": "https://www.enbw.com/company/topics/wind-power/our-offshore-wind-farms/he-dreiht/",
+      "source": {
+        "name": "offshoreWIND.biz, Dec 10, 2026",
+        "url": "https://offshorewind.biz/2026/12/10/apple-forays-into-offshore-wind-power-with-new-offtake-agreement-in-germany"
+      }
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "when": "Dec 9 to 15, 2026 (results Dec 22)",
+      "type": "Power",
+      "what": "PJM base capacity auction for 2029/30; FERC denied a delay on Dec 3, and comments on the consumer advocates' complaint are due Dec 17",
+      "where": "PJM region, United States",
+      "url": "https://news-usa.today/ferc-denies-delay-of-pjm-capacity-auction-sets-dec-17-briefing-deadline/"
+    },
+    {
+      "date": "2026-12-14",
+      "when": "Dec 14, 2026",
+      "type": "Carbon",
+      "what": "Last EU ETS primary auction of 2026, about 2.85 million allowances",
+      "where": "Common auction platform",
+      "url": "https://theindustryspread.com/eua-carbon-final-auction-case/"
+    },
+    {
+      "date": "2026-12-17",
+      "when": "Dec 17, 2026",
+      "type": "Power",
+      "what": "Texas Public Utility Commission meets after ERCOT's data center survey and large load audit; studies resume in January",
+      "where": "Austin, Texas",
+      "url": "https://communityimpact.com/central-austin/texas-legislature/data-centers-could-triple-texas-power-demand-in-5-years-here-are-5-things-to-know-about-ercot-s-findings/"
+    },
+    {
+      "date": "2027-01-01",
+      "when": "Jan 1, 2027",
+      "type": "Minerals",
+      "what": "US defense rule bars magnets, tungsten and tantalum from China, Russia, North Korea or Iran; Pentagon plans case-by-case waivers",
+      "where": "United States",
+      "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+    },
+    {
+      "date": "2027-01-10",
+      "when": "Jan 10, 2027",
+      "type": "Minerals",
+      "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires",
+      "where": "China and United States",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "date": "2027-01-12",
+      "when": "Jan 12, 2027 (comments close Jan 24)",
+      "type": "Carbon",
+      "what": "EPA public hearing on draft permits for ADM's additional Class VI wells, storage for the Broadwing plant",
+      "where": "Decatur, Illinois",
+      "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review"
+    },
+    {
+      "date": "2027-01-13",
+      "when": "Jan 13, 2027",
+      "type": "Power",
+      "what": "Virginia General Assembly opens; a three year pause on data center permits (SB843) is among the bills",
+      "where": "Richmond, Virginia",
+      "url": "https://vpm.org/news/2026-12-09/data-center-coalition-commitments-diorio-pecva-miller"
+    },
+    {
+      "date": "2027-01-15",
+      "when": "January or February 2027 (date not set)",
+      "type": "Carbon",
+      "what": "European Parliament plenary vote on its EU ETS reform position, moved from Dec 16; ministers failed to agree their own position on Dec 11",
+      "where": "Strasbourg or Brussels",
+      "url": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569"
+    },
+    {
+      "date": "2027-01-25",
+      "when": "Late January 2027",
+      "type": "Water",
+      "what": "Public comments close on three Texas draft permits to release treated produced water into the Pecos basin",
+      "where": "Texas Commission on Environmental Quality",
+      "url": "https://wisevoter.com/world/us/tx/2026/12/10/texas-draft-permits-fracking-wastewater-pecos-river"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "Feb 1, 2027",
+      "type": "Carbon",
+      "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+      "where": "European Union",
+      "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+    },
+    {
+      "date": "2027-02-01",
+      "when": "February 2027 (planned)",
+      "type": "Hydrogen",
+      "what": "EU Innovation Fund IF26 hydrogen auction closes; €500 million for renewable and low carbon hydrogen",
+      "where": "European Union",
+      "url": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/calls-proposals/if26-hydrogen-auction_en"
+    },
+    {
+      "date": "2027-03-03",
+      "when": "By Mar 3, 2027",
+      "type": "Policy",
+      "what": "FERC must propose transmission pricing rules for data centers under the new federal law",
+      "where": "United States",
+      "url": "https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid"
+    },
+    {
+      "date": "2027-03-07",
+      "when": "Mar 7 to 10, 2027",
+      "type": "Minerals",
+      "what": "PDAC, the largest mineral exploration convention",
+      "where": "Toronto",
+      "url": "https://www.pdac.ca/convention"
+    },
+    {
+      "date": "2027-04-20",
+      "when": "Apr 20 to 22, 2027",
+      "type": "Renewables",
+      "what": "WindEurope Annual Event, onshore and offshore wind",
+      "where": "Copenhagen",
+      "url": "https://windeurope.org/annual2027/information/"
+    },
+    {
+      "date": "2027-05-18",
+      "when": "May 18 to 20, 2027",
+      "type": "Hydrogen",
+      "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+      "where": "Rotterdam",
+      "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+    },
+    {
+      "date": "2027-06-08",
+      "when": "Jun 8 to 10, 2027",
+      "type": "Renewables",
+      "what": "The smarter E Europe and Intersolar Europe, solar and storage",
+      "where": "Munich",
+      "url": "https://www.intersolar.de/en/about"
+    },
+    {
+      "date": "2027-10-19",
+      "when": "Oct 19 to 21, 2027",
+      "type": "Carbon",
+      "what": "Carbon Capture Technology Expo Europe",
+      "where": "Hamburg Messe, Hamburg",
+      "url": "https://www.hamburg-messe.com/events/calendar/event-details/carbon-capture-technology-expo-europe-2027"
+    },
+    {
+      "date": "2027-11-08",
+      "when": "Nov 8 to 19, 2027",
+      "type": "Policy",
+      "what": "COP32 UN climate conference",
+      "where": "Addis Ababa",
+      "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+    }
+  ]
+}

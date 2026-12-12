@@ -7,13 +7,13 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Google-backed Illinois gas plant with carbon capture reaches FID on $2.9 billion of bank debt](https://carbonenergynexus.com/): December 11, 2026. $2.9 billion of bank debt now backs a 400 MW Illinois gas plant built to capture over 2 million tonnes of CO2 a year, with Google buying most of its power.
-- [Capital: US clean power cancellations reach 14.7 GW in nine months, more than in all of 2025](https://carbonenergynexus.com/news/2026-12-11/us-clean-power-cancellations-reach-14-7-gw-in-nine-months-more-than-in.html)
-- [Regulation: EU Parliament pushes its carbon market reform vote into 2027 as ministers seek a deal](https://carbonenergynexus.com/news/2026-12-11/eu-parliament-pushes-its-carbon-market-reform-vote-into-2027-as.html)
-- [Water: Texas drafts permits for three companies to release treated oilfield water into the Pecos basin](https://carbonenergynexus.com/news/2026-12-11/texas-drafts-permits-for-three-companies-to-release-treated-oilfield.html)
-- [Projects: UK awards five offshore CO2 storage licences with up to 300 million tonnes of capacity](https://carbonenergynexus.com/news/2026-12-11/uk-awards-five-offshore-co2-storage-licences-with-up-to-300-million.html)
-- [Regulation: EU delays methane rules for oil, gas and coal imports by two years](https://carbonenergynexus.com/news/2026-12-11/eu-delays-methane-rules-for-oil-gas-and-coal-imports-by-two-years.html)
-- [Projects: Dutch police investigate possible foul play in Rotterdam hydrogen pipeline fire](https://carbonenergynexus.com/news/2026-12-11/dutch-police-investigate-possible-foul-play-in-rotterdam-hydrogen.html)
+- [Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year](https://carbonenergynexus.com/): December 12, 2026. Texas data centers want 177.4 GW of grid power, about twice the 91.1 GW record peak, plus 4.4 billion gallons of water a year.
+- [Capital: Karman raises $320 million to cool data centers with CO2 heat pumps that use no water](https://carbonenergynexus.com/news/2026-12-12/karman-raises-320-million-to-cool-data-centers-with-co2-heat-pumps-that.html)
+- [Regulation: EU ministers fail to agree carbon market reform after Italy rejects the compromise](https://carbonenergynexus.com/news/2026-12-12/eu-ministers-fail-to-agree-carbon-market-reform-after-italy-rejects-the.html)
+- [Water: Washington cannot say how much water or power its data centers use, a state report finds](https://carbonenergynexus.com/news/2026-12-12/washington-cannot-say-how-much-water-or-power-its-data-centers-use-a.html)
+- [Regulation: EPA opens public review of ADM's bid for more Class VI wells under the Broadwing plant](https://carbonenergynexus.com/news/2026-12-12/epa-opens-public-review-of-adm-s-bid-for-more-class-vi-wells-under-the.html)
+- [Projects: Repsol orders 150 MW of electrolysers for Spain's largest green hydrogen plant](https://carbonenergynexus.com/news/2026-12-12/repsol-orders-150-mw-of-electrolysers-for-spain-s-largest-green.html)
+- [Capital: AMEA Power closes $326 million for Egypt's first standalone battery projects](https://carbonenergynexus.com/news/2026-12-12/amea-power-closes-326-million-for-egypt-s-first-standalone-battery.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -22,6 +22,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 12, 2026: Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year](https://carbonenergynexus.com/archive/2026-12-12.html)
 - [December 11, 2026: Google-backed Illinois gas plant with carbon capture reaches FID on $2.9 billion of bank debt](https://carbonenergynexus.com/archive/2026-12-11.html)
 - [December 10, 2026: Data center lobby makes members report water use and bring their own power as US demand hits a record](https://carbonenergynexus.com/archive/2026-12-10.html)
 - [December 9, 2026: Permian oil output could face limits within five years as wastewater disposal fills up, NPC study warns](https://carbonenergynexus.com/archive/2026-12-09.html)

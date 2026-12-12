@@ -77,11 +77,15 @@ def _card(fmt, d, s, slot, W, H, pad):
         y = block(dr, M, y, s["headline"], hf, ink, IW, 1.1) + 26
         dr.text((M, y), v["title"], font=font(SANSB, 28), fill=mute); y += 60
         tw = (IW - 120) // 2
-        tile(dr, M, y, tw, tw, T, "A", "before", v["a"]["value"], v["a"]["label"], acc2)
-        tile(dr, W - M - tw, y, tw, tw, T, "B", "after", v["b"]["value"], v["b"]["label"], acc)
+        tile(dr, M, y, tw, tw, T, "A", v.get("tag_a", "before"), v["a"]["value"], v["a"]["label"], acc2)
+        tile(dr, W - M - tw, y, tw, tw, T, "B", v.get("tag_b", "after"), v["b"]["value"], v["b"]["label"], acc)
         ax = M + tw + 18; ay = y + tw // 2
-        dr.line((ax, ay, ax + 84, ay), fill=ink, width=5)
-        dr.polygon([(ax + 84, ay), (ax + 62, ay - 14), (ax + 62, ay + 14)], fill=ink)
+        if v.get("arrow", True):
+            dr.line((ax, ay, ax + 84, ay), fill=ink, width=5)
+            dr.polygon([(ax + 84, ay), (ax + 62, ay - 14), (ax + 62, ay + 14)], fill=ink)
+        else:
+            vf = font(SANSB, 40); vw = dr.textlength("vs", font=vf)
+            dr.text((ax + 42 - vw / 2, ay - 26), "vs", font=vf, fill=ink)
         y += tw + 40
         if v.get("note"):
             panel(dr, T, M - 10, y - 10, W - M + 10, y + 140)
