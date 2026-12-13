@@ -7,13 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year](https://carbonenergynexus.com/): December 12, 2026. Texas data centers want 177.4 GW of grid power, about twice the 91.1 GW record peak, plus 4.4 billion gallons of water a year.
-- [Capital: Karman raises $320 million to cool data centers with CO2 heat pumps that use no water](https://carbonenergynexus.com/news/2026-12-12/karman-raises-320-million-to-cool-data-centers-with-co2-heat-pumps-that.html)
-- [Regulation: EU ministers fail to agree carbon market reform after Italy rejects the compromise](https://carbonenergynexus.com/news/2026-12-12/eu-ministers-fail-to-agree-carbon-market-reform-after-italy-rejects-the.html)
-- [Water: Washington cannot say how much water or power its data centers use, a state report finds](https://carbonenergynexus.com/news/2026-12-12/washington-cannot-say-how-much-water-or-power-its-data-centers-use-a.html)
-- [Regulation: EPA opens public review of ADM's bid for more Class VI wells under the Broadwing plant](https://carbonenergynexus.com/news/2026-12-12/epa-opens-public-review-of-adm-s-bid-for-more-class-vi-wells-under-the.html)
-- [Projects: Repsol orders 150 MW of electrolysers for Spain's largest green hydrogen plant](https://carbonenergynexus.com/news/2026-12-12/repsol-orders-150-mw-of-electrolysers-for-spain-s-largest-green.html)
-- [Capital: AMEA Power closes $326 million for Egypt's first standalone battery projects](https://carbonenergynexus.com/news/2026-12-12/amea-power-closes-326-million-for-egypt-s-first-standalone-battery.html)
+- [EDF approves six EPR2 reactors for €72.8 billion with a 60% state loan and a 40 year power price near €100](https://carbonenergynexus.com/): December 13, 2026. French savers and power users will back six new EDF reactors: a state loan covers 60% of the €72.8 billion cost and the power price is set near €100/MWh for 40 years.
+- [Capital: World Bank guarantees $1 billion of bank loans for Indian solar and batteries](https://carbonenergynexus.com/news/2026-12-13/world-bank-guarantees-1-billion-of-bank-loans-for-indian-solar-and.html)
+- [Markets: Indonesia puts its carbon trading potential at $16.7 billion a year and seeks registry links abroad](https://carbonenergynexus.com/news/2026-12-13/indonesia-puts-its-carbon-trading-potential-at-16-7-billion-a-year-and.html)
+- [Water: NSF puts $31 million into six energy and water consortia for the Colorado River Basin](https://carbonenergynexus.com/news/2026-12-13/nsf-puts-31-million-into-six-energy-and-water-consortia-for-the.html)
+- [Projects: Netherlands picks Terneuzen for two new reactors as villagers plan to sue over cooling water](https://carbonenergynexus.com/news/2026-12-13/netherlands-picks-terneuzen-for-two-new-reactors-as-villagers-plan-to.html)
+- [Projects: ABB wins the CO2 monitoring contract for the UK's first full scale waste to energy capture plant](https://carbonenergynexus.com/news/2026-12-13/abb-wins-the-co2-monitoring-contract-for-the-uk-s-first-full-scale.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -22,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 13, 2026: EDF approves six EPR2 reactors for €72.8 billion with a 60% state loan and a 40 year power price near €100](https://carbonenergynexus.com/archive/2026-12-13.html)
 - [December 12, 2026: Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year](https://carbonenergynexus.com/archive/2026-12-12.html)
 - [December 11, 2026: Google-backed Illinois gas plant with carbon capture reaches FID on $2.9 billion of bank debt](https://carbonenergynexus.com/archive/2026-12-11.html)
 - [December 10, 2026: Data center lobby makes members report water use and bring their own power as US demand hits a record](https://carbonenergynexus.com/archive/2026-12-10.html)
