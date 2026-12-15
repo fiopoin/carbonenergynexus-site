@@ -7,12 +7,11 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [G20 opens in Miami as China's rare earth export pause runs out Jan 10 unless Trump and Xi extend it](https://carbonenergynexus.com/): December 14, 2026. US imports of rare earths from China fell almost 75% after the Busan deal, while China's total exports fell just 2.5%.
-- [Capital: Kennametal signs a multi year tungsten deal with Uganda as KI3R plans Africa's first refinery](https://carbonenergynexus.com/news/2026-12-14/kennametal-signs-a-multi-year-tungsten-deal-with-uganda-as-ki3r-plans.html)
-- [Regulation: Chhattisgarh will require two hours of batteries for 20% of new renewable capacity from July 2027](https://carbonenergynexus.com/news/2026-12-14/chhattisgarh-will-require-two-hours-of-batteries-for-20-percent-of-new.html)
-- [Water: Drought pushes Western hydropower to record lows as Lake Powell sits just above its power pool](https://carbonenergynexus.com/news/2026-12-14/drought-pushes-western-hydropower-to-record-lows-as-lake-powell-sits.html)
-- [Regulation: One Earth's shortened CO2 pipeline advances in Illinois while its Class VI permit waits for January](https://carbonenergynexus.com/news/2026-12-14/one-earth-s-shortened-co2-pipeline-advances-in-illinois-while-its-class.html)
-- [Capital: Scotland lifts its onshore wind community payment by 20% to £6,000 per MW a year](https://carbonenergynexus.com/news/2026-12-14/scotland-lifts-its-onshore-wind-community-payment-by-20-percent-to-6.html)
+- [India opens its first rare earth magnet plant, 500 tonnes a year built to need nothing from China](https://carbonenergynexus.com/): December 15, 2026. Hyderabad, Dec 14: India opened its first commercial rare earth magnet plant, 500 tonnes a year, with no feedstock from China.
+- [Capital: AMEA Power closes $326 million for Egypt's first standalone batteries, 1,500 MWh due online in May 2027](https://carbonenergynexus.com/news/2026-12-15/amea-power-closes-326-million-for-egypt-s-first-standalone-batteries-1.html)
+- [Markets: EU carbon slips below €80 for the first time in five months as ETS reform slides into 2027](https://carbonenergynexus.com/news/2026-12-15/eu-carbon-slips-below-80-for-the-first-time-in-five-months-as-ets.html)
+- [Water: NSF puts $31 million into six energy and water projects, from produced water to subsea desalination](https://carbonenergynexus.com/news/2026-12-15/nsf-puts-31-million-into-six-energy-and-water-projects-from-produced.html)
+- [Projects: France opens public debate on CapCO2mminges, a 14 million tonne CO2 store for a Pyrenees cement plant](https://carbonenergynexus.com/news/2026-12-15/france-opens-public-debate-on-capco2mminges-a-14-million-tonne-co2.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +20,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 15, 2026: India opens its first rare earth magnet plant, 500 tonnes a year built to need nothing from China](https://carbonenergynexus.com/archive/2026-12-15.html)
 - [December 14, 2026: G20 opens in Miami as China's rare earth export pause runs out Jan 10 unless Trump and Xi extend it](https://carbonenergynexus.com/archive/2026-12-14.html)
 - [December 13, 2026: EDF approves six EPR2 reactors for €72.8 billion with a 60% state loan and a 40 year power price near €100](https://carbonenergynexus.com/archive/2026-12-13.html)
 - [December 12, 2026: Texas data centers ask for 177 GW, twice the grid's record peak, and 4.4 billion gallons of water a year](https://carbonenergynexus.com/archive/2026-12-12.html)
