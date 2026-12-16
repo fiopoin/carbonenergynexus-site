@@ -7,11 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [India opens its first rare earth magnet plant, 500 tonnes a year built to need nothing from China](https://carbonenergynexus.com/): December 15, 2026. Hyderabad, Dec 14: India opened its first commercial rare earth magnet plant, 500 tonnes a year, with no feedstock from China.
-- [Capital: AMEA Power closes $326 million for Egypt's first standalone batteries, 1,500 MWh due online in May 2027](https://carbonenergynexus.com/news/2026-12-15/amea-power-closes-326-million-for-egypt-s-first-standalone-batteries-1.html)
-- [Markets: EU carbon slips below €80 for the first time in five months as ETS reform slides into 2027](https://carbonenergynexus.com/news/2026-12-15/eu-carbon-slips-below-80-for-the-first-time-in-five-months-as-ets.html)
-- [Water: NSF puts $31 million into six energy and water projects, from produced water to subsea desalination](https://carbonenergynexus.com/news/2026-12-15/nsf-puts-31-million-into-six-energy-and-water-projects-from-produced.html)
-- [Projects: France opens public debate on CapCO2mminges, a 14 million tonne CO2 store for a Pyrenees cement plant](https://carbonenergynexus.com/news/2026-12-15/france-opens-public-debate-on-capco2mminges-a-14-million-tonne-co2.html)
+- [Germany commits up to €4.92 billion to 13 industrial plants, with cement CO2 capture taking more than half](https://carbonenergynexus.com/): December 16, 2026. Up to €4.92 billion over 15 years: Germany's bill for 13 industrial plants to cut CO2, with cement capture taking 54%.
+- [Capital: USA Rare Earth sells $300 million of stock and plans 2027 without drawing its $1.6 billion federal package](https://carbonenergynexus.com/news/2026-12-16/usa-rare-earth-sells-300-million-of-stock-and-plans-2027-without.html)
+- [Regulation: G20 ends in Doral with no climate language, no Brazil signature and no extension of the US and China truce](https://carbonenergynexus.com/news/2026-12-16/g20-ends-in-doral-with-no-climate-language-no-brazil-signature-and-no.html)
+- [Water: A supermajor contracts Aquafortus to desalinate Permian produced water with a 500 barrel a day mobile unit](https://carbonenergynexus.com/news/2026-12-16/a-supermajor-contracts-aquafortus-to-desalinate-permian-produced-water.html)
+- [Projects: ISU Chemical takes FID on a 10 tonne a day ammonia cracker in Ulsan, a first of its kind for KBR](https://carbonenergynexus.com/news/2026-12-16/isu-chemical-takes-fid-on-a-10-tonne-a-day-ammonia-cracker-in-ulsan-a.html)
+- [Projects: India stacks up storage: a 12,000 MWh pumped hydro tender and a 10 GWh battery park in Gujarat](https://carbonenergynexus.com/news/2026-12-16/india-stacks-up-storage-a-12-000-mwh-pumped-hydro-tender-and-a-10-gwh.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -20,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 16, 2026: Germany commits up to €4.92 billion to 13 industrial plants, with cement CO2 capture taking more than half](https://carbonenergynexus.com/archive/2026-12-16.html)
 - [December 15, 2026: India opens its first rare earth magnet plant, 500 tonnes a year built to need nothing from China](https://carbonenergynexus.com/archive/2026-12-15.html)
 - [December 14, 2026: G20 opens in Miami as China's rare earth export pause runs out Jan 10 unless Trump and Xi extend it](https://carbonenergynexus.com/archive/2026-12-14.html)
 - [December 13, 2026: EDF approves six EPR2 reactors for €72.8 billion with a 60% state loan and a 40 year power price near €100](https://carbonenergynexus.com/archive/2026-12-13.html)
