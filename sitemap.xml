@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://carbonenergynexus.com/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/2026-12-17.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-16.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-15.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-14.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -33,6 +34,13 @@
 <url><loc>https://carbonenergynexus.com/archive/2026-11-20.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-19.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/doe-offers-fervo-up-to-4-8-billion-to-build-out-1-gw-of-enhanced.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/yanara-closes-a1-1-billion-financing-for-333-mw-of-solar-and-a-1-200.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/congo-holds-exports-from-45-copper-and-cobalt-firms-over-fuel-records.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/georgia-regulators-vote-to-make-data-centers-carry-more-of-georgia.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/texas-issues-a-draft-permit-for-six-class-vi-wells-to-store-8-4-million.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/east-anglia-three-sends-first-power-to-the-uk-grid-with-85-of-its-95.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2026-12-17/openai-puts-a-number-on-chatgpt-s-water-11-ml-of-indirect-water-per.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-16/germany-commits-up-to-4-92-billion-to-13-industrial-plants-with-cement.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-16/usa-rare-earth-sells-300-million-of-stock-and-plans-2027-without.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-12-16/g20-ends-in-doral-with-no-climate-language-no-brazil-signature-and-no.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -211,6 +219,6 @@
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/at-cop31-governments-start-acting-like-carbon-removal-buyers.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/the-carbon-business-is-becoming-a-water-business.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/northern-lights-moves-its-second-phase-into-fabrication.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2026-12-17</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
