@@ -7,13 +7,13 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [DOE offers Fervo up to $4.8 billion to build out 1 GW of enhanced geothermal in Utah](https://carbonenergynexus.com/): December 17, 2026. Up to $4.8 billion: the US Energy Department's conditional loan offer to Fervo Energy for 1 GW of enhanced geothermal at Cape Station, Utah.
-- [Capital: Yanara closes A$1.1 billion financing for 333 MW of solar and a 1,200 MWh battery in Victoria](https://carbonenergynexus.com/news/2026-12-17/yanara-closes-a1-1-billion-financing-for-333-mw-of-solar-and-a-1-200.html)
-- [Markets: Congo holds exports from 45 copper and cobalt firms over fuel records, and copper bounces off a one year low](https://carbonenergynexus.com/news/2026-12-17/congo-holds-exports-from-45-copper-and-cobalt-firms-over-fuel-records.html)
-- [Regulation: Georgia regulators vote to make data centers carry more of Georgia Power's costs from 2027](https://carbonenergynexus.com/news/2026-12-17/georgia-regulators-vote-to-make-data-centers-carry-more-of-georgia.html)
-- [Regulation: Texas issues a draft permit for six Class VI wells to store 8.4 million tonnes of CO2 a year in Kleberg County](https://carbonenergynexus.com/news/2026-12-17/texas-issues-a-draft-permit-for-six-class-vi-wells-to-store-8-4-million.html)
-- [Projects: East Anglia THREE sends first power to the UK grid with 85 of its 95 turbines up](https://carbonenergynexus.com/news/2026-12-17/east-anglia-three-sends-first-power-to-the-uk-grid-with-85-of-its-95.html)
-- [Water: OpenAI puts a number on ChatGPT's water: 11 mL of indirect water per average query, 0.97 mL on site](https://carbonenergynexus.com/news/2026-12-17/openai-puts-a-number-on-chatgpt-s-water-11-ml-of-indirect-water-per.html)
+- [UK moves £20 billion of future carbon capture funding to housing, leaving Acorn and Viking to find other money](https://carbonenergynexus.com/): December 18, 2026. £20 billion of future UK carbon capture funding is moving to housing, and the Acorn and Viking storage projects now have to find other money.
+- [Capital: Frontier signs its largest carbon removal deal: $84 million for rock based removal from Arca in Quebec](https://carbonenergynexus.com/news/2026-12-18/frontier-signs-its-largest-carbon-removal-deal-84-million-for-rock.html)
+- [Markets: Brazil weighs holding back rare earth licences or taxing shipments to the US in reply to new tariffs](https://carbonenergynexus.com/news/2026-12-18/brazil-weighs-holding-back-rare-earth-licences-or-taxing-shipments-to.html)
+- [Regulation: Louisiana regulators approve Entergy's 5,300 MW build for Meta's Richland Parish data center](https://carbonenergynexus.com/news/2026-12-18/louisiana-regulators-approve-entergy-s-5-300-mw-build-for-meta-s.html)
+- [Projects: New Jersey awards 810 MW of grid batteries to five projects, beating its first phase target](https://carbonenergynexus.com/news/2026-12-18/new-jersey-awards-810-mw-of-grid-batteries-to-five-projects-beating-its.html)
+- [Capital: Crown Estate auction keeps the 1.5 GW Morgan offshore wind site in Ørsted hands](https://carbonenergynexus.com/news/2026-12-18/crown-estate-auction-keeps-the-1-5-gw-morgan-offshore-wind-site-in.html)
+- [Water: Four planned data centers in drought prone Caldwell County, Texas, could need 25 million gallons a day for their power](https://carbonenergynexus.com/news/2026-12-18/four-planned-data-centers-in-drought-prone-caldwell-county-texas-could.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -22,6 +22,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 18, 2026: UK moves £20 billion of future carbon capture funding to housing, leaving Acorn and Viking to find other money](https://carbonenergynexus.com/archive/2026-12-18.html)
 - [December 17, 2026: DOE offers Fervo up to $4.8 billion to build out 1 GW of enhanced geothermal in Utah](https://carbonenergynexus.com/archive/2026-12-17.html)
 - [December 16, 2026: Germany commits up to €4.92 billion to 13 industrial plants, with cement CO2 capture taking more than half](https://carbonenergynexus.com/archive/2026-12-16.html)
 - [December 15, 2026: India opens its first rare earth magnet plant, 500 tonnes a year built to need nothing from China](https://carbonenergynexus.com/archive/2026-12-15.html)
@@ -51,4 +52,3 @@
 - [November 21, 2026: The EU and UK agree to link their carbon markets, with cross-border CO2 storage next in line](https://carbonenergynexus.com/archive/2026-11-21.html)
 - [November 20, 2026: COP31's new draft drops fossil fuel language but keeps a carbon capture goal](https://carbonenergynexus.com/archive/2026-11-20.html)
 - [November 19, 2026: COP31's draft deal asks the world to build 500 million tonnes of carbon capture by 2035](https://carbonenergynexus.com/archive/2026-11-19.html)
-- [November 17, 2026: Europe hands heavy industry more free carbon permits as COP31 enters its final week](https://carbonenergynexus.com/archive/2026-11-17.html)
