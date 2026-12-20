@@ -7,13 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [bp, Equinor and TotalEnergies drop the Humber CO2 pipeline after the UK pulls development funding](https://carbonenergynexus.com/): December 19, 2026. The Humber just lost its planned CO2 pipeline: 92 km from Drax to Easington, sized for up to 17 million tonnes a year.
-- [Capital: Steve Chu's Catharos raises $68 million and buys Flux XII to build carbon capture and flow batteries](https://carbonenergynexus.com/news/2026-12-19/steve-chu-s-catharos-raises-68-million-and-buys-flux-xii-to-build.html)
-- [Capital: African Development Bank approves $400 million for solar mini-grids to reach 7.5 million Nigerians](https://carbonenergynexus.com/news/2026-12-19/african-development-bank-approves-400-million-for-solar-mini-grids-to.html)
-- [Water: Texas Pacific Land's water unit gets a draft permit to release treated Permian produced water toward the Pecos](https://carbonenergynexus.com/news/2026-12-19/texas-pacific-land-s-water-unit-gets-a-draft-permit-to-release-treated.html)
-- [Projects: Radiant's Kaleidos microreactor reaches criticality at Idaho National Laboratory](https://carbonenergynexus.com/news/2026-12-19/radiant-s-kaleidos-microreactor-reaches-criticality-at-idaho-national.html)
-- [Projects: Apex Clean Energy closes $692 million for a Texas solar farm and a Michigan battery](https://carbonenergynexus.com/news/2026-12-19/apex-clean-energy-closes-692-million-for-a-texas-solar-farm-and-a.html)
-- [Markets: MS Reinsurance signs a five year carbon removal portfolio deal with Climeworks Solutions](https://carbonenergynexus.com/news/2026-12-19/ms-reinsurance-signs-a-five-year-carbon-removal-portfolio-deal-with.html)
+- [Mercuria agrees to buy up to 50,500 tonnes of lithium made from Texas oilfield wastewater](https://carbonenergynexus.com/): December 20, 2026. Up to 50,500 tonnes of lithium carbonate from Texas oilfield wastewater: Mercuria signed for supply from 2027 to 2030.
+- [Capital: Sprott Physical Uranium Trust is in advanced talks to buy Yellow Cake, which would create a $10 billion uranium holder](https://carbonenergynexus.com/news/2026-12-20/sprott-physical-uranium-trust-is-in-advanced-talks-to-buy-yellow-cake.html)
+- [Projects: Ocean Winds, owned by Engie and EDP Renewables, agrees to take half of PGE's 1.3 GW Baltica 9+ offshore wind project in Poland](https://carbonenergynexus.com/news/2026-12-20/ocean-winds-owned-by-engie-and-edp-renewables-agrees-to-take-half-of.html)
+- [Water: NGL and EMG plan a Permian venture to sell treated produced water and on site power to data centers](https://carbonenergynexus.com/news/2026-12-20/ngl-and-emg-plan-a-permian-venture-to-sell-treated-produced-water-and.html)
+- [Regulation: Congress passes the farm bill, restoring USDA's REAP financing for farm solar and storage and allowing year round E15](https://carbonenergynexus.com/news/2026-12-20/congress-passes-the-farm-bill-restoring-usda-s-reap-financing-for-farm.html)
+- [Markets: IEA puts global coal use at a record 8.9 billion tonnes in 2026 as the Hormuz crisis lifts gas prices](https://carbonenergynexus.com/news/2026-12-20/iea-puts-global-coal-use-at-a-record-8-9-billion-tonnes-in-2026-as-the.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -22,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 20, 2026: Mercuria agrees to buy up to 50,500 tonnes of lithium made from Texas oilfield wastewater](https://carbonenergynexus.com/archive/2026-12-20.html)
 - [December 19, 2026: bp, Equinor and TotalEnergies drop the Humber CO2 pipeline after the UK pulls development funding](https://carbonenergynexus.com/archive/2026-12-19.html)
 - [December 18, 2026: UK moves £20 billion of future carbon capture funding to housing, leaving Acorn and Viking to find other money](https://carbonenergynexus.com/archive/2026-12-18.html)
 - [December 17, 2026: DOE offers Fervo up to $4.8 billion to build out 1 GW of enhanced geothermal in Utah](https://carbonenergynexus.com/archive/2026-12-17.html)
@@ -51,4 +51,3 @@
 - [November 23, 2026: COP31 ends without a deal, and its carbon capture and electrification goals fall with it](https://carbonenergynexus.com/archive/2026-11-23.html)
 - [November 22, 2026: The bigger water bill behind new data centers is at the power plant, Western estimates show](https://carbonenergynexus.com/archive/2026-11-22.html)
 - [November 21, 2026: The EU and UK agree to link their carbon markets, with cross-border CO2 storage next in line](https://carbonenergynexus.com/archive/2026-11-21.html)
-- [November 20, 2026: COP31's new draft drops fossil fuel language but keeps a carbon capture goal](https://carbonenergynexus.com/archive/2026-11-20.html)
