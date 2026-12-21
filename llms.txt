@@ -7,12 +7,13 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Mercuria agrees to buy up to 50,500 tonnes of lithium made from Texas oilfield wastewater](https://carbonenergynexus.com/): December 20, 2026. Up to 50,500 tonnes of lithium carbonate from Texas oilfield wastewater: Mercuria signed for supply from 2027 to 2030.
-- [Capital: Sprott Physical Uranium Trust is in advanced talks to buy Yellow Cake, which would create a $10 billion uranium holder](https://carbonenergynexus.com/news/2026-12-20/sprott-physical-uranium-trust-is-in-advanced-talks-to-buy-yellow-cake.html)
-- [Projects: Ocean Winds, owned by Engie and EDP Renewables, agrees to take half of PGE's 1.3 GW Baltica 9+ offshore wind project in Poland](https://carbonenergynexus.com/news/2026-12-20/ocean-winds-owned-by-engie-and-edp-renewables-agrees-to-take-half-of.html)
-- [Water: NGL and EMG plan a Permian venture to sell treated produced water and on site power to data centers](https://carbonenergynexus.com/news/2026-12-20/ngl-and-emg-plan-a-permian-venture-to-sell-treated-produced-water-and.html)
-- [Regulation: Congress passes the farm bill, restoring USDA's REAP financing for farm solar and storage and allowing year round E15](https://carbonenergynexus.com/news/2026-12-20/congress-passes-the-farm-bill-restoring-usda-s-reap-financing-for-farm.html)
-- [Markets: IEA puts global coal use at a record 8.9 billion tonnes in 2026 as the Hormuz crisis lifts gas prices](https://carbonenergynexus.com/news/2026-12-20/iea-puts-global-coal-use-at-a-record-8-9-billion-tonnes-in-2026-as-the.html)
+- [Four Texas data centers could draw 25 million gallons a day through the power plants that feed them](https://carbonenergynexus.com/): December 21, 2026. Closed loop cooling, but a 25 million gallon a day footprint: that is the water to power four planned data centers in Caldwell County, Texas.
+- [Capital: ExxonMobil, TotalEnergies and Santos approve the $14 billion Papua LNG project, with first gas planned for the end of 2031](https://carbonenergynexus.com/news/2026-12-21/exxonmobil-totalenergies-and-santos-approve-the-14-billion-papua-lng.html)
+- [Regulation: Dutch ministry grants L10-CCS a permit to store almost 100 million tonnes of CO2 in depleted North Sea gas fields](https://carbonenergynexus.com/news/2026-12-21/dutch-ministry-grants-l10-ccs-a-permit-to-store-almost-100-million.html)
+- [Water: Chile's environmental court orders a 10 day halt at Anglo American's Los Bronces copper mine after a spill reached a Santiago river tributary](https://carbonenergynexus.com/news/2026-12-21/chile-s-environmental-court-orders-a-10-day-halt-at-anglo-american-s.html)
+- [Projects: Jupiter Power's 700 MW Trimount battery in Everett, Massachusetts, wins a $280 million, 20 year payment deal with the city](https://carbonenergynexus.com/news/2026-12-21/jupiter-power-s-700-mw-trimount-battery-in-everett-massachusetts-wins-a.html)
+- [Markets: SBTi says its net zero guidance adds no new rules before validations open Feb 1, as MS Reinsurance buys a five year removal portfolio](https://carbonenergynexus.com/news/2026-12-21/sbti-says-its-net-zero-guidance-adds-no-new-rules-before-validations.html)
+- [Regulation: Germany's Bundesrat clears a solar reform with a permanent 50% export cap for mid size rooftop systems](https://carbonenergynexus.com/news/2026-12-21/germany-s-bundesrat-clears-a-solar-reform-with-a-permanent-50-percent.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +22,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 21, 2026: Four Texas data centers could draw 25 million gallons a day through the power plants that feed them](https://carbonenergynexus.com/archive/2026-12-21.html)
 - [December 20, 2026: Mercuria agrees to buy up to 50,500 tonnes of lithium made from Texas oilfield wastewater](https://carbonenergynexus.com/archive/2026-12-20.html)
 - [December 19, 2026: bp, Equinor and TotalEnergies drop the Humber CO2 pipeline after the UK pulls development funding](https://carbonenergynexus.com/archive/2026-12-19.html)
 - [December 18, 2026: UK moves £20 billion of future carbon capture funding to housing, leaving Acorn and Viking to find other money](https://carbonenergynexus.com/archive/2026-12-18.html)
@@ -50,4 +52,3 @@
 - [November 24, 2026: Congo will halt cobalt exports again from Nov 30 as prices slide and stockpiles build](https://carbonenergynexus.com/archive/2026-11-24.html)
 - [November 23, 2026: COP31 ends without a deal, and its carbon capture and electrification goals fall with it](https://carbonenergynexus.com/archive/2026-11-23.html)
 - [November 22, 2026: The bigger water bill behind new data centers is at the power plant, Western estimates show](https://carbonenergynexus.com/archive/2026-11-22.html)
-- [November 21, 2026: The EU and UK agree to link their carbon markets, with cross-border CO2 storage next in line](https://carbonenergynexus.com/archive/2026-11-21.html)
