@@ -1,0 +1,1289 @@
+{
+ "date": "2026-12-22",
+ "date_long": "December 22, 2026",
+ "edition": 35,
+ "lead": {
+  "kicker": "Nuclear and data centers",
+  "headline": "Amazon signs for Beaver Valley's power for 20 years and backs a plan for 12 small reactors beside it",
+  "dek": "Vistra and X-energy start a feasibility study for up to 960 MW of Xe-100 reactors at the Ohio River plant. PJM posts its next capacity auction results today.",
+  "body": [
+   "Amazon signed a 20 year power purchase agreement for the existing Beaver Valley nuclear plant in Shippingport, Pennsylvania, nearly 1,900 MW from two pressurised water reactors, Vistra said Dec 21. Separately, Vistra and X-energy signed a joint development agreement for a 12 unit Xe-100 plant at the site, up to 960 MW, and Amazon will fund development through an agreement with Vistra. No prices or dollar amounts were disclosed.",
+   "The study covers a site specific design, site characterisation, environmental work and an NRC construction permit application, plus the schedule, cost estimates and contracts needed for a final investment decision by Vistra and Amazon, World Nuclear News reported. Amazon would sign a long term purchase agreement for the new units only after a feasibility determination. The plant would bring up to 1,000 construction jobs and more than 100 permanent ones.",
+   "It is the third Amazon and X-energy project, after Energy Northwest's Cascade facility in Washington and an AEP site in Indiana, toward a goal of at least 5 GW by 2039. The first Xe-100 plant, Dow's Long Mott station in Texas, received its NRC construction permit in November."
+  ],
+  "nexus": {
+   "electrons": "Beaver Valley sells into PJM, whose 2027/2028 auction came up more than 6.6 GW short as data center load grew 5.1 GW, mgrid reported. Results of the 2029/2030 auction are due today.",
+   "molecules": "The Xe-100 is cooled by helium, not water, with a 750°C reactor outlet and 565°C steam, X-energy says. That heat can serve industry, which is why Dow is building the first plant at a chemical site.",
+   "pore": "New units would reuse ground already zoned for nuclear. X-energy says an Xe-100 plant needs 10% to 25% of the land of a large light water reactor, and the Indiana project sits on a former coal plant site.",
+   "water": "Beaver Valley's two natural draft cooling towers stand on the Ohio River. A Nov 13 DOE notice for the plant's uprate says most of that project lies in the 100 year floodplain and may add an auxiliary cooling tower. How the new units would reject heat has not been disclosed."
+  },
+  "use": [
+   {
+    "who": "Investors",
+    "text": "A 20 year contract runs past Unit 1's licence, which expires in 2036. Watch for licence extensions tied to the DOE's conditional loan of up to $4.2 billion."
+   },
+   {
+    "who": "Regulators",
+    "text": "Twelve modules at an operating plant is a new review for the NRC. Long Mott's permit covered four. Expect the floodplain and cooling questions to carry over."
+   },
+   {
+    "who": "Industry",
+    "text": "Building beside an operating plant reuses grid connections, security and cooling. Put that saving next to greenfield sites when pricing new nuclear."
+   },
+   {
+    "who": "Founders",
+    "text": "None of the contract terms are public. Tools that compare nuclear supply deals on price, water and grid cost would fill a gap for data center buyers."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Vistra, Amazon and X-energy release, SEC Form 8-K, Dec 21, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+   },
+   {
+    "name": "World Nuclear News, Dec 21, 2026",
+    "url": "https://world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Amazon took a stake in X-energy in 2024 with a target of up to 5 GW of new small reactors on the US grid by 2039. Cascade in Washington was the first project; in October 2026 AEP and X-energy agreed to develop a potential 960 MWe plant in Indiana with Amazon funding, World Nuclear News reported.",
+      "Vistra has been building around its existing reactors. It announced a 140 MW Beaver Valley uprate in January 2026, and in October the DOE offered a conditional loan commitment of up to $4.2 billion for uprates and modernisation at Beaver Valley, Davis-Besse and Perry. Meta also holds a separate 20 year deal with Vistra covering those plants, Power Magazine reported."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Beaver Valley has 1,872 MW of capacity, about 1.5 million homes' worth, and its licences run to 2036 for Unit 1 and 2047 for Unit 2, the plant fact sheet says. Twelve Xe-100 units at 80 MWe each would add about half of that. Long Mott in Texas is four units and 320 MWe.",
+      "Amazon has a second Vistra deal in Texas: the state utility commission approved an arrangement for Amazon to take up to 1.2 GW of the 2.4 GW Comanche Peak plant for a nearby data center, Power Magazine reported. X-energy says it has more than 11.5 GW in development."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "PJM customers carry the capacity bill. Pennsylvania utility prices have risen 16% since 2024, the Pennsylvania Utility Law Project says, and consumer advocates for Maryland, New Jersey and Washington, D.C. have gone to a federal appeals court over PJM's backstop procurement, mgrid reported.",
+      "The site itself is a risk to price. A DOE notice of Nov 13 says most of the uprate project sits in FEMA's 100 year floodplain on the Ohio River's south bank, with one building in the regulatory floodway."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "PJM posts its 2029/2030 auction results on Dec 22. Vistra and X-energy now move to the feasibility determination, then an NRC construction permit application and a final investment decision. No dates were given for either."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Vistra Beaver Valley plant fact sheet, Beaver County",
+     "url": "https://beavercountypa.gov/getmedia/97da8065-4cb7-48ea-ae10-ef156104a38c/Vistra-BVPS-Plant-Fact-Sheets.pdf"
+    },
+    {
+     "name": "DOE floodplain notice for Beaver Valley uprate, Nov 13, 2026",
+     "url": "https://www.energy.gov/documents/vistra-corp-beaver-valley-nuclear-power-station-project-notice-floodplain-action"
+    },
+    {
+     "name": "Power Magazine, Dec 19, 2026",
+     "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/"
+    },
+    {
+     "name": "mgrid, Dec 20, 2026",
+     "url": "https://mgrid.org/2026/12/20/pjm-closes-2029-2030-capacity-auction-bids-as-three-consumer-advocates-go-to-a-federal-appeals-court/"
+    },
+    {
+     "name": "X-energy, Xe-100",
+     "url": "https://x-energy.com/xe-100/"
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "label": "New SMR capacity planned, Beaver Valley",
+   "value": "960 MW",
+   "note": "12 Xe-100 units; Amazon funds development, Dec 21",
+   "source": {
+    "name": "World Nuclear News, Dec 21, 2026",
+    "url": "https://world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project"
+   }
+  },
+  {
+   "label": "EUA 2027 forecast, Montel poll",
+   "value": "€96.50/t",
+   "note": "About 20% above the €80.60 average of 2026 so far",
+   "source": {
+    "name": "Montel, Dec 18, 2026",
+    "url": "https://www.montelnews.com/news/montel-poll-euas-to-jump-20-in-2027-amid-supply-squeeze/3531157"
+   }
+  },
+  {
+   "label": "LME copper, Dec 21",
+   "value": "$12,125/t",
+   "note": "Up 1.41% as Chile halts Los Bronces for 10 days",
+   "source": {
+    "name": "Business Recorder (Reuters), Dec 21, 2026",
+    "url": "https://www.brecorder.com/news/40454604/copper-climbs-above-12000-as-chile-orders-halt-at-los-bronces-mine"
+   }
+  },
+  {
+   "label": "Pr-Nd oxide, China",
+   "value": "733,000 yuan/t",
+   "note": "Up 20.9% this year, SMM, Dec 21",
+   "source": {
+    "name": "SMM, Dec 22, 2026",
+    "url": "https://news.metal.com/newscontent/NJYZHBEVCNWHOKBYYDTX7MNIJXVPDYV3AXF5VQA-meteoric-wins-injunction-to-resume-caldeira-license-review"
+   }
+  },
+  {
+   "label": "Egypt desalination MoUs",
+   "value": "1.9M m³/day",
+   "note": "Ataqa and Port Said; about $2 billion, renewable powered",
+   "source": {
+    "name": "Edge Consultancy, Dec 21, 2026",
+    "url": "https://edgeconsultancykw.com/egypt-four-desalination-memoranda-scatec-veolia-nanoh2o-renewable-energy"
+   }
+  },
+  {
+   "label": "Uranium spot",
+   "value": "$90/lb",
+   "note": "Up $0.15 on the week; TradeTech long term $99",
+   "source": {
+    "name": "FNArena, Dec 22, 2026",
+    "url": "https://fnarena.com/2026/12/22/uranium-week-sput-eyes-yellow-cake-merger"
+   }
+  }
+ ],
+ "briefs": [
+  {
+   "id": "money",
+   "lane": "Markets",
+   "headline": "Analysts polled by Montel see EU carbon averaging €96.50 a tonne in 2027, about 20% above this year",
+   "text": "BloombergNEF, Carbon Insights, Energy Aspects and Vertis average €96.50 for the December 2027 EUA contract, against an average front December settlement of €80.60 so far in 2026, Montel reported Dec 18. BloombergNEF is highest at €103 and Vertis lowest at €90. The Dec 27 contract closed at €82.90 on Dec 14, the year's last auction day on EEX, and traded above €86 on Dec 17. Primary auctions resume Jan 7.",
+   "use": [
+    {
+     "who": "Compliance buyers",
+     "text": "The poll spans €90 to €103. Check how much of 2027 is hedged against that range before auctions restart on Jan 7."
+    },
+    {
+     "who": "Importers",
+     "text": "CBAM certificate sales open Feb 1 and track EUA auction prices. Budget 2026 imports with the forecast range in view."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Montel, Dec 18, 2026",
+     "url": "https://www.montelnews.com/news/montel-poll-euas-to-jump-20-in-2027-amid-supply-squeeze/3531157"
+    },
+    {
+     "name": "Emba Power, Dec 17, 2026",
+     "url": "https://www.embapower.ro/2026/12/17/eu-carbon-prices-extend-gains-amid-the-year-end-auction-pause/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The December 2026 contract closed at €88.15 on Nov 13, then fell 6.4% to about €81.78 on Nov 18 as the fight over the post 2030 ETS unsettled the market, Serbia Energy reported. The European Parliament's plenary vote on its reform position moved from Dec 16 into early 2027 after ministers failed to agree their own position on Dec 11.",
+       "With the year end auction pause, the new benchmark Dec 27 contract rose from €82.90 on Dec 14 to €84.41 on Dec 16 and above €86 on Dec 17."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Carbon Insights estimates the allowances available to the market fall from about 590 million tonnes at the end of 2026 to about 415 million by the end of 2027. The system was about 218 million tonnes short in 2026 and is expected to be about 170 million short in 2027, Montel reported. The third quarter CBAM certificate price was €82.32, an average of auction prices.",
+       "The forecasts differ on the path. Vertis expects the mid to high €80s in the first quarter and about €90 after that, within a range of €85 to €96. ClearBlue Markets, outside the poll average, sees €96 by the end of 2027, and BloombergNEF's €103 is the only call above €100."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Utilities are hedging less than at any time in Carbon Insights' data, partly because Poland dropped a generator obligation in 2022. A move back up would hit their open positions first. Importers of steel, cement, aluminium and fertiliser pay through CBAM, which follows the same auction prices.",
+       "Carbon Insights expects Poland may bring the obligation back after the second quarter of 2027. Energy Aspects flags the reform process as the main downside risk, and ClearBlue says the review weighs mostly on sentiment by holding back speculative buying."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Auctions restart Jan 7. Parliament's plenary vote on ETS reform is set for January or February, and analysts called a final deal by the end of the first quarter increasingly unlikely. CBAM certificate sales open Feb 1."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Serbia Energy, Nov 22, 2026",
+      "url": "https://serbia-energy.eu/eu-carbon-slumps-6-4-to-about-e82-as-the-fight-over-the-post-2030-ets-rattles-the-market/"
+     },
+     {
+      "name": "Montel on the delayed Parliament ETS vote",
+      "url": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "lane": "Regulation",
+   "headline": "China adds seven methods to its CCER carbon credit scheme, including green ammonia, biomass methanol and waste oil biodiesel",
+   "text": "The Ministry of Ecology and Environment published two notices on Dec 21, ESG News reported. A joint notice with the National Energy Administration dated Dec 16 covers renewable synthetic ammonia, two methods for methanol from gasified farm and forest residues and two for biodiesel from waste oils. A Dec 1 notice adds chemical recycling of low value plastic and biogas from food waste. A separate method for electric mine haul trucks was issued Dec 18. The rules take effect on issue, and project monitoring data must link to the national carbon market platform.",
+   "use": [
+    {
+     "who": "Developers",
+     "text": "Green ammonia and waste oil fuel projects in China can now seek credits. Line up monitoring data before registering."
+    },
+    {
+     "who": "Compliance buyers",
+     "text": "CCERs can cover no more than 5% of allowances due each year. New supply competes for that capped slice."
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESG News, Dec 22, 2026",
+     "url": "https://esgnews.com/china-ccer-methodologies-green-ammonia-biodiesel"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "China relaunched the CCER market on Jan 22, 2024 with four methods: afforestation, solar thermal power, offshore wind and mangroves. On Oct 16, 2026 the ministry put 11 draft methods out for comment, including pumped storage hydro, sodium ion batteries and vanadium flow batteries. Eight of those drafts are now final; the three storage methods are not among the notices published Dec 21.",
+       "The national allowance market behind it opened on July 16, 2021 for the power sector, and the ministry released the plan to add steel, cement and aluminium smelting on March 20, 2025. Old CCERs registered before March 14, 2017 could be used only until the end of 2024 and no longer count for national offsetting from 2025."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "China's national allowance price was RMB 97.56 a tonne on Oct 16, up from RMB 95.80 a week earlier, and about 141 million tonnes of allowances worth roughly RMB 12.27 billion traded from Jan 1 to Oct 16, 2026. Cumulative volume since 2021 has passed 1 billion tonnes. Covered companies may use CCERs for no more than 5% of the allowances they surrender."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Producers of green ammonia, biomass methanol and waste oil biodiesel gain a second revenue line. Power plants, and the steel, cement and aluminium smelters added to the national market in 2025, are the buyers. Projects already covered by the allowance market cannot earn credits.",
+       "Mine operators are a new seller group too: the Dec 18 method for electric haul trucks lets mines that switch from diesel apply for credits under the same platform rules."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Provincial and city authorities will publish project monitoring data on the national platform. Neither notice estimates how many projects or credits the new methods could produce.",
+       "Comments on the 11 drafts closed Oct 23. The pumped storage, sodium ion and vanadium flow battery methods are still without a final notice, so storage developers have no credit route yet."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Island Frequency on MEE draft methodologies, Oct 19, 2026",
+      "url": "https://ccs.tw/news/china-ccer-draft-methodologies-cea-price?lang=en"
+     },
+     {
+      "name": "The Carbon Economy, China market profile",
+      "url": "https://app.carboneconomy.io/wiki/jurisdictions/china"
+     }
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "lane": "Water",
+   "headline": "Egypt signs four memoranda for about $2 billion of renewable powered desalination, 1.9 million cubic metres a day",
+   "text": "Prime Minister Mostafa Madbouly witnessed the signing on Dec 21, the Cabinet said. The plants are Ataqa in Suez Governorate at 1 million cubic metres a day and Port Said at 900,000, with a membrane factory to be built in Egypt by NanoH2O. Scatec and Veolia leaders met President Sisi on Nov 25, and Scatec has announced plans for up to $5 billion of new Egyptian investment over two years. The memoranda are preliminary; prices, power capacity and dates were not given.",
+   "use": [
+    {
+     "who": "Water investors",
+     "text": "The plants were cleared for tender under Egypt's PPP law in October. Track the move from memoranda to signed water purchase contracts."
+    },
+    {
+     "who": "Power developers",
+     "text": "Desalination at this scale needs large, steady renewable supply. Pair solar and storage bids with water offtake."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Edge Consultancy, Dec 21, 2026",
+     "url": "https://edgeconsultancykw.com/egypt-four-desalination-memoranda-scatec-veolia-nanoh2o-renewable-energy"
+    }
+   ]
+  },
+  {
+   "id": "removals",
+   "lane": "Markets",
+   "headline": "Climeworks Solutions delivered more than 280,000 tonnes of carbon removal in 2026, ten times last year",
+   "text": "The Climeworks unit signed 40 large removal agreements this year, 26 of them in the second half, and added more than 250 corporate customers including SAP, UBS, Morgan Stanley and Japan Airlines, Carbon Herald reported Dec 21. It met all contracted deliveries for a second year. Near term supply of some high integrity credits tightened in the fourth quarter. Buyers in the EU CRCF Buyers Club have signed or plan agreements worth more than €120 million with 13 projects in seven countries.",
+   "use": [
+    {
+     "who": "Corporate buyers",
+     "text": "Near term volume is getting scarcer. Contract 2027 deliveries early and ask for delivery records."
+    },
+    {
+     "who": "Suppliers",
+     "text": "Portfolio sellers are winning volume. Delivery history is now a selling point."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Carbon Herald, Dec 21, 2026",
+     "url": "https://carbonherald.com/carbon-removal-demand-drives-record-year-for-climeworks-solutions/"
+    }
+   ]
+  },
+  {
+   "id": "farm-bill",
+   "lane": "Regulation",
+   "headline": "Congress sends the first farm bill in eight years to the president, with a biochar research network and a forest easement program",
+   "text": "The House passed the Farm, Food, and National Security Act of 2026 by 376 to 43 on Dec 11 and the Senate by 88 to 9 on Dec 18, Carbon Herald reported. It creates a Forest Conservation Easement Program, reauthorizes the Conservation Reserve Program with a 27 million acre cap, sets up a national biochar research network and confirms sustainable aviation fuel eligibility for biorefinery assistance. Loan guarantees to help small forest owners enter voluntary carbon markets were left for the next Congress.",
+   "use": [
+    {
+     "who": "Biochar firms",
+     "text": "A federal research network can supply the field data buyers ask for. Offer sites and samples early."
+    },
+    {
+     "who": "SAF producers",
+     "text": "Biorefinery assistance eligibility is now confirmed. Watch USDA rulemaking for terms."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Carbon Herald, Dec 21, 2026",
+     "url": "https://carbonherald.com/congress-passes-2026-farm-bill-with-major-carbon-sequestration-forestry-and-biochar-provisions/"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "name": "Jim Burke",
+   "role": "President and chief executive, Vistra",
+   "text": "Said the Beaver Valley partnership shows that interest driven by customers can bring investment in new generation more quickly.",
+   "source": {
+    "name": "Vistra, Amazon and X-energy release, SEC Form 8-K, Dec 21, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+   }
+  },
+  {
+   "name": "J. Clay Sell",
+   "role": "Chief executive, X-energy",
+   "text": "Said building on Vistra's existing infrastructure lets X-energy deliver new carbon free capacity where it is needed most.",
+   "source": {
+    "name": "Vistra, Amazon and X-energy release, SEC Form 8-K, Dec 21, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+   }
+  },
+  {
+   "name": "Johannes Tiefenthaler",
+   "role": "Chief executive, neustark",
+   "text": "Said the first cross border delivery of Swiss biogenic CO2 to Greensand shows the business case can work for both the capture side and the storage side.",
+   "source": {
+    "name": "Carbon Herald, Dec 21, 2026",
+    "url": "https://carbonherald.com/neustark-delivers-first-cross-border-swiss-biogenic-co2-to-project-greensand/"
+   }
+  }
+ ],
+ "research": [
+  {
+   "title": "Characterizing Deccan basalt flows for subsurface CO2 storage",
+   "by": "Indian Institute of Technology Gandhinagar, Marine Geoscience and Energy Resources",
+   "date": "Sept 1, 2026 (release Nov 17)",
+   "text": "Drone photogrammetry mapped seven exposed lava flows at Kumbharli Ghat in Maharashtra, the first systematic data on flow structure, thickness and minerals there. The authors say each buried formation must be assessed on its own before storage.",
+   "url": "https://www.eurekalert.org/news-releases/1152225"
+  },
+  {
+   "title": "EUA price outlook for 2027, analyst poll",
+   "by": "Montel",
+   "date": "Dec 18, 2026",
+   "text": "Four analysts average €96.50 a tonne for the December 2027 contract. Carbon Insights sees market supply falling from about 590 million to 415 million allowances by the end of 2027.",
+   "url": "https://www.montelnews.com/news/montel-poll-euas-to-jump-20-in-2027-amid-supply-squeeze/3531157"
+  }
+ ],
+ "calendar": [],
+ "calendar_sources": [],
+ "social": {
+  "kicker": "Morning: the nexus",
+  "format": "number",
+  "stat": {
+   "value": "960 MW",
+   "label": "Up to this much new nuclear could rise at Beaver Valley, Pennsylvania, from 12 small reactors Amazon will help fund."
+  },
+  "headline": "Amazon backs 12 small reactors at Beaver Valley",
+  "points": [
+   "Nearly 1,900 MW on a 20 year PPA",
+   "Up to 960 MW from 12 Xe-100 units",
+   "Third Amazon and X-energy site"
+  ],
+  "watch": "PJM's 2029/2030 capacity auction results, due Dec 22.",
+  "caption": "Up to 960 MW of new nuclear at a Pennsylvania plant on the Ohio River: Amazon will help fund 12 X-energy reactors at Vistra's Beaver Valley.\n\nAmazon also signed a 20 year deal for the plant's existing nearly 1,900 MW, Vistra said Dec 21.\n\nToday's edition: carbonenergynexus.com\n\n#Nuclear #SMR #DataCenters #Amazon #Energy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "versus",
+   "versus": {
+    "title": "EU carbon price, euros a tonne",
+    "a": {
+     "label": "2027 forecast, Montel poll",
+     "value": "€96.50",
+     "n": 96.5
+    },
+    "b": {
+     "label": "2026 average so far",
+     "value": "€80.60",
+     "n": 80.6
+    },
+    "note": "Average of four analysts polled by Montel on Dec 18 for the December 2027 contract. Forecasts range from €90 to €103.",
+    "tag_a": "2027",
+    "tag_b": "2026"
+   },
+   "headline": "Analysts see EU carbon about 20% higher in 2027",
+   "points": [
+    "€96.50 average 2027 forecast",
+    "Range of €90 to €103",
+    "Auctions resume Jan 7"
+   ],
+   "watch": "EU auctions restart Jan 7; CBAM certificate sales open Feb 1.",
+   "caption": "European emitters face carbon near €96.50 a tonne in 2027 if four analysts are right, about 20% above this year's €80.60 average.\n\nBloombergNEF, Carbon Insights, Energy Aspects and Vertis point to a supply squeeze, Montel reported Dec 18.\n\nFull brief: carbonenergynexus.com\n\n#CarbonMarkets #EUETS #CarbonPrice #CBAM #Energy"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "timeline",
+   "timeline": [
+    {
+     "when": "Jan 2024",
+     "what": "China relaunches CCER credits with four methods"
+    },
+    {
+     "when": "Oct 16",
+     "what": "11 draft methods put out for comment"
+    },
+    {
+     "when": "Dec 21",
+     "what": "Seven made final, green ammonia among them"
+    },
+    {
+     "when": "Each year",
+     "what": "Credits cover up to 5% of allowances due"
+    }
+   ],
+   "headline": "China adds seven ways to earn carbon credits",
+   "points": [
+    "Green ammonia now eligible",
+    "Waste oil biodiesel added",
+    "Offsets capped at 5%"
+   ],
+   "watch": "Provincial postings of project monitoring data.",
+   "caption": "Green ammonia, biomass methanol and waste oil biodiesel can now earn Chinese carbon credits.\n\nThe Ministry of Ecology and Environment added seven CCER methods on Dec 21, ESG News reported.\n\nRead the nexus angle at carbonenergynexus.com\n\n#China #CarbonMarkets #Hydrogen #Ammonia #Biofuels"
+  }
+ },
+ "minerals": {
+  "intro": "A Brazilian court restarts a rare earth licence review, copper tops $12,000 as Chile halts Los Bronces, Congo holds exports from 45 miners, lithium carbonate climbs past 90,000 yuan and uranium holds at $90 as Sprott eyes Yellow Cake.",
+  "items": [
+   {
+    "symbol": "Nd",
+    "name": "Rare earths",
+    "headline": "A Minas Gerais court orders the state agency to resume Caldeira's installation licence review",
+    "text": "The state court granted Meteoric a preliminary injunction on Dec 18, suspending the audit court decision that froze reviews, SMM reported Dec 22; Meteoric still expects the licence in the first half of 2027. The ruling is provisional. Pr-Nd oxide stood at 733,000 yuan a tonne, up 20.9% this year. In the US, Energy Fuels agreed Dec 21 to buy more Australian monazite for a rare earth campaign from mid 2027.",
+    "sources": [
+     {
+      "name": "SMM, Dec 22, 2026",
+      "url": "https://news.metal.com/newscontent/NJYZHBEVCNWHOKBYYDTX7MNIJXVPDYV3AXF5VQA-meteoric-wins-injunction-to-resume-caldeira-license-review"
+     },
+     {
+      "name": "GuruFocus, Dec 21, 2026",
+      "url": "https://www.gurufocus.com/news/9265662/uuuu-buys-australian-monazite-for-rare-earth-supply"
+     }
+    ]
+   },
+   {
+    "symbol": "Cu",
+    "name": "Copper",
+    "headline": "LME copper rises 1.41% to $12,125 as Chile orders a 10 day halt at Los Bronces",
+    "text": "Copper reached $12,180 earlier on Dec 21, its highest since Dec 10, Reuters reported via Business Recorder. Anglo American said it would comply with the suspension; the mine produced 164,600 tonnes of copper last year. Shanghai's most traded contract rose 1.37% to 92,410 yuan.",
+    "sources": [
+     {
+      "name": "Business Recorder (Reuters), Dec 21, 2026",
+      "url": "https://www.brecorder.com/news/40454604/copper-climbs-above-12000-as-chile-orders-halt-at-los-bronces-mine"
+     }
+    ]
+   },
+   {
+    "symbol": "Co",
+    "name": "Cobalt",
+    "headline": "Congo's customs holds exports from 45 copper and cobalt companies over fuel use questions",
+    "text": "The Haut-Katanga notice of Dec 10 adds to a nationwide cobalt export suspension in force since Nov 30, The Northern Miner reported. The cobalt quota for 2026 and 2027 is 96,600 tonnes a year, including 9,600 reserved for strategic purposes. The regulator ARECOMS plans to review the suspension after four months.",
+    "sources": [
+     {
+      "name": "The Northern Miner, Dec 16, 2026",
+      "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/"
+     }
+    ]
+   },
+   {
+    "symbol": "Li",
+    "name": "Lithium",
+    "headline": "Battery grade lithium carbonate gains 5.8% in a week to 90,600 yuan a tonne",
+    "text": "The most traded futures contract settled at 90,700 yuan on Dec 17, up 5.5% on the week, SMM reported. Chinese weekly output fell 3.8% and inventory 2.4%. Analysts flagged 95,000 yuan as resistance.",
+    "sources": [
+     {
+      "name": "SMM, Dec 17, 2026",
+      "url": "https://news.metal.com/newscontent/JK43OD3T5E63KSUAURUDAFLZFDCJ2FBBAG2C4PQ-lithium-carbonate-prices-rebound-58-exceed-90000-yuan-supply-declines-destocking-continues"
+     }
+    ]
+   },
+   {
+    "symbol": "U",
+    "name": "Uranium",
+    "headline": "Spot uranium holds at $90 a pound as Sprott and Yellow Cake talk merger terms",
+    "text": "Yellow Cake holds about 24.4 million pounds; combined holdings would be just over 106 million, FNArena reported Dec 22. The reported terms value Yellow Cake at about £5.81 a share, a 10.7% premium. RBC raised its long term price forecast to $120 a pound from $110, and TradeTech's long term indicator is $99.",
+    "sources": [
+     {
+      "name": "FNArena, Dec 22, 2026",
+      "url": "https://fnarena.com/2026/12/22/uranium-week-sput-eyes-yellow-cake-merger"
+     }
+    ]
+   }
+  ]
+ },
+ "innovation": [
+  {
+   "name": "Humidity pulls lithium out of salt mixtures",
+   "org": "Princeton University",
+   "kind": "Academia",
+   "date": "Dec 2026 issue (online May 27)",
+   "text": "Lithium chloride hydrate absorbs moisture at 12% to 30% relative humidity and turns liquid while other salts stay solid, recovering up to 96% of the lithium at up to 97,000 ppm, with no added water, reagents or heat. Tested on real mining slag. Published in Nature Communications.",
+   "url": "https://collaborate.princeton.edu/en/publications/hygroscopicity-driven-spontaneous-sustainable-direct-lithium-extr/"
+  },
+  {
+   "name": "First cross border biogenic CO2 delivery to Greensand",
+   "org": "neustark and INEOS Energy",
+   "kind": "Private",
+   "date": "Dec 21, 2026",
+   "text": "CO2 from a Bern wastewater and biomethane plant was trucked to Esbjerg, shipped on Carbon Destroyer 1 and injected 1,800 m below the Danish North Sea in the Nini West reservoir. Greensand starts at up to 400,000 tonnes a year; neustark puts net removal efficiency near 90%.",
+   "url": "https://carbonherald.com/neustark-delivers-first-cross-border-swiss-biogenic-co2-to-project-greensand/"
+  },
+  {
+   "name": "Bio-methanol pilot from wet waste wins £2.9 million",
+   "org": "PuriFire Energy with Warwick and Newcastle universities",
+   "kind": "Academia and private",
+   "date": "Dec 18, 2026",
+   "text": "Supercritical water gasification turns wet waste into hydrogen and biogenic CO2 for methanol. The Royston pilot is funded under the UK's seventh Clean Maritime Demonstration Competition; fuel will be tested in a micro gas turbine and direct methanol fuel cells.",
+   "url": "https://businesscloud.co.uk/news/purifire-energy-wins-2-9m-for-bio-methanol-pilot-plant/"
+  },
+  {
+   "name": "Reversible solid oxide cell raises seed funding",
+   "org": "Hylan Power One, licensed from CSIR-National Aerospace Laboratories",
+   "kind": "Academia and private",
+   "date": "Dec 18, 2026",
+   "text": "One system makes power, green hydrogen or syngas and can use industrial waste heat. ₹100 million, about $1.08 million, will finish and test a 5 kW prototype.",
+   "url": "https://www.mercomindia.com/hylan-power-raises-%E2%82%B9100-million-to-develop-reversible-solid-oxide-technology"
+  }
+ ],
+ "tracker": [
+  {
+   "name": "Broadwing Energy Center",
+   "where": "Decatur, Illinois",
+   "type": "400 MW gas power and steam with carbon capture and Class VI storage",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Kiewit has full notice to proceed as EPC contractor with Mitsubishi turbines and capture equipment; more than 90% capture and over 2 Mt a year stored at ADM's wells; about 650 construction jobs (ENR, Dec 14). EPA hearing on more ADM Class VI wells Jan 12",
+   "url": "https://www.broadwingenergy.com/",
+   "source": {
+    "name": "ENR, Dec 14, 2026",
+    "url": "https://www.enr.com/articles/64535-kiewit-to-proceed-on-first-us-utility-scale-gas-power-plant-with-carbon-capture"
+   }
+  },
+  {
+   "name": "Northern Lights Phase II",
+   "where": "Norway",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+   "source": {
+    "name": "Briefs Finance, Nov 24, 2026",
+    "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+   },
+   "url": "https://norlights.com/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Porthos",
+   "where": "Netherlands",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+   "source": {
+    "name": "Porthos, Nov 19, 2026",
+    "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+   },
+   "url": "https://www.porthosco2.nl/en/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Pathways CCS",
+   "where": "Alberta, Canada",
+   "type": "Capture, pipeline, storage",
+   "stage": 3,
+   "last": "Carney's Dec 3 Net-Zero Action Agenda video cited Pathways; the Major Projects Office credits the strategy with 16 Mt a year of cuts by 2045 and the CCS project with about 6 Mt a year stored by 2035; definitive agreements still not announced",
+   "source": {
+    "name": "EnergyNow, Dec 3, 2026",
+    "url": "https://energynow.ca/2026/12/carney-releases-climate-action-plan-says-canada-can-build-major-energy-projects-while-cutting-greenhouse-gas-emissions-summary-watch-his-forward-guidance-video/"
+   },
+   "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Havstjerne",
+   "where": "Norwegian North Sea",
+   "type": "Storage",
+   "stage": 3,
+   "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+   },
+   "url": "https://harbourenergy.com/operations/ccs/norway",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Cape Station",
+   "where": "Beaver County, Utah",
+   "type": "Enhanced geothermal power",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "DOE financing office offered a conditional loan of up to $4.8 billion on Dec 16 ($4.3 billion principal plus up to $500 million capitalized interest) for a 400 MW phase and an optional 600 MW phase Fervo must elect by Sept 30, 2027; shares rose 23.9% intraday to $16.72",
+   "url": "https://fervoenergy.com/",
+   "source": {
+    "name": "Fervo Energy release, SEC Form 8-K, Dec 16, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm"
+   }
+  },
+  {
+   "name": "Project Obsidian",
+   "where": "Central Oregon",
+   "type": "Superhot geothermal power",
+   "sector": "Geothermal",
+   "stage": 4,
+   "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "source": {
+    "name": "Bend Bulletin, Nov 17, 2026",
+    "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+   }
+  },
+  {
+   "name": "Tampere e-methane plant",
+   "where": "Tampere, Finland",
+   "type": "E-methane from renewable hydrogen and biogenic CO2",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+   "url": "https://ren-gas.com/",
+   "source": {
+    "name": "Hydrogen Central, Nov 21, 2026",
+    "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+   }
+  },
+  {
+   "name": "Long Mott Generating Station",
+   "where": "Seadrift, Texas",
+   "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC construction permit issued Nov 9 for up to 320 MWe; Dow has not taken FID; the federal permitting law, which revises nuclear licensing, was signed Dec 3",
+   "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+   "source": {
+    "name": "AP via AJC, Dec 3, 2026",
+    "url": "https://www.ajc.com/news/2026/12/trump-signs-bill-to-speed-up-permitting-for-energy-projects-promising-15t-in-investment/"
+   }
+  },
+  {
+   "name": "Niron Magnetics Dothan complex",
+   "where": "Dothan, Alabama",
+   "type": "Rare earth free iron nitride permanent magnets",
+   "sector": "Minerals",
+   "stage": 1,
+   "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+   "url": "https://nironmagnetics.com/",
+   "source": {
+    "name": "SMM, Nov 24, 2026",
+    "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+   }
+  },
+  {
+   "name": "Acorn CCS",
+   "where": "North east Scotland",
+   "type": "CO2 transport and storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "UK plan of Dec 17 ends new state capital for further CCS clusters; government says it will keep working with Acorn on loans or equity. £200M of grants had already moved to loans. EnEarth deal for Storegga's 30% stake still due by end 2026",
+   "url": "https://theacornproject.uk/",
+   "source": {
+    "name": "Press and Journal, Dec 17, 2026",
+    "url": "https://www.pressandjournal.co.uk/fp/politics/7177651/acorn-project-carbon-capture-10-year-plan/"
+   }
+  },
+  {
+   "name": "Quest CCS",
+   "where": "Near Edmonton, Alberta",
+   "type": "Capture from hydrogen production and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+   "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+   "source": {
+    "name": "Carbon Herald, Dec 1, 2026",
+    "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+   }
+  },
+  {
+   "name": "Clearwater lithium brine",
+   "where": "Near Olds, Alberta",
+   "type": "Direct lithium extraction from Leduc brine",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Alberta set a brine lithium royalty framework on Dec 17: two years royalty free, then 1%, 5% and a default 9% from year nine; E3 welcomed it. Phase 3 of the demonstration began in November; named an EU strategic project Dec 8",
+   "url": "https://www.e3lithium.ca/",
+   "source": {
+    "name": "Red Deer Advocate, Dec 18, 2026",
+    "url": "https://reddeeradvocate.com/2026/12/18/province-brings-in-new-lithium-royalty-rate-to-boost-industry/"
+   }
+  },
+  {
+   "name": "Castellón green hydrogen plant",
+   "where": "Castellón, Spain",
+   "type": "25 MW electrolyser for refinery hydrogen",
+   "sector": "Hydrogen",
+   "stage": 7,
+   "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+   "source": {
+    "name": "bp, Nov 27, 2026",
+    "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+   }
+  },
+  {
+   "name": "Paducah Laser Enrichment Facility",
+   "where": "Paducah, Kentucky",
+   "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC licence issued Nov 30; up to $28.5M DOE grant and a $98.9M Kentucky incentive package; Cameco offtake signed; production targeted for 2030; FID pending (FNArena, Dec 8)",
+   "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+   "source": {
+    "name": "FNArena, Dec 8, 2026",
+    "url": "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines"
+   }
+  },
+  {
+   "name": "White Mesa heavy rare earth circuits",
+   "where": "Blanding, Utah",
+   "type": "Dysprosium and terbium oxide separation",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "Energy Fuels agreed Dec 21 to buy more Australian monazite for a rare earth campaign from mid 2027, after the uranium campaign of up to 1 Mlb under way since December; commercial Dy and Tb circuits due early 2028",
+   "url": "https://energyfuels.com/white-mesa-mill",
+   "source": {
+    "name": "GuruFocus, Dec 21, 2026",
+    "url": "https://www.gurufocus.com/news/9265662/uuuu-buys-australian-monazite-for-rare-earth-supply"
+   }
+  },
+  {
+   "name": "Coso geothermal complex",
+   "where": "Inyo County, California",
+   "type": "Geothermal power, with EGS expansion potential",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Ormat agreed to buy it for $290 million base price (8-K, Dec 2); about 105 MW net in 2025; earnout of $200,000 per MW of EGS operating by 2035; FERC and antitrust approvals pending",
+   "url": "https://www.ormat.com/about-us",
+   "source": {
+    "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+   }
+  },
+  {
+   "name": "Darlington New Nuclear Project",
+   "where": "Clarington, Ontario, Canada",
+   "type": "Four BWRX-300 small modular reactors, 1,200 MW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Under construction since 2025; OPG is revising the end 2030 grid date for unit one and launched Origin Nuclear on Dec 3 to export its SMR expertise to the UK and Poland",
+   "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor",
+   "source": {
+    "name": "World Nuclear News, Dec 3, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs"
+   }
+  },
+  {
+   "name": "Loch Kemp Storage",
+   "where": "Scotland, UK",
+   "type": "Pumped storage hydro",
+   "stage": 4,
+   "last": "Up to 600 MW; one of three Statera pumped hydro schemes, totalling 1.6 GW and 24.4 GWh, given final Ofgem cap and floor approval Dec 4",
+   "source": {
+    "name": "ESS News, Dec 4, 2026",
+    "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/"
+   },
+   "url": "https://lochkempstorage.co.uk/",
+   "sector": "Power"
+  },
+  {
+   "name": "Tanbreez rare earth project",
+   "where": "Southern Greenland",
+   "type": "Rare earth mine",
+   "stage": 4,
+   "last": "Mining and closure plans approved in October; pilot plant of about 500 kg an hour completed Dec 4, with first concentrate to offtakers planned in Q1 2027",
+   "source": {
+    "name": "Wisevoter, Dec 4, 2026",
+    "url": "https://wisevoter.com/world/2026/12/04/critical-metals-tanbreez-rare-earth-pilot-plant"
+   },
+   "url": "https://criticalmetalscorp.com/about-us/",
+   "sector": "Minerals"
+  },
+  {
+   "name": "Vicuña Stage 1",
+   "where": "San Juan, Argentina, at the Chile border",
+   "type": "Copper and gold mine, 175,000 t a day mill",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "BHP and Lundin took FID Dec 3 at $8.7 billion; about 300,000 t a year of copper equivalent; first production targeted for the second half of 2030",
+   "url": "https://lundinmining.com/operations/vicuna/",
+   "source": {
+    "name": "Global Mining Review, Dec 3, 2026",
+    "url": "https://www.globalminingreview.com/mining/03122026/bhp-approves-vicua-stage-1-copper-project-and-investment/"
+   }
+  },
+  {
+   "name": "Hunter Valley Hydrogen Hub",
+   "where": "Kooragang Island, New South Wales",
+   "type": "50 MW electrolyser feeding an ammonia plant",
+   "sector": "Hydrogen",
+   "stage": 6,
+   "last": "Under construction since the July FID; A$150 million National Reconstruction Fund loan secured Dec 3; about 4,700 t of hydrogen a year from early 2029",
+   "url": "https://www.orica.com/about-us/locations/global-major-sites/kooragang-island/hunter-valley-hydrogen-project",
+   "source": {
+    "name": "Grafa, Dec 3, 2026",
+    "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+   }
+  },
+  {
+   "name": "SMECI geothermal plant",
+   "where": "Christine, Texas",
+   "type": "Geopressured geothermal power and storage, 3 MW",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Selling power since Q2 2026; water loss cut from 8.8% to under 5%, goal below 2%; not yet profitable; next project 100 MW (Fortune, Dec 5)",
+   "url": "https://www.sagegeosystems.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "American Centrifuge Plant expansion",
+   "where": "Piketon, Ohio",
+   "type": "Uranium enrichment (LEU and HALEU) centrifuge cascades",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First new centrifuge shipped from Oak Ridge in November; on Dec 7 Centrus targeted up to 96 cascades by 2033 and raised capital guidance to $500M to $650M; first new capacity due 2029",
+   "url": "https://investors.centrusenergy.com/node/20536",
+   "source": {
+    "name": "Wisevoter, Dec 7, 2026",
+    "url": "https://wisevoter.com/world/us/2026/12/07/centrus-energy-accelerates-uranium-enrichment-expansion"
+   }
+  },
+  {
+   "name": "Phalaborwa rare earths",
+   "where": "Limpopo, South Africa",
+   "type": "NdPr oxide from phosphogypsum stacks",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Prefeasibility study Dec 9: 14.1 year life, 1,629 t a year of NdPr oxide, 68% EBITDA margin; definitive study targeted for H2 2027",
+   "url": "https://www.rainbowrareearths.com/project/phalaborwa",
+   "source": {
+    "name": "Mining.com.au, Dec 9, 2026",
+    "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+   }
+  },
+  {
+   "name": "Nolans rare earths",
+   "where": "Northern Territory, Australia",
+   "type": "NdPr oxide mine and processing plant",
+   "sector": "Minerals",
+   "stage": 6,
+   "last": "FID taken in May 2026 and listed as in construction by the Northern Territory government; named an EU strategic project on Dec 8, the first in Australia; A$1.2 billion of Australian public funding",
+   "url": "https://australiasnorthernterritory.com.au/invest/investment-opportunities/minerals/nolans-rare-earths-project",
+   "source": {
+    "name": "Mining.com.au, Dec 10, 2026",
+    "url": "https://mining.com.au/arafura-rare-earths-secures-eu-strategic-status-for-nolans"
+   }
+  },
+  {
+   "name": "T-HYNET electrolyser",
+   "where": "Tarragona, Spain",
+   "type": "150 MW alkaline electrolyser for refinery and e-methanol hydrogen",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID mid November on about €400 million; thyssenkrupp nucera signed Dec 11 to supply the electrolyser modules; more than 22,000 t of hydrogen a year, start up planned from 2028",
+   "url": "https://www.repsol.com/en/about-us/our-operations/industrial/renewable-hydrogen/t-hynet/index.cshtml",
+   "source": {
+    "name": "ad hoc news, Dec 11, 2026",
+    "url": "https://ad-hoc-news.de/boerse/news/corporate-news/repsol-stock-tarragona-hydrogen-project-moves-to-delivery/70666289"
+   }
+  },
+  {
+   "name": "He Dreiht offshore wind farm",
+   "where": "German North Sea",
+   "type": "960 MW offshore wind, 64 turbines, built without state support",
+   "sector": "Power",
+   "stage": 7,
+   "last": "Inaugurated Sept 17 and feeding the grid; Apple disclosed Dec 8 a long term deal for 100 MW, its first offshore wind purchase; full operation expected 2027",
+   "url": "https://www.enbw.com/company/topics/wind-power/our-offshore-wind-farms/he-dreiht/",
+   "source": {
+    "name": "offshoreWIND.biz, Dec 10, 2026",
+    "url": "https://offshorewind.biz/2026/12/10/apple-forays-into-offshore-wind-power-with-new-offtake-agreement-in-germany"
+   }
+  },
+  {
+   "name": "Penly EPR2 (EPR2 phase 1)",
+   "where": "Penly, Seine-Maritime, France",
+   "type": "First pair of six EPR2 pressurised water reactors, with Gravelines and Bugey to follow",
+   "sector": "Power",
+   "stage": 5,
+   "last": "EDF board took FID on six EPR2 reactors Dec 10, subject to EU state aid approval and the 2027 finance law; first concrete at Penly March 2029, first unit 2038",
+   "url": "https://www.edf.fr/groupe-edf/produire-une-energie-respectueuse-du-climat/lenergie-nucleaire/nouveau-nucleaire/programme-epr2",
+   "source": {
+    "name": "World Nuclear News, Dec 11, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision"
+   }
+  },
+  {
+   "name": "Protos carbon capture plant",
+   "where": "Ellesmere Port, Cheshire, UK",
+   "type": "Carbon capture on a 49.9 MW energy from waste plant, storage via HyNet North West",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "ABB won the CO2 monitoring contract Dec 11 after Veolia's purification package in October; about 370,000 t a year from 2029",
+   "url": "https://www.protoserf.co.uk/",
+   "source": {
+    "name": "Carbon Herald, Dec 11, 2026",
+    "url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/"
+   }
+  },
+  {
+   "name": "Terneuzen new nuclear (NEO NL)",
+   "where": "Terneuzen, Zeeland, Netherlands",
+   "type": "Two large reactors of 1,000 to 1,650 MWe each",
+   "sector": "Power",
+   "stage": 2,
+   "last": "Cabinet named Terneuzen the preferred site Dec 11; draft preferred decision in H2 2027; Biervliet residents plan legal action over Westerschelde cooling water",
+   "url": "https://www.neonl.com/",
+   "source": {
+    "name": "World Nuclear News, Dec 11, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named"
+   }
+  },
+  {
+   "name": "Wicheeda rare earth project",
+   "where": "Near Prince George, British Columbia, Canada",
+   "type": "Open pit rare earth mine and concentrator",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Named an EU strategic project in December, one of nine in Canada; Defense Metals targets operation in 2030 or 2031 with about 350 workers",
+   "url": "https://www.defensemetals.com/wicheeda-property",
+   "source": {
+    "name": "CBC News, Dec 12, 2026",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573"
+   }
+  },
+  {
+   "name": "Lionheart lithium and geothermal project",
+   "where": "Landau and Frankfurt, Germany",
+   "type": "Geothermal brine lithium extraction, lithium hydroxide plant and geothermal power and heat",
+   "sector": "Minerals",
+   "stage": 6,
+   "last": "Optimised field development plan cuts about €50 million from the €1.476 billion budget; production start kept for H2 2028 (SP Angel, Dec 18). Frankfurt lithium plant civil works began in December; 24,000 t a year of lithium hydroxide",
+   "url": "https://v-er.eu/projects/",
+   "source": {
+    "name": "SP Angel market view via Share Talk, Dec 18, 2026",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-friday-18th-december-2026/"
+   }
+  },
+  {
+   "name": "Nefertiti and Horus battery storage",
+   "where": "Benban and Zafarana, Egypt",
+   "type": "Standalone batteries, 750 MW and 1,500 MWh",
+   "sector": "Power",
+   "stage": 5,
+   "last": "$326 million financing closed with EBRD as lead arranger (Dec 14); 20 year capacity contracts with EETC; commercial operation targeted May 2027",
+   "url": "https://ameapower.com/",
+   "source": {
+    "name": "SolarQuarter, Dec 14, 2026",
+    "url": "https://solarquarter.com/2026/12/14/amea-power-secures-us326-million-financing-for-750-mw-1500-mwh-battery-storage-projects-in-egypt/"
+   }
+  },
+  {
+   "name": "CapCO2mminges",
+   "where": "Haute-Garonne and Hautes-Pyrénées, France",
+   "type": "Cement plant capture, 30 km pipeline and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "First exclusive French CO2 storage exploration permit; public consultation Nov 30 to Feb 19, 2027; 700,000 t a year from 2032, about 14 Mt over 20 years; FID around 2030",
+   "url": "https://www.debatpublic.fr/sites/default/files/2026-07/DECISION_2026_59_CAPCO2MMINGES_1_0.pdf",
+   "source": {
+    "name": "Carbon Herald, Dec 14, 2026",
+    "url": "https://carbonherald.com/frances-landmark-co2-storage-project-targets-14-million-tonnes-as-ccs-momentum-builds/"
+   }
+  },
+  {
+   "name": "Carbon2Business Lägerdorf",
+   "where": "Lägerdorf, Schleswig-Holstein, Germany",
+   "type": "Oxyfuel cement kiln with capture of up to 1.2 Mt CO2 a year",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Won a 15 year carbon contract for difference of up to €1.978 billion on Dec 14, paying from 2033 to 2047; groundbreaking was April 2024; CO2 to go by pipeline to Brunsbüttel for offshore storage",
+   "url": "https://holcim.com/what-we-do/green-operations/ccus/carbon2business",
+   "source": {
+    "name": "Holcim release via AD HOC NEWS, Dec 15, 2026",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/holcim-awarded-carbon-contract-for-difference-in-germany-advancing-carbon-capture-at-laegerdorf/70675145"
+   }
+  },
+  {
+   "name": "Suso ammonia cracking plant",
+   "where": "Ulsan, South Korea",
+   "type": "10 t a day hydrogen from cracked ammonia for chemicals production",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "ISU Chemical took FID Dec 14; EPC by Hi-Tech Engineering under way; KBR H2ACT technology; commissioning targeted for 2028",
+   "url": "https://kbr.foleon.com/technology/h2-act-unlocking-the-global-hydrogen-economy-through-ammonia-cracking/",
+   "source": {
+    "name": "KBR release via GlobeNewswire, Dec 14, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420511/0/en/isu-chemical-reaches-fid-on-commercial-scale-project-deploying-kbr-s-h2act-ammonia-cracking-technology.html"
+   }
+  },
+  {
+   "name": "East Anglia THREE",
+   "where": "North Sea, about 69 km off Suffolk, UK",
+   "type": "Offshore wind, 1.4 GW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First power delivered to the UK grid, reported Dec 16; 85 of 95 turbines erected, more than 1.2 GW; owned by ScottishPower Renewables and Masdar",
+   "url": "https://www.iberdrola.com/about-us/power/offshore-wind-energy/east-anglia-hub-offshore-wind-complex/east-anglia-three-offshore-wind-farm",
+   "source": {
+    "name": "Power Technology, Dec 16, 2026",
+    "url": "https://power-technology.com/news/east-anglia-three-first-power-uk-grid"
+   }
+  },
+  {
+   "name": "Viking CCS",
+   "where": "Humber, England, and the Southern North Sea",
+   "type": "CO2 transport and offshore storage, up to 15 Mt a year by 2035",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Now the only planned Humber storage route after NEP shut its Humber pipeline Dec 17; Harbour says grant funding was kept at Budget 2026 and it still targets FID this parliament; no new financing named",
+   "url": "https://www.harbourenergy.com/what-we-do/ccs/",
+   "source": {
+    "name": "Grimsby Live via AOL, Dec 18, 2026",
+    "url": "https://www.aol.co.uk/articles/humber-carbon-capture-project-abandoned-111645000.html"
+   }
+  },
+  {
+   "name": "L10-CCS",
+   "where": "Dutch North Sea",
+   "type": "CO2 storage in depleted gas fields, almost 100 Mt, up to 5 Mt a year",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Permanent storage permit granted Dec 17 by the Ministry of Climate and Green Growth; first injection targeted for 2030 or 2031, subject to FID and the Aramis network",
+   "url": "https://www.eni.com/en-IT/actions/energy-transition-technologies/carbon-capture-utilization-storage.html",
+   "source": {
+    "name": "Carbon Herald, Dec 18, 2026",
+    "url": "https://carbonherald.com/eni-netherlands-ccus-receives-permanent-co2-storage-permit/"
+   }
+  },
+  {
+   "name": "Trimount Energy Storage",
+   "where": "Everett, Massachusetts",
+   "type": "Battery storage, 700 MW and 2,800 MWh",
+   "sector": "Power",
+   "stage": 4,
+   "last": "20 year state contracts approved Dec 8; Everett approved a $280 million, 20 year payment deal Dec 14; construction after site cleanup due in 2027",
+   "url": "https://www.mass.gov/info-details/everett-battery-project",
+   "source": {
+    "name": "ESS News, Dec 18, 2026",
+    "url": "https://ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project"
+   }
+  },
+  {
+   "name": "Beaver Valley Xe-100 plant",
+   "where": "Shippingport, Pennsylvania",
+   "type": "Up to 12 Xe-100 high temperature gas reactors, 960 MW, beside the existing plant",
+   "sector": "Power",
+   "stage": 2,
+   "last": "Vistra and X-energy signed a joint development agreement Dec 21 for feasibility, design and an NRC construction permit application; Amazon funds development and signed a 20 year PPA for the existing plant",
+   "url": "https://x-energy.com/xe-100/",
+   "source": {
+    "name": "World Nuclear News, Dec 21, 2026",
+    "url": "https://world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project"
+   }
+  },
+  {
+   "name": "Project Greensand",
+   "where": "Danish North Sea, via Esbjerg",
+   "type": "Offshore CO2 storage in the depleted Nini West field, up to 400,000 t a year, scaling to 4 to 8 Mt",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "Inaugurated September 2026; first cross border delivery of Swiss biogenic CO2 from neustark injected, reported Dec 21",
+   "url": "https://www.ineos.com/sustainability/case-studies/project-greensand/",
+   "source": {
+    "name": "Carbon Herald, Dec 21, 2026",
+    "url": "https://carbonherald.com/neustark-delivers-first-cross-border-swiss-biogenic-co2-to-project-greensand/"
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-22",
+   "when": "Dec 22, 2026",
+   "type": "Power",
+   "what": "PJM posts results of its 2029/2030 capacity auction after 4 p.m. Eastern; price cap $337.83 per MW-day",
+   "where": "PJM Interconnection, United States",
+   "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "US defense rule bars magnets, tungsten and tantalum from China, Russia, North Korea or Iran; Pentagon plans case-by-case waivers",
+   "where": "United States",
+   "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "Zimbabwe's ban on lithium concentrate exports is due to start; a cabinet committee is weighing miners' request for about nine more months",
+   "where": "Zimbabwe",
+   "url": "https://www.channelafrica.co.za/channelafrica/news/zimbabwe-opens-door-to-talks-with-lithium-miners-over-looming-export-ban/"
+  },
+  {
+   "date": "2027-01-06",
+   "when": "Jan 6 and 7, 2027",
+   "type": "Carbon",
+   "what": "Public meetings on Kleberg Sequestration Hub's draft Class VI permit for six wells; comments close Jan 25",
+   "where": "Kleberg County, Texas",
+   "url": "https://www.rrc.state.tx.us/oil-and-gas/applications-and-permits/injection-storage-permits/co2-storage/co2-notices/"
+  },
+  {
+   "date": "2027-01-07",
+   "when": "Jan 7, 2027",
+   "type": "Carbon",
+   "what": "EU ETS primary auctions resume after the year end pause",
+   "where": "Common auction platform",
+   "url": "https://www.embapower.ro/2026/12/14/carbon-prices-drop-below-e80-in-early-monday-trading-following-a-2-4-weekly-loss/"
+  },
+  {
+   "date": "2027-01-10",
+   "when": "Jan 10, 2027",
+   "type": "Minerals",
+   "what": "China's pauses on rare earth, battery and graphite anode export controls end unless extended; US and China tariff truce also expires. No extension was announced after the Dec 15 Trump and Xi dinner",
+   "where": "China and United States",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+  },
+  {
+   "date": "2027-01-12",
+   "when": "Jan 12, 2027 (comments close Jan 24)",
+   "type": "Carbon",
+   "what": "EPA public hearing on draft permits for ADM's additional Class VI wells, storage for the Broadwing plant",
+   "where": "Decatur, Illinois",
+   "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review"
+  },
+  {
+   "date": "2027-01-15",
+   "when": "January or February 2027 (date not set)",
+   "type": "Carbon",
+   "what": "European Parliament plenary vote on its EU ETS reform position, moved from Dec 16; ministers failed to agree their own position on Dec 11",
+   "where": "Strasbourg or Brussels",
+   "url": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569"
+  },
+  {
+   "date": "2027-01-20",
+   "when": "Jan 20 to 22, 2027",
+   "type": "Water",
+   "what": "TCEQ public meetings on three draft permits to discharge treated produced water in the Pecos watershed (Texas Pacific, NGL, Solaris)",
+   "where": "Reeves County Civic Center, Pecos, Texas",
+   "url": "https://www.gravel2gavel.com/texas-produced-water-discharge-reuse/"
+  },
+  {
+   "date": "2027-01-27",
+   "when": "Jan 27, 2027",
+   "type": "Minerals",
+   "what": "China's suspension of US specific curbs on gallium, germanium, antimony and graphite ends unless extended",
+   "where": "China and United States",
+   "url": "https://www.metalnomist.com/2026/12/china-critical-metals-export-controls.html"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "Feb 1, 2027",
+   "type": "Carbon",
+   "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+   "where": "European Union",
+   "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+  },
+  {
+   "date": "2027-02-19",
+   "when": "Nov 30, 2026 to Feb 19, 2027",
+   "type": "Carbon",
+   "what": "Public consultation closes on CapCO2mminges, France's first cement CO2 storage project",
+   "where": "Haute-Garonne, France",
+   "url": "https://carbonherald.com/frances-landmark-co2-storage-project-targets-14-million-tonnes-as-ccs-momentum-builds/"
+  },
+  {
+   "date": "2027-03-03",
+   "when": "By Mar 3, 2027",
+   "type": "Policy",
+   "what": "FERC must propose transmission pricing rules for data centers under the new federal law",
+   "where": "United States",
+   "url": "https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid"
+  },
+  {
+   "date": "2027-03-07",
+   "when": "Mar 7 to 10, 2027",
+   "type": "Minerals",
+   "what": "PDAC, the largest mineral exploration convention",
+   "where": "Toronto",
+   "url": "https://www.pdac.ca/convention"
+  },
+  {
+   "date": "2027-04-20",
+   "when": "Apr 20 to 22, 2027",
+   "type": "Renewables",
+   "what": "WindEurope Annual Event, onshore and offshore wind",
+   "where": "Copenhagen",
+   "url": "https://windeurope.org/annual2027/information/"
+  },
+  {
+   "date": "2027-05-03",
+   "when": "May 2027 (planned)",
+   "type": "Carbon",
+   "what": "Germany's 2027 carbon contracts for difference round opens; €8.7 billion budgeted, subject to EU state aid approval",
+   "where": "Germany",
+   "url": "https://www.c-ober.de/blog/klimaschutzvertraege-vorverfahren-frist-14-dezember/"
+  },
+  {
+   "date": "2027-05-18",
+   "when": "May 18 to 20, 2027",
+   "type": "Hydrogen",
+   "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+   "where": "Rotterdam",
+   "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+  },
+  {
+   "date": "2027-11-08",
+   "when": "Nov 8 to 19, 2027",
+   "type": "Policy",
+   "what": "COP32 UN climate conference",
+   "where": "Addis Ababa",
+   "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+  }
+ ]
+}

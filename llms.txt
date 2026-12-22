@@ -7,13 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Four Texas data centers could draw 25 million gallons a day through the power plants that feed them](https://carbonenergynexus.com/): December 21, 2026. Closed loop cooling, but a 25 million gallon a day footprint: that is the water to power four planned data centers in Caldwell County, Texas.
-- [Capital: ExxonMobil, TotalEnergies and Santos approve the $14 billion Papua LNG project, with first gas planned for the end of 2031](https://carbonenergynexus.com/news/2026-12-21/exxonmobil-totalenergies-and-santos-approve-the-14-billion-papua-lng.html)
-- [Regulation: Dutch ministry grants L10-CCS a permit to store almost 100 million tonnes of CO2 in depleted North Sea gas fields](https://carbonenergynexus.com/news/2026-12-21/dutch-ministry-grants-l10-ccs-a-permit-to-store-almost-100-million.html)
-- [Water: Chile's environmental court orders a 10 day halt at Anglo American's Los Bronces copper mine after a spill reached a Santiago river tributary](https://carbonenergynexus.com/news/2026-12-21/chile-s-environmental-court-orders-a-10-day-halt-at-anglo-american-s.html)
-- [Projects: Jupiter Power's 700 MW Trimount battery in Everett, Massachusetts, wins a $280 million, 20 year payment deal with the city](https://carbonenergynexus.com/news/2026-12-21/jupiter-power-s-700-mw-trimount-battery-in-everett-massachusetts-wins-a.html)
-- [Markets: SBTi says its net zero guidance adds no new rules before validations open Feb 1, as MS Reinsurance buys a five year removal portfolio](https://carbonenergynexus.com/news/2026-12-21/sbti-says-its-net-zero-guidance-adds-no-new-rules-before-validations.html)
-- [Regulation: Germany's Bundesrat clears a solar reform with a permanent 50% export cap for mid size rooftop systems](https://carbonenergynexus.com/news/2026-12-21/germany-s-bundesrat-clears-a-solar-reform-with-a-permanent-50-percent.html)
+- [Amazon signs for Beaver Valley's power for 20 years and backs a plan for 12 small reactors beside it](https://carbonenergynexus.com/): December 22, 2026. Up to 960 MW of new nuclear at a Pennsylvania plant on the Ohio River: Amazon will help fund 12 X-energy reactors at Vistra's Beaver Valley.
+- [Markets: Analysts polled by Montel see EU carbon averaging €96.50 a tonne in 2027, about 20% above this year](https://carbonenergynexus.com/news/2026-12-22/analysts-polled-by-montel-see-eu-carbon-averaging-96-50-a-tonne-in-2027.html)
+- [Regulation: China adds seven methods to its CCER carbon credit scheme, including green ammonia, biomass methanol and waste oil biodiesel](https://carbonenergynexus.com/news/2026-12-22/china-adds-seven-methods-to-its-ccer-carbon-credit-scheme-including.html)
+- [Water: Egypt signs four memoranda for about $2 billion of renewable powered desalination, 1.9 million cubic metres a day](https://carbonenergynexus.com/news/2026-12-22/egypt-signs-four-memoranda-for-about-2-billion-of-renewable-powered.html)
+- [Markets: Climeworks Solutions delivered more than 280,000 tonnes of carbon removal in 2026, ten times last year](https://carbonenergynexus.com/news/2026-12-22/climeworks-solutions-delivered-more-than-280-000-tonnes-of-carbon.html)
+- [Regulation: Congress sends the first farm bill in eight years to the president, with a biochar research network and a forest easement program](https://carbonenergynexus.com/news/2026-12-22/congress-sends-the-first-farm-bill-in-eight-years-to-the-president-with.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -22,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 22, 2026: Amazon signs for Beaver Valley's power for 20 years and backs a plan for 12 small reactors beside it](https://carbonenergynexus.com/archive/2026-12-22.html)
 - [December 21, 2026: Four Texas data centers could draw 25 million gallons a day through the power plants that feed them](https://carbonenergynexus.com/archive/2026-12-21.html)
 - [December 20, 2026: Mercuria agrees to buy up to 50,500 tonnes of lithium made from Texas oilfield wastewater](https://carbonenergynexus.com/archive/2026-12-20.html)
 - [December 19, 2026: bp, Equinor and TotalEnergies drop the Humber CO2 pipeline after the UK pulls development funding](https://carbonenergynexus.com/archive/2026-12-19.html)
@@ -51,4 +51,3 @@
 - [November 25, 2026: US data centers have announced more than 115 GW of their own gas plants, enough to add 152 Mt of CO2 a year](https://carbonenergynexus.com/archive/2026-11-25.html)
 - [November 24, 2026: Congo will halt cobalt exports again from Nov 30 as prices slide and stockpiles build](https://carbonenergynexus.com/archive/2026-11-24.html)
 - [November 23, 2026: COP31 ends without a deal, and its carbon capture and electrification goals fall with it](https://carbonenergynexus.com/archive/2026-11-23.html)
-- [November 22, 2026: The bigger water bill behind new data centers is at the power plant, Western estimates show](https://carbonenergynexus.com/archive/2026-11-22.html)
