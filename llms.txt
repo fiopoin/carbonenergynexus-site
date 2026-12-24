@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [PJM's 2029/2030 auction clears at the $337.83 cap and falls 16,313 MW short of its reliability target](https://carbonenergynexus.com/): December 23, 2026. PJM's grid will be 16,313 MW short of its reliability target in 2029/2030, more than double last year's gap, as data center load climbs.
-- [Capital: Trafford Green Hydrogen reaches FID and Plug Power will supply 15 MW of electrolysers for its first phase](https://carbonenergynexus.com/news/2026-12-23/trafford-green-hydrogen-reaches-fid-and-plug-power-will-supply-15-mw-of.html)
-- [Regulation: Colombia's Congress approves a carbon border levy on imported hydrogen, bituminous products and plastics from 2028](https://carbonenergynexus.com/news/2026-12-23/colombia-s-congress-approves-a-carbon-border-levy-on-imported-hydrogen.html)
-- [Water: Permian producers pitch treated produced water to data centers as disposal wells fill](https://carbonenergynexus.com/news/2026-12-23/permian-producers-pitch-treated-produced-water-to-data-centers-as.html)
-- [Regulation: DOE proposes replacing ALARA with a graded approach to radiation protection, comments due Jan 20](https://carbonenergynexus.com/news/2026-12-23/doe-proposes-replacing-alara-with-a-graded-approach-to-radiation.html)
-- [Projects: Alby PtX and Sundsvall Energi plan to capture up to 170,000 tonnes of CO2 a year for Swedish e-SAF](https://carbonenergynexus.com/news/2026-12-23/alby-ptx-and-sundsvall-energi-plan-to-capture-up-to-170-000-tonnes-of.html)
+- [EU proposes delaying green hydrogen's strictest power rules, pushing hourly matching to 2035](https://carbonenergynexus.com/): December 24, 2026. Green hydrogen producers in the EU would get until 2035, not 2030, before hourly matching to renewable power applies.
+- [Capital: Shell sells its Silicon Ranch stake to Apollo funds for $1.46 billion and closes its Sprng Energy exit](https://carbonenergynexus.com/news/2026-12-24/shell-sells-its-silicon-ranch-stake-to-apollo-funds-for-1-46-billion.html)
+- [Markets: US and China extend their trade truce to July 10, 2027 as Beijing weighs a broader rare earth clampdown](https://carbonenergynexus.com/news/2026-12-24/us-and-china-extend-their-trade-truce-to-july-10-2027-as-beijing-weighs.html)
+- [Water: ADNOC and TAQA reach first water at a seawater plant built to replace saline groundwater in oil field injection](https://carbonenergynexus.com/news/2026-12-24/adnoc-and-taqa-reach-first-water-at-a-seawater-plant-built-to-replace.html)
+- [Projects: Sweden names the Malmö CO2 Hub its first strategic carbon storage project under the EU Net-Zero Industry Act](https://carbonenergynexus.com/news/2026-12-24/sweden-names-the-malm-co2-hub-its-first-strategic-carbon-storage.html)
+- [Regulation: Congress passes $100 million for carbon mineralization at legacy mines inside the water resources bill](https://carbonenergynexus.com/news/2026-12-24/congress-passes-100-million-for-carbon-mineralization-at-legacy-mines.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 24, 2026: EU proposes delaying green hydrogen's strictest power rules, pushing hourly matching to 2035](https://carbonenergynexus.com/archive/2026-12-24.html)
 - [December 23, 2026: PJM's 2029/2030 auction clears at the $337.83 cap and falls 16,313 MW short of its reliability target](https://carbonenergynexus.com/archive/2026-12-23.html)
 - [December 22, 2026: Amazon signs for Beaver Valley's power for 20 years and backs a plan for 12 small reactors beside it](https://carbonenergynexus.com/archive/2026-12-22.html)
 - [December 21, 2026: Four Texas data centers could draw 25 million gallons a day through the power plants that feed them](https://carbonenergynexus.com/archive/2026-12-21.html)
@@ -50,4 +51,3 @@
 - [November 27, 2026: IEA raises its 2050 carbon removal need by 30% as operating capture capacity sits at 68 Mt a year](https://carbonenergynexus.com/archive/2026-11-27.html)
 - [November 26, 2026: Australia agrees to store Singapore's CO2 as Gorgon injected only 26% of its separated CO2 last year](https://carbonenergynexus.com/archive/2026-11-26.html)
 - [November 25, 2026: US data centers have announced more than 115 GW of their own gas plants, enough to add 152 Mt of CO2 a year](https://carbonenergynexus.com/archive/2026-11-25.html)
-- [November 24, 2026: Congo will halt cobalt exports again from Nov 30 as prices slide and stockpiles build](https://carbonenergynexus.com/archive/2026-11-24.html)
