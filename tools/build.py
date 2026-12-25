@@ -105,6 +105,21 @@ def simple(title, desc, canonical, body, root="", head=""):
 story_rows = permalinks.write(data, stories, site=SITE, name=NAME, me="cen", org=ORG, published=published, shell=simple,
     desk_url=SITE + "method.html", image_for=lambda d: SITE + f"social/{d['date']}.png", theme="#1F7A8C")
 
+# Story URLs that were published once and then replaced when a headline changed. The old address stays
+# alive as a short forward with a canonical to the current page, so search engines keep one copy.
+# Old addresses stay out of sitemap.xml and news-sitemap.xml.
+MOVED = {
+    "news/2026-12-02/house-passes-the-permitting-overhaul-249-to-176-sending-new-rules-for.html":
+        "news/2026-12-02/house-passes-permitting-overhaul-249-to-176-sending-new-rules-for-lines.html",
+}
+_live = {u: h for u, _, h, _ in story_rows}
+for old, new in MOVED.items():
+    if SITE + new not in _live or SITE + old in _live:
+        raise SystemExit(f"MOVED entry is wrong, check both paths: {old}")
+    open(old, "w").write(simple(_live[SITE + new], "This story has moved to a new address on Carbon Energy Nexus.", SITE + new,
+        f'<div class="prose"><h1>This story has moved</h1><p><a href="{SITE + new}">{html.escape(_live[SITE + new])}</a></p></div>',
+        "../../", f'<meta http-equiv="refresh" content="0; url={SITE + new}">'))
+
 open("method.html", "w").write(simple("How we work", "Who writes Carbon Energy Nexus, how stories are sourced and checked, and how corrections are made.", SITE + "method.html", """<div class="prose"><h1>How we work</h1>
 <p>Carbon Energy Nexus is a free daily edition on where carbon, energy, water and capital meet. It is written by a small editorial desk for investors, regulators, industry, founders and the public, and it covers carbon capture and storage, carbon markets and removals, hydrogen and low carbon fuels, power and data center load, critical minerals, produced water and the water footprint of energy, and the policy and project finance that decide what gets built.</p>
 <h2>How a story is chosen</h2><p>We favor the developments that change what gets financed, permitted or built: final investment decisions, permits, rules, large contracts, peer reviewed research and first of a kind plants. When two stories are equally solid, we pick the one with the larger consequence for capital or for water.</p>
