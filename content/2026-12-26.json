@@ -1,0 +1,1379 @@
+{
+ "date": "2026-12-26",
+ "date_long": "December 26, 2026",
+ "edition": 39,
+ "lead": {
+  "kicker": "Minerals and the seabed",
+  "headline": "Japan sets ¥370 billion over five years to mine rare earth mud from the Pacific seabed by 2031",
+  "dek": "The Cabinet approved ¥20.52 billion for the first year on Dec 25. China's rare earth magnet exports to Japan fell 34.5% in November from October, while shipments to the US and EU rose.",
+  "body": [
+   "Japan plans to spend about ¥370 billion, roughly $2.3 billion, through March 2032 to develop rare earth rich mud near Minamitori Island, about 1,900 km southeast of Tokyo, and to start commercial production in fiscal 2031, Reuters reported Dec 25. The total includes ¥20.52 billion the Cabinet approved that day for fiscal 2027.",
+   "The system would lift mud from the seabed, cut its water content at sea and ship it to onshore storage and refining plants. Sites for those plants, the operators and a cost target have not been named. In fiscal 2027 the drilling ship Chikyu will test sediment recovery, dewatering and transfer. A 50 day trial from Feb 2 aims to lift 350 tonnes of mud a day, Kyodo and SMM reported.",
+   "The plan lands as Chinese magnet shipments to Japan shrink. China sent 140.61 tonnes of rare earth magnets to Japan in November, down 34.5% from October, while shipments to the US rose 20.3% to 678.05 tonnes, customs data reported by SCMP showed. Japan has spent about ¥50 billion on the seabed program since April 2018."
+  ],
+  "nexus": {
+   "electrons": "Rare earth magnets turn EV motors and wind turbines. China's November magnet exports to the EU rose 20.1% to 2,662.97 tonnes, about 19 times what went to Japan, SCMP reported.",
+   "molecules": "Onshore clay mining runs on reagents. Thailand banned exports to Myanmar of ammonium sulfate, ammonium nitrate, oxalic acid and sulfuric acid used at mines it blames for river pollution, AP reported Dec 23.",
+   "pore": "The same subsea robots may serve carbon storage. Japan's program envisages injecting CO2 into basalt at the Takuyo Daigo Seamount, about 1,000 m deep off Minamitori, where it would turn into carbonate minerals, Kyodo reported.",
+   "water": "Japan plans to strip water from the mud at sea before shipping it. On land, Thailand cut tap water to 14 villages in November after arsenic in the Sai River tested several times above the limit, which Thai authorities link to mines upstream in Myanmar."
+  },
+  "use": [
+   {
+    "who": "Investors",
+    "text": "No operators are named yet. Watch for contracts on dewatering and transport vessels and the choice of an onshore refinery site."
+   },
+   {
+    "who": "Regulators",
+    "text": "Minamitori lies inside Japan's exclusive economic zone, so national rules govern it. Japan will share trial results with the US, Kyodo reported."
+   },
+   {
+    "who": "Industry",
+    "text": "Magnet buyers in Japan face lower Chinese shipments now and seabed supply in 2031 at the earliest. Plan supply for the years between."
+   },
+   {
+    "who": "Founders",
+    "text": "Japan says cost is the main hurdle and will work with companies to cut it. Dewatering, subsea robotics and separation are the openings."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via IDN Financials, Dec 25, 2026",
+    "url": "https://www.idnfinancials.com/news/73757/japan-earmarks-370-billion-yen-for-rare-earth-mining-project"
+   },
+   {
+    "name": "Kyodo via Japan Today, Dec 24, 2026",
+    "url": "https://japantoday.com/category/tech/deepwater-tech-may-find-use-beyond-rare-earth-mining-off-remote-japan-isle"
+   },
+   {
+    "name": "South China Morning Post, Dec 21, 2026",
+    "url": "https://scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu"
+   },
+   {
+    "name": "SMM, Dec 24, 2026",
+    "url": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review"
+   },
+   {
+    "name": "AP via WSB-TV, Dec 23, 2026",
+    "url": "https://www.wsbtv.com/news/world/thailand-acts-curb/2MSTAUL7NU4PXHXIFXDXKEYIO4/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Japan has funded seabed rare earth research since April 2018, about ¥50 billion through March 2027, Kyodo reported. In February 2026 the drilling ship Chikyu lifted mud from about 6,000 m off Minamitori for the first time; medium and heavy rare earths made up about 54% of its rare earth content, SMM reported.",
+      "Prime Minister Sanae Takaichi set the 2031 target on Dec 16. An expert panel then drew up the five year plan, which pairs a converted second hand vessel to lift mud with a second ship to dewater it and a carrier to take it ashore, Taiwan's Central News Agency reported on Dec 22."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The ¥370 billion budget is more than seven times what the program spent in its first nine years. The first year's ¥20.52 billion is about 5.5% of the total, so most of the money falls in the later build years.",
+      "China's November magnet exports to Japan, 140.61 tonnes, were about 5% of the 2,662.97 tonnes it sent to the EU and about a fifth of the 678.05 tonnes sent to the US, SCMP reported. The planned trial rate of 350 tonnes of mud a day is a test of the lifting chain, not a production rate."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Japanese magnet and motor makers that buy from China feel the shipment drop first. Marine survey firms and shipbuilders stand to gain from vessel and robotics work; JAMSTEC's program aims to transfer its technology to Japanese private survey companies.",
+      "The onshore chain Japan wants to avoid has its own costs. Myanmar supplied at least 60% of China's rare earth imports from 2017 to 2024, the Stimson Center found, and Thailand now blames runoff from mines there for arsenic in its rivers."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The 50 day trial starts Feb 2, 2027. Japan will test the full extraction, dewatering and transport chain through fiscal 2030, with specialised vessels in service from fiscal 2031. Separately, China's pause on its October 2025 rare earth rules ends Jan 10 unless renewed."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Central News Agency, Dec 22, 2026",
+     "url": "https://www.cna.com.tw/news/aopl/202612220174.aspx"
+    },
+    {
+     "name": "Reuters via TimesLIVE, Dec 16, 2026",
+     "url": "https://www.timeslive.co.za/news/2026-12-16-japan-to-produce-rare-earth-mud-commercially-in-2031-pm-says/"
+    },
+    {
+     "name": "JAMSTEC SIP3 program themes",
+     "url": "https://www.jamstec.go.jp/sip3/e/themes/"
+    },
+    {
+     "name": "Stimson Center, July 20, 2026",
+     "url": "https://stimson.org/2026/rare-earth-mining-in-myanmar-expands-to-tnla-held-territory/"
+    }
+   ]
+  }
+ },
+ "signals": [
+  {
+   "label": "Japan seabed rare earth plan, five years",
+   "value": "¥370B",
+   "note": "¥20.52B approved for FY2027",
+   "source": {
+    "name": "Reuters via IDN Financials, Dec 25, 2026",
+    "url": "https://www.idnfinancials.com/news/73757/japan-earmarks-370-billion-yen-for-rare-earth-mining-project"
+   }
+  },
+  {
+   "label": "China magnet exports to Japan, Nov",
+   "value": "140.61 t",
+   "note": "Down 34.5% from October",
+   "source": {
+    "name": "South China Morning Post, Dec 21, 2026",
+    "url": "https://scmp.com/economy/article/3378827/chinas-rare-earth-exports-diverge-amid-icy-japan-relations-talks-us-eu"
+   }
+  },
+  {
+   "label": "SHFE copper, Dec 25",
+   "value": "92,200 yuan/t",
+   "note": "Up 0.94%; 1.5% weekly gain",
+   "source": {
+    "name": "Business Recorder (Reuters), Dec 25, 2026",
+    "url": "https://www.brecorder.com/news/40455286"
+   }
+  },
+  {
+   "label": "Dysprosium oxide FOB, Dec 24",
+   "value": "$276 to $328/kg",
+   "note": "Down $7 on the week",
+   "source": {
+    "name": "SMM, Dec 24, 2026",
+    "url": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review"
+   }
+  },
+  {
+   "label": "Venture Global Asian LNG deals, 9 days",
+   "value": "3 Mt/yr",
+   "note": "60 Mt over 20 year terms",
+   "source": {
+    "name": "Benzinga, Dec 24, 2026",
+    "url": "https://www.benzinga.com/news/26/12/64426862/venture-global-locks-in-20-year-lng-deal-with-japans-marubeni"
+   }
+  },
+  {
+   "label": "PGE battery sites, EIB loan",
+   "value": "PLN 650M",
+   "note": "713 MW at Żarnowiec and Gryfino",
+   "source": {
+    "name": "Brussels Times, Dec 25, 2026",
+    "url": "https://www.brusselstimes.com/eu-affairs/2463782/eib-backs-battery-megaprojects-in-poland-to-power-270000-homes-by-2028"
+   }
+  }
+ ],
+ "briefs": [
+  {
+   "id": "money",
+   "lane": "Capital",
+   "headline": "Venture Global signs Marubeni for 1 million tonnes of LNG a year from 2031, its third 20 year Asian deal in nine days",
+   "text": "Marubeni will buy 1 million tonnes a year for 20 years through its US unit, Venture Global said Dec 23. Thailand's PTT signed for the same volume from 2030 the day before, and PetroChina from 2030 on Dec 15. Together the three deals cover 60 million tonnes over their terms, Benzinga reported. Prices and the supplying plant were not disclosed.",
+   "use": [
+    {
+     "who": "Investors",
+     "text": "Venture Global lists more than 100 Mt a year of capacity operating, building or planned. Long term sales are what lenders look for."
+    },
+    {
+     "who": "Gas buyers",
+     "text": "Asian buyers are locking in US supply for 2030 and 2031 now. Compare tenors and start dates before the next tender."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Benzinga, Dec 24, 2026",
+     "url": "https://www.benzinga.com/news/26/12/64426862/venture-global-locks-in-20-year-lng-deal-with-japans-marubeni"
+    },
+    {
+     "name": "Venture Global release via Business Wire, Dec 23, 2026",
+     "url": "https://www.morningstar.com/news/business-wire/20261223435458/venture-global-and-marubeni-announce-20-year-lng-sales-and-purchase-agreement"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Venture Global began producing LNG in 2022. Its first three projects, Calcasieu Pass, Plaquemines LNG and CP2 LNG, are in Louisiana, and it took FID on CP2 Phase 2 in March backed by $8.6 billion of financing, World Oil reported. In October it signed ConocoPhillips for 1 million tonnes a year from 2030.",
+       "The December run began with PetroChina on Dec 15, followed by PTT International Trading on Dec 22 and Marubeni on Dec 23. PTT's is Venture Global's first long term deal with Thailand."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Each deal is 1 million tonnes a year, so the three add 3 million tonnes a year, against more than 100 million tonnes a year of capacity the company lists as operating, under construction or in development.",
+       "The PetroChina contract matches the volume, 20 year term and 2030 start of the ConocoPhillips deal signed in October, World Oil reported. Marubeni's starts a year later, in 2031, and runs through its US subsidiary, Marubeni Natural Gas and LNG America Corp.",
+       "Marubeni is also buying elsewhere. On Dec 8 it agreed to take 900,000 tonnes a year for 15 years from Papua LNG, a 5.6 million tonne a year project that has not reached FID, Enerdata reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "PetroChina's deal reflects China's push to diversify LNG supply while the Iran conflict disrupts shipments, Bloomberg reported via World Oil. Marubeni already holds stakes in LNG projects in Equatorial Guinea, Peru and Papua New Guinea. PTT chief executive Kongkrapan Intarajang called the agreements a step in PTT's aim to become a global LNG player.",
+       "Venture Global says it is developing carbon capture and sequestration at each of its LNG plants, which ties these volumes to Gulf Coast storage permitting."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Deliveries start in 2030 for PetroChina and PTT and in 2031 for Marubeni. The companies have not said which plant will supply them. Venture Global shares were up 0.35% at $11.41 in premarket trading on Dec 24, Benzinga reported."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Venture Global release via Business Wire, Dec 22, 2026",
+      "url": "https://www.morningstar.com/news/business-wire/20261222497665/venture-global-and-ptt-announce-20-year-lng-sales-and-purchase-agreement"
+     },
+     {
+      "name": "World Oil, Dec 15, 2026",
+      "url": "https://www.worldoil.com/news/2026/12/15/venture-global-signs-20-year-lng-supply-deal-with-petrochina/"
+     },
+     {
+      "name": "Enerdata, Dec 9, 2026",
+      "url": "https://www.enerdata.net/publications/daily-energy-news/papua-lng-will-supply-900-ktyear-lng-over-15-years-marubeni-japan.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "lane": "Water",
+   "headline": "Thailand asks Myanmar to suspend at least 50 mines and bans mining chemical exports over arsenic in border rivers",
+   "text": "Thailand has identified at least 50 mines it blames for toxic runoff and asked Myanmar to consider suspending them for at least six months, AP reported Dec 23. It banned exports to Myanmar of ammonium nitrate, ammonium sulfate, oxalic acid and sulfuric acid used in mining. In November it cut tap water to 14 villages after arsenic in the Sai River tested several times above the limit, and its fisheries department warned against eating about 10 kinds of fish and shellfish from border rivers.",
+   "use": [
+    {
+     "who": "Magnet buyers",
+     "text": "China imported about $6.2 billion of rare earths from Myanmar from 2017 to October 2026, AP reported. Ask suppliers where heavy rare earths are mined."
+    },
+    {
+     "who": "Water utilities",
+     "text": "Thailand is drilling deep wells in Mae Sai for 14 villages. Joint Thai and Myanmar sampling at 12 sites is set for December or January."
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via WSB-TV, Dec 23, 2026",
+     "url": "https://www.wsbtv.com/news/world/thailand-acts-curb/2MSTAUL7NU4PXHXIFXDXKEYIO4/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Stimson has mapped more than 600 rare earth mines in Myanmar, and nearly 80% of those set up since 2022 are in Kachin State. In July it reported new mines in territory held by the Ta'ang National Liberation Army in Shan State, near the Chinese border.",
+       "In November tap water in Mae Sai tested at 30 times the safe arsenic limit and untreated Sai River water at 25 times the drinking standard, Al Jazeera reported. On Nov 24 Deputy Prime Minister Yodchanan Wongsawat asked Myanmar to close suspect mines for six months, the Nation reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "A Thailand Science Research and Innovation team found the share of riverbed sediment above the arsenic standard rose from about 29% to 82%. Almost 98% of surface water met the standard in 2008 and 2009; in 2025 and 2026, 29% exceeded it.",
+       "Thorium markers attributed 32% to 33% of the signal on the Sai and 39% to 50% on the Kok to rare earth sources, with the rest from gold or sulphide ore. Myanmar supplied at least 60% of China's rare earth imports from 2017 to 2024, and its exports peaked at $1.4 billion in 2023, Stimson found."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "More than 20,000 households in northern Thailand were put on alternative clean water supplies, Al Jazeera reported. Laos reported arsenic above safe standards in Mekong samples near Vientiane in early December, AP said. Upstream, China's magnet supply chain draws on Myanmar's heavy rare earth ores.",
+       "Officials found arsenic in the urine of 17 of 177 people tested in October in Nong Khai province, on the Laos border, Al Jazeera reported. Thailand's Department of Groundwater Resources is drilling deep wells in Mae Sai to supply 14 villages, the Nation reported."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Joint monitoring at 12 sites, six per country, is provisionally set to start in December 2026 or January 2027. Thailand and China plan a laboratory at Mae Fah Luang University in Chiang Rai."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Nation Thailand, Nov 26, 2026",
+      "url": "https://www.nationthailand.com/news/policy/40073968"
+     },
+     {
+      "name": "Al Jazeera, Nov 18, 2026",
+      "url": "https://www.aljazeera.com/news/2026/11/18/arsenic-pollution-linked-to-myanmar-mining-prompts-water-alert-in-thailand"
+     },
+     {
+      "name": "Stimson Center, July 20, 2026",
+      "url": "https://stimson.org/2026/rare-earth-mining-in-myanmar-expands-to-tnla-held-territory/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pge",
+   "lane": "Projects",
+   "headline": "EIB lends PGE PLN 650 million for two Polish battery sites totalling 713 MW at Żarnowiec and Gryfino",
+   "text": "The European Investment Bank agreed to lend PLN 650 million, about €150 million, to PGE for batteries at Żarnowiec, 313 MW and up to 1,020 MWh, and Gryfino, up to 400 MW and at least 800 MWh, the bank and PGE said Dec 23. Both hold long term contracts for difference and are due to finish in 2027 and 2028. PGE targets 18 GWh of storage by 2035.",
+   "use": [
+    {
+     "who": "Developers",
+     "text": "Both sites had long term contracts before the EIB debt. That order is what a public lender backed here."
+    },
+    {
+     "who": "Grid planners",
+     "text": "The EIB puts yearly throughput at about 492 GWh, close to the use of 270,000 households."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Brussels Times, Dec 25, 2026",
+     "url": "https://www.brusselstimes.com/eu-affairs/2463782/eib-backs-battery-megaprojects-in-poland-to-power-270000-homes-by-2028"
+    }
+   ]
+  },
+  {
+   "id": "arches",
+   "lane": "Regulation",
+   "headline": "US judge orders DOE to restore up to $1.2 billion for California's ARCHES hydrogen hub, finding grants were cut by state politics",
+   "text": "Judge Rita Lin of the Northern District of California ruled Dec 18 that DOE violated equal protection when it ended grants based on the political identity of the recipient's state. ARCHES, one of seven regional hydrogen hubs picked in October 2023, is one of 12 California projects covered, Upstream reported. DOE ended 284 grants worth about $7.5 billion on Oct 1, 2025, and is considering an appeal.",
+   "use": [
+    {
+     "who": "Hydrogen developers",
+     "text": "The order covers California grants only, Industrial Info reported. Hubs elsewhere need their own rulings."
+    },
+    {
+     "who": "Investors",
+     "text": "An appeal to the Ninth Circuit is possible. Treat restored funds as contested until it is settled."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Upstream, Dec 21, 2026",
+     "url": "https://www.upstreamonline.com/energy-transition/us-judge-orders-trump-to-reinstate-1-2-billion-for-california-green-hydrogen-hub/2-1-2092294"
+    },
+    {
+     "name": "Industrial Info Resources, Dec 23, 2026",
+     "url": "https://www.industrialinfo.com/news/article/judge-orders-restoration-of-12-billion-in-funding-to-some-us-clean-energy-projects--365877"
+    },
+    {
+     "name": "Bloomberg Law, Dec 18, 2026",
+     "url": "https://news.bgov.com/litigation/energy-department-must-restore-grants-cut-when-states-voted-blue"
+    }
+   ]
+  },
+  {
+   "id": "edc",
+   "lane": "Markets",
+   "headline": "First Gen's EDC and Japan's Archeda team up on Philippine forest carbon credits under the Joint Crediting Mechanism",
+   "text": "Energy Development Corp., a First Gen unit, signed a memorandum with Archeda, which will provide satellite and AI based forest analytics and MRV, Bilyonaryo reported Dec 26. Projects under the Japan and Philippines Joint Crediting Mechanism come first, with international voluntary standards also explored. Work starts with data readiness and feasibility studies.",
+   "use": [
+    {
+     "who": "Credit buyers",
+     "text": "Japanese companies are the target market. No volumes, prices or sites are set yet."
+    },
+    {
+     "who": "Project developers",
+     "text": "Buyers increasingly want measured, transparent monitoring. Digital MRV is now part of the pitch."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bilyonaryo, Dec 26, 2026",
+     "url": "https://bilyonaryo.com/lopez-led-edc-eyes-japanese-foreign-carbon-market-with-archeda/"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "name": "Shoichi Ishii",
+   "role": "Program director, Cross-ministerial Strategic Innovation Promotion Program",
+   "text": "Called the subsea network built for the rare earth survey a game changer and said results will be shared with the United States.",
+   "source": {
+    "name": "Kyodo via Japan Today, Dec 24, 2026",
+    "url": "https://japantoday.com/category/tech/deepwater-tech-may-find-use-beyond-rare-earth-mining-off-remote-japan-isle"
+   }
+  },
+  {
+   "name": "Mike Sabel",
+   "role": "Chief executive, Venture Global",
+   "text": "Called Japan one of the company's most important trading partners and said demand for reliable supply positions it to expand its reach.",
+   "source": {
+    "name": "Benzinga, Dec 24, 2026",
+    "url": "https://www.benzinga.com/news/26/12/64426862/venture-global-locks-in-20-year-lng-deal-with-japans-marubeni"
+   }
+  },
+  {
+   "name": "Dariusz Lubera",
+   "role": "President of the management board, PGE",
+   "text": "Said PGE aims to reach 18 GWh of energy storage capacity by 2035.",
+   "source": {
+    "name": "Brussels Times, Dec 25, 2026",
+    "url": "https://www.brusselstimes.com/eu-affairs/2463782/eib-backs-battery-megaprojects-in-poland-to-power-270000-homes-by-2028"
+   }
+  }
+ ],
+ "research": [
+  {
+   "title": "Arsenic and rare earth signatures in the Kok and Sai rivers",
+   "by": "Thailand Science Research and Innovation team led by Tanapon Phenrat",
+   "date": "Nov 2026",
+   "text": "Across 227 water samples in 26 rounds, riverbed sediment above the arsenic standard rose from about 29% to 82%. Thorium markers tied a third to a half of the signal to rare earth mining and the rest to gold or sulphide ore.",
+   "url": "https://www.nationthailand.com/news/policy/40073968"
+  },
+  {
+   "title": "Rare Earth Mining in Myanmar Expands to TNLA-Held Territory",
+   "by": "Steve Ross and Regan Kwan, Stimson Center",
+   "date": "July 20, 2026",
+   "text": "Maps more than 600 rare earth mines in Myanmar and at least 12 new ones in Mantong Township, Shan State. Finds Myanmar supplied at least 60% of China's rare earth imports from 2017 to 2024 and flags acidic, contaminated rivers near mines.",
+   "url": "https://stimson.org/2026/rare-earth-mining-in-myanmar-expands-to-tnla-held-territory/"
+  },
+  {
+   "title": "Congo's cobalt ban: the limits of export leverage",
+   "by": "Veer Puri, Observer Research Foundation",
+   "date": "Dec 24, 2026",
+   "text": "Argues Congo's export halt holds back supply rather than removing it, so prices should fall when cobalt piled up inside the country is released. Congo exported 61,441 tonnes in the first nine months of 2026 against more than 145,000 in the same period of 2024.",
+   "url": "https://orfonline.org/expert-speak/congo-s-cobalt-ban-the-limits-of-export-leverage"
+  }
+ ],
+ "calendar": [],
+ "calendar_sources": [],
+ "social": {
+  "kicker": "Morning: the nexus",
+  "format": "timeline",
+  "timeline": [
+   {
+    "when": "Feb 2",
+    "what": "50 day seabed mud trial begins"
+   },
+   {
+    "when": "FY2027",
+    "what": "¥20.52B for Chikyu recovery tests"
+   },
+   {
+    "when": "FY2030",
+    "what": "Full extraction chain tested"
+   },
+   {
+    "when": "FY2031",
+    "what": "Commercial production target"
+   }
+  ],
+  "headline": "Japan sets ¥370B to mine seabed rare earths",
+  "points": [
+   "¥370B over five years",
+   "Mud lifted from about 6,000 m",
+   "Commercial output in FY2031"
+  ],
+  "watch": "Who wins the vessel and refinery contracts.",
+  "caption": "Japan will spend ¥370 billion, about $2.3 billion, to mine rare earth mud from 6,000 m under the Pacific by 2031.\n\nThe Cabinet approved ¥20.52 billion for year one on Dec 25, Reuters reported. China's magnet exports to Japan fell 34.5% in November.\n\nA 50 day trial starts Feb 2.\n\nTrack the project at carbonenergynexus.com\n\n#RareEarths #CriticalMinerals #Japan #DeepSea #SupplyChain"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "number",
+   "stat": {
+    "value": "60 Mt",
+    "label": "LNG that PetroChina, PTT and Marubeni agreed to buy from Venture Global over 20 years, signed in nine days."
+   },
+   "headline": "Venture Global signs third Asian LNG deal in 9 days",
+   "points": [
+    "Marubeni: 1 Mt a year from 2031",
+    "PTT: 1 Mt a year from 2030",
+    "PetroChina: 1 Mt a year from 2030"
+   ],
+   "watch": "Prices and the supplying plant were not disclosed.",
+   "caption": "60 million tonnes of US LNG over 20 years: that is what PetroChina, PTT and Marubeni signed for with Venture Global in nine days.\n\nMarubeni's deal, announced Dec 23, starts in 2031 at 1 million tonnes a year. PTT and PetroChina start in 2030.\n\nNo prices were disclosed.\n\nFull brief: carbonenergynexus.com\n\n#LNG #NaturalGas #Japan #Thailand #EnergyTrade"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "quote",
+   "quote": {
+    "text": "I asked them to close the mines for six months.",
+    "who": "Yodchanan Wongsawat",
+    "role": "Deputy Prime Minister of Thailand, Nov 24"
+   },
+   "headline": "Thailand presses Myanmar over arsenic in rivers",
+   "points": [
+    "At least 50 mines identified",
+    "Mining chemical exports banned",
+    "Tap water cut to 14 villages"
+   ],
+   "watch": "Joint Thai and Myanmar river sampling at 12 sites.",
+   "caption": "Who pays when mines upstream pollute a river?\n\nThailand has named at least 50 mines in Myanmar and asked for a six month halt, AP reported Dec 23. It also banned exports of mining chemicals to Myanmar.\n\nArsenic in the Sai River forced tap water cuts to 14 villages in November.\n\nWhy it matters for capital and water: carbonenergynexus.com\n\n#Water #RareEarths #Thailand #Mining #Arsenic"
+  }
+ },
+ "minerals": {
+  "intro": "Japan budgets ¥370 billion for seabed rare earths as heavy rare earth prices ease outside China, Shanghai copper heads for a weekly gain on tight supply, Glencore studies a 28,000 tonne cobalt metal plant in Congo, aluminium slides and Malaysia holds its deadline on a rare earth mine.",
+  "items": [
+   {
+    "symbol": "Nd",
+    "name": "Rare earths",
+    "headline": "Dysprosium slips $7 outside China as Japan earmarks ¥370 billion for seabed rare earths",
+    "text": "SMM put dysprosium oxide FOB at $276 to $328 per kg on Dec 24, down $7 on the week, and terbium metal at $1,413 to $1,477, also down $7. Pr-Nd oxide held at $111 to $130 FOB. Japan plans commercial seabed output from fiscal 2031, Reuters reported Dec 25.",
+    "sources": [
+     {
+      "name": "SMM, Dec 24, 2026",
+      "url": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review"
+     },
+     {
+      "name": "Reuters via IDN Financials, Dec 25, 2026",
+      "url": "https://www.idnfinancials.com/news/73757/japan-earmarks-370-billion-yen-for-rare-earth-mining-project"
+     }
+    ]
+   },
+   {
+    "symbol": "Cu",
+    "name": "Copper",
+    "headline": "Shanghai copper rises 0.94% to 92,200 yuan and heads for a 1.5% weekly gain",
+    "text": "Anglo American extended the suspension at Chile's Los Bronces by 15 business days after discharges into a nearby river, Reuters reported Dec 25. SHFE warrant stocks fell 36.5% in a week to 8,519 tonnes, and the Yangshan premium touched its record $500 a tonne. Shanghai spot premiums averaged 4,150 yuan, SMM said. The LME reopens Dec 29.",
+    "sources": [
+     {
+      "name": "Business Recorder (Reuters), Dec 25, 2026",
+      "url": "https://www.brecorder.com/news/40455286"
+     },
+     {
+      "name": "SMM, Dec 25, 2026",
+      "url": "https://news.metal.com/newscontent/KIF3YRVLTLPLAAS6MZHXSNT3KFLVPHU7TCDMW5A-year-end-available-supplies-continue-to-tighten-shanghai-spot-copper-premiums-surpass-4000-yuanmt-smm-shanghai-spot-copper"
+     }
+    ]
+   },
+   {
+    "symbol": "Co",
+    "name": "Cobalt",
+    "headline": "Glencore studies a Mutanda cobalt metal plant aiming for 28,000 tonnes a year by 2028",
+    "text": "Glencore is studying converting a copper processing facility at Mutanda in Lualaba into a standalone cobalt metal plant, restarting at about 5,000 tonnes a year in late 2027, Bloomberg reported Dec 23. Congo suspended cobalt exports on Nov 30 and plans to reassess four months after the halt took effect.",
+    "sources": [
+     {
+      "name": "SMM (Bloomberg), Dec 24, 2026",
+      "url": "https://news.metal.com/newscontent/JCAQDO77X2VPWEFDKQU2DMJGUX7BWOSAF3A7TEI-glencore-studies-cobalt-metal-production-in-the-drc-targeting-28000-tonnes-a-year-by-2028"
+     }
+    ]
+   },
+   {
+    "symbol": "Al",
+    "name": "Aluminium",
+    "headline": "Shanghai aluminium falls 2.52% to 18,200 yuan, heading for a weekly loss of over 4%",
+    "text": "Rising warrant stocks and Chinese inventories weighed, and the LME tightened its rules for the fourth time in a month, Reuters reported Dec 25. In Shanghai nickel fell 1.23% and tin 0.83%, while zinc rose 0.35%.",
+    "sources": [
+     {
+      "name": "Business Recorder (Reuters), Dec 25, 2026",
+      "url": "https://www.brecorder.com/news/40455286"
+     }
+    ]
+   },
+   {
+    "symbol": "§",
+    "name": "Minerals policy",
+    "headline": "Malaysia keeps a Jan 13 deadline for comments on a 1,863 hectare rare earth mine in Johor",
+    "text": "The Department of Environment turned down a 60 day extension sought in 605 requests for Teras Galian's ionic clay project in Labis and Bekok, Segamat, IBTimes reported Dec 25. The environmental assessment stays on display until Dec 29.",
+    "sources": [
+     {
+      "name": "IBTimes, Dec 25, 2026",
+      "url": "https://mx.ibtimes.com/johor-rare-earth-mine-feedback-deadline-8934"
+     }
+    ]
+   }
+  ]
+ },
+ "innovation": [
+  {
+   "name": "Subsea robot network for seabed rare earth and CO2 surveys",
+   "org": "Japan's SIP ocean program (JAMSTEC) with private survey partners",
+   "kind": "Academia and private",
+   "date": "Dec 24, 2026",
+   "text": "Autonomous underwater vehicles talk to each other by sound, fix their position off small Edokko Mark I landers and dock at a deep sea terminal to recharge, so surveys can run for months without a surface ship. The team sees uses in monitoring CO2 storage in basalt.",
+   "url": "https://japantoday.com/category/tech/deepwater-tech-may-find-use-beyond-rare-earth-mining-off-remote-japan-isle"
+  },
+  {
+   "name": "MARVEL microreactor reaches criticality",
+   "org": "Idaho National Laboratory, US Department of Energy",
+   "kind": "Academia",
+   "date": "Dec 17, 2026",
+   "text": "The 85 kW thermal, 10 kW electric reactor, cooled by sodium potassium, went critical after six years of work. It is INL's first new research reactor in more than five decades and will serve as a test bed for industry microreactor designs.",
+   "url": "https://inl.gov/news-release/a-new-reactor-comes-to-life-the-energy-departments-microreactor-marvel-achieves-criticality-at-inl/"
+  },
+  {
+   "name": "Silicon anode maker raises Series B to expand output",
+   "org": "Sichuan Wuke Jinsi New Materials Technology",
+   "kind": "Private",
+   "date": "Dec 2026",
+   "text": "Raised 300 million yuan, about $44.9 million, from Shanda Investment and Chang'an Huitong for capacity and next generation materials. It says it runs a thousand tonne line and has a pilot line for pre-magnesiated silicon oxide.",
+   "url": "https://app.dealroom.co/news/note/wuke-jinsi-raises-44-9m-to-scale-silicon-battery-anode-output"
+  },
+  {
+   "name": "AI model to monitor reactor cores where sensors cannot reach",
+   "org": "University of Illinois Urbana-Champaign",
+   "kind": "Academia",
+   "date": "Dec 15, 2026",
+   "text": "A team led by Syed Bahauddin Alam combines available measurements with operating conditions to estimate core conditions in real time. Published in Nature Communications with NRC support.",
+   "url": "https://www.ans.org/news/step-1797371897/"
+  }
+ ],
+ "tracker": [
+  {
+   "name": "Broadwing Energy Center",
+   "where": "Decatur, Illinois",
+   "type": "400 MW gas power and steam with carbon capture and Class VI storage",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Kiewit has full notice to proceed as EPC contractor with Mitsubishi turbines and capture equipment; more than 90% capture and over 2 Mt a year stored at ADM's wells; about 650 construction jobs (ENR, Dec 14). EPA hearing on more ADM Class VI wells Jan 12",
+   "url": "https://www.broadwingenergy.com/",
+   "source": {
+    "name": "ENR, Dec 14, 2026",
+    "url": "https://www.enr.com/articles/64535-kiewit-to-proceed-on-first-us-utility-scale-gas-power-plant-with-carbon-capture"
+   }
+  },
+  {
+   "name": "Northern Lights Phase II",
+   "where": "Norway",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Seven industrial customers in four countries; Yara Sluiskil chain inaugurated Sept 7; expanding to more than 5 Mt/yr; Equinor CEO said Nov 24 that capture delays leave little CO2 for new storage contracts",
+   "source": {
+    "name": "Briefs Finance, Nov 24, 2026",
+    "url": "https://briefs.co/news/equinor-flags-ccs-bottleneck-not-enough-captured-co2-to-sign"
+   },
+   "url": "https://norlights.com/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Porthos",
+   "where": "Netherlands",
+   "type": "Transport and storage",
+   "stage": 6,
+   "last": "Maximum budget raised to €1.7 billion from €1.3 billion; finish end 2027 at the earliest, operation likely 2028 (Nov 19)",
+   "source": {
+    "name": "Porthos, Nov 19, 2026",
+    "url": "https://www.porthosco2.nl/en/longer-project-duration-leads-to-higher-porthos-project-budget/"
+   },
+   "url": "https://www.porthosco2.nl/en/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Pathways CCS",
+   "where": "Alberta, Canada",
+   "type": "Capture, pipeline, storage",
+   "stage": 3,
+   "last": "Carney's Dec 3 Net-Zero Action Agenda video cited Pathways; the Major Projects Office credits the strategy with 16 Mt a year of cuts by 2045 and the CCS project with about 6 Mt a year stored by 2035; definitive agreements still not announced",
+   "source": {
+    "name": "EnergyNow, Dec 3, 2026",
+    "url": "https://energynow.ca/2026/12/carney-releases-climate-action-plan-says-canada-can-build-major-energy-projects-while-cutting-greenhouse-gas-emissions-summary-watch-his-forward-guidance-video/"
+   },
+   "url": "https://oilsandsalliance.ca/pathways-project/carbon-capture-and-storage-ccs/",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Havstjerne",
+   "where": "Norwegian North Sea",
+   "type": "Storage",
+   "stage": 3,
+   "last": "SLB and OneSubsea selected for engineering as it advances toward FID, Aug 25",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/topics/energy-transition/carbon-capture"
+   },
+   "url": "https://harbourenergy.com/operations/ccs/norway",
+   "sector": "Carbon storage"
+  },
+  {
+   "name": "Cape Station",
+   "where": "Beaver County, Utah",
+   "type": "Enhanced geothermal power",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "DOE financing office offered a conditional loan of up to $4.8 billion on Dec 16 ($4.3 billion principal plus up to $500 million capitalized interest) for a 400 MW phase and an optional 600 MW phase Fervo must elect by Sept 30, 2027; shares rose 23.9% intraday to $16.72",
+   "url": "https://fervoenergy.com/",
+   "source": {
+    "name": "Fervo Energy release, SEC Form 8-K, Dec 16, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/exhibit991pressrelease1216.htm"
+   }
+  },
+  {
+   "name": "Project Obsidian",
+   "where": "Central Oregon",
+   "type": "Superhot geothermal power",
+   "sector": "Geothermal",
+   "stage": 4,
+   "last": "Google signed a 50 MW power purchase agreement Nov 17; power as early as 2030, with room for 250 MW or more",
+   "url": "https://www.quaise.com/news/quaise-energy-signs-50-mw-geothermal-power-purchase-agreement-with-google",
+   "source": {
+    "name": "Bend Bulletin, Nov 17, 2026",
+    "url": "https://bendbulletin.com/2026/11/17/google-to-use-geothermal-power-from-newberry-caldera-to-power-data-centers/"
+   }
+  },
+  {
+   "name": "Tampere e-methane plant",
+   "where": "Tampere, Finland",
+   "type": "E-methane from renewable hydrogen and biogenic CO2",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID reached; more than €300 million, about 190 GWh a year of e-methane, completion scheduled for 2029",
+   "url": "https://ren-gas.com/",
+   "source": {
+    "name": "Hydrogen Central, Nov 21, 2026",
+    "url": "https://hydrogen-central.com/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/"
+   }
+  },
+  {
+   "name": "Long Mott Generating Station",
+   "where": "Seadrift, Texas",
+   "type": "Advanced nuclear, four Xe-100 reactors for power and steam",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC construction permit issued Nov 9 for up to 320 MWe, one of three advanced reactor permits the NRC counted for 2026 (Dec 23); Dow has not taken FID",
+   "url": "https://www.energy.gov/ne/articles/dow-x-energy-receive-construction-permit-advanced-nuclear-project-texas",
+   "source": {
+    "name": "NRC release 26-086, Dec 23, 2026",
+    "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+   }
+  },
+  {
+   "name": "Niron Magnetics Dothan complex",
+   "where": "Dothan, Alabama",
+   "type": "Rare earth free iron nitride permanent magnets",
+   "sector": "Minerals",
+   "stage": 1,
+   "last": "$1.8 billion plan announced Nov 24: construction from 2028, 10,000 t a year from 2029, about 700 jobs",
+   "url": "https://nironmagnetics.com/",
+   "source": {
+    "name": "SMM, Nov 24, 2026",
+    "url": "https://news.metal.com/newscontent/PTPRQ6R6P24ZTJUYAYRDDWZKBP6GXOWHP246CRI-niron-magnetics-to-build-18bn-alabama-rare-earth-free-magnet-facility"
+   }
+  },
+  {
+   "name": "Acorn CCS",
+   "where": "North east Scotland",
+   "type": "CO2 transport and storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "UK plan of Dec 17 ends new state capital for further CCS clusters; government says it will keep working with Acorn on loans or equity. £200M of grants had already moved to loans. EnEarth deal for Storegga's 30% stake still due by end 2026",
+   "url": "https://theacornproject.uk/",
+   "source": {
+    "name": "Press and Journal, Dec 17, 2026",
+    "url": "https://www.pressandjournal.co.uk/fp/politics/7177651/acorn-project-carbon-capture-10-year-plan/"
+   }
+  },
+  {
+   "name": "Quest CCS",
+   "where": "Near Edmonton, Alberta",
+   "type": "Capture from hydrogen production and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "More than 10 Mt stored since 2015; a second study, in Geophysical Research Letters by ETH Zurich and Los Alamos, links M4.1 and M4.3 quakes in April and May 2026 to injection (Dec 1)",
+   "url": "https://www.shell.ca/en_ca/about-us/projects-and-sites/quest-carbon-capture-and-storage-project.html",
+   "source": {
+    "name": "Carbon Herald, Dec 1, 2026",
+    "url": "https://carbonherald.com/seismologists-link-alberta-earthquakes-to-carbon-storage-project/"
+   }
+  },
+  {
+   "name": "Clearwater lithium brine",
+   "where": "Near Olds, Alberta",
+   "type": "Direct lithium extraction from Leduc brine",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Alberta set a brine lithium royalty framework on Dec 17: two years royalty free, then 1%, 5% and a default 9% from year nine; E3 welcomed it. Phase 3 of the demonstration began in November; named an EU strategic project Dec 8",
+   "url": "https://www.e3lithium.ca/",
+   "source": {
+    "name": "Red Deer Advocate, Dec 18, 2026",
+    "url": "https://reddeeradvocate.com/2026/12/18/province-brings-in-new-lithium-royalty-rate-to-boost-industry/"
+   }
+  },
+  {
+   "name": "Castellón green hydrogen plant",
+   "where": "Castellón, Spain",
+   "type": "25 MW electrolyser for refinery hydrogen",
+   "sector": "Hydrogen",
+   "stage": 7,
+   "last": "Started operating Nov 27; about 2,800 t of hydrogen a year, 23,000 t CO2 avoided, €15 million IDAE support",
+   "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery",
+   "source": {
+    "name": "bp, Nov 27, 2026",
+    "url": "https://www.bp.com/press-and-publications/press-releases/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery"
+   }
+  },
+  {
+   "name": "Paducah Laser Enrichment Facility",
+   "where": "Paducah, Kentucky",
+   "type": "Laser uranium enrichment and re-enrichment of depleted uranium tails",
+   "sector": "Power",
+   "stage": 4,
+   "last": "NRC licence issued Nov 30 after a 16 month review, two months early and about twice as fast as comparable past reviews (NRC year end summary, Dec 23); Cameco offtake signed; production targeted for 2030; FID pending",
+   "url": "https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/new-fuel-cycle-facility-licensing/global-laser-enrichment-facility-licensing",
+   "source": {
+    "name": "NRC release 26-086, Dec 23, 2026",
+    "url": "https://www.nrc.gov/about-nrc/news-releases/2026/26-086"
+   }
+  },
+  {
+   "name": "White Mesa heavy rare earth circuits",
+   "where": "Blanding, Utah",
+   "type": "Dysprosium and terbium oxide separation",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "Energy Fuels agreed Dec 21 to buy about 1,048 t of monazite arriving early 2027, with intermediate processing from mid 2027 (SMM, Dec 24); uranium campaign of up to 1 Mlb under way; commercial Dy and Tb circuits due early 2028",
+   "url": "https://energyfuels.com/white-mesa-mill",
+   "source": {
+    "name": "SMM, Dec 24, 2026",
+    "url": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review"
+   }
+  },
+  {
+   "name": "Coso geothermal complex",
+   "where": "Inyo County, California",
+   "type": "Geothermal power, with EGS expansion potential",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Ormat agreed to buy it for $290 million base price (8-K, Dec 2); about 105 MW net in 2025; earnout of $200,000 per MW of EGS operating by 2035; FERC and antitrust approvals pending",
+   "url": "https://www.ormat.com/about-us",
+   "source": {
+    "name": "Ormat Technologies 8-K via SEC, Dec 2, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001296445/000143774926038675/ora20261202_8k.htm"
+   }
+  },
+  {
+   "name": "Darlington New Nuclear Project",
+   "where": "Clarington, Ontario, Canada",
+   "type": "Four BWRX-300 small modular reactors, 1,200 MW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "Under construction since 2025; OPG is revising the end 2030 grid date for unit one and launched Origin Nuclear on Dec 3 to export its SMR expertise to the UK and Poland",
+   "url": "https://www.opg.com/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor",
+   "source": {
+    "name": "World Nuclear News, Dec 3, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs"
+   }
+  },
+  {
+   "name": "Loch Kemp Storage",
+   "where": "Scotland, UK",
+   "type": "Pumped storage hydro",
+   "stage": 4,
+   "last": "Up to 600 MW; one of three Statera pumped hydro schemes, totalling 1.6 GW and 24.4 GWh, given final Ofgem cap and floor approval Dec 4",
+   "source": {
+    "name": "ESS News, Dec 4, 2026",
+    "url": "https://www.ess-news.com/2026/12/04/uk-cap-and-floor-for-ldes-projects-approved-includes-18-hour-bess-project/"
+   },
+   "url": "https://lochkempstorage.co.uk/",
+   "sector": "Power"
+  },
+  {
+   "name": "Tanbreez rare earth project",
+   "where": "Southern Greenland",
+   "type": "Rare earth mine",
+   "stage": 4,
+   "last": "Mining and closure plans approved in October; pilot plant of about 500 kg an hour completed Dec 4, with first concentrate to offtakers planned in Q1 2027",
+   "source": {
+    "name": "Wisevoter, Dec 4, 2026",
+    "url": "https://wisevoter.com/world/2026/12/04/critical-metals-tanbreez-rare-earth-pilot-plant"
+   },
+   "url": "https://criticalmetalscorp.com/about-us/",
+   "sector": "Minerals"
+  },
+  {
+   "name": "Vicuña Stage 1",
+   "where": "San Juan, Argentina, at the Chile border",
+   "type": "Copper and gold mine, 175,000 t a day mill",
+   "sector": "Minerals",
+   "stage": 5,
+   "last": "BHP and Lundin took FID Dec 3 at $8.7 billion; about 300,000 t a year of copper equivalent; first production targeted for the second half of 2030",
+   "url": "https://lundinmining.com/operations/vicuna/",
+   "source": {
+    "name": "Global Mining Review, Dec 3, 2026",
+    "url": "https://www.globalminingreview.com/mining/03122026/bhp-approves-vicua-stage-1-copper-project-and-investment/"
+   }
+  },
+  {
+   "name": "Hunter Valley Hydrogen Hub",
+   "where": "Kooragang Island, New South Wales",
+   "type": "50 MW electrolyser feeding an ammonia plant",
+   "sector": "Hydrogen",
+   "stage": 6,
+   "last": "Under construction since the July FID; A$150 million National Reconstruction Fund loan secured Dec 3; about 4,700 t of hydrogen a year from early 2029",
+   "url": "https://www.orica.com/about-us/locations/global-major-sites/kooragang-island/hunter-valley-hydrogen-project",
+   "source": {
+    "name": "Grafa, Dec 3, 2026",
+    "url": "https://grafa.com/en/news/australia/orica-secures-150m-loan-for-hydrogen-project"
+   }
+  },
+  {
+   "name": "SMECI geothermal plant",
+   "where": "Christine, Texas",
+   "type": "Geopressured geothermal power and storage, 3 MW",
+   "sector": "Geothermal",
+   "stage": 7,
+   "last": "Selling power since Q2 2026; water loss cut from 8.8% to under 5%, goal below 2%; not yet profitable; next project 100 MW (Fortune, Dec 5)",
+   "url": "https://www.sagegeosystems.com/",
+   "source": {
+    "name": "Fortune, Dec 5, 2026",
+    "url": "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+   }
+  },
+  {
+   "name": "American Centrifuge Plant expansion",
+   "where": "Piketon, Ohio",
+   "type": "Uranium enrichment (LEU and HALEU) centrifuge cascades",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First new centrifuge shipped from Oak Ridge in November; on Dec 7 Centrus targeted up to 96 cascades by 2033 and raised capital guidance to $500M to $650M; first new capacity due 2029",
+   "url": "https://investors.centrusenergy.com/node/20536",
+   "source": {
+    "name": "Wisevoter, Dec 7, 2026",
+    "url": "https://wisevoter.com/world/us/2026/12/07/centrus-energy-accelerates-uranium-enrichment-expansion"
+   }
+  },
+  {
+   "name": "Phalaborwa rare earths",
+   "where": "Limpopo, South Africa",
+   "type": "NdPr oxide from phosphogypsum stacks",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Prefeasibility study Dec 9: 14.1 year life, 1,629 t a year of NdPr oxide, 68% EBITDA margin; definitive study targeted for H2 2027",
+   "url": "https://www.rainbowrareearths.com/project/phalaborwa",
+   "source": {
+    "name": "Mining.com.au, Dec 9, 2026",
+    "url": "https://mining.com.au/phalaborwa-rare-earths-study-delivers-strong-margins"
+   }
+  },
+  {
+   "name": "Nolans rare earths",
+   "where": "Northern Territory, Australia",
+   "type": "NdPr oxide mine and processing plant",
+   "sector": "Minerals",
+   "stage": 6,
+   "last": "FID taken in May 2026; earthworks awarded to Q H & M Birt, starting January 2027 against an earlier Q4 2026 target (SMM, Dec 24); named an EU strategic project on Dec 8; A$1.2 billion of Australian public funding",
+   "url": "https://australiasnorthernterritory.com.au/invest/investment-opportunities/minerals/nolans-rare-earths-project",
+   "source": {
+    "name": "SMM, Dec 24, 2026",
+    "url": "https://news.metal.com/newscontent/ZCHYV6GEBT3HVHMFFD2BNNPTGUX3W4FM5NC5FBI-dysprosium-and-terbium-prices-cut-japan-plans-commercial-mining-of-deep-sea-rare-earth-mud-by-2031-smm-rare-earth-ex-china-weekly-review"
+   }
+  },
+  {
+   "name": "T-HYNET electrolyser",
+   "where": "Tarragona, Spain",
+   "type": "150 MW alkaline electrolyser for refinery and e-methanol hydrogen",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "FID mid November on about €400 million; thyssenkrupp nucera signed Dec 11 to supply the electrolyser modules; more than 22,000 t of hydrogen a year, start up planned from 2028",
+   "url": "https://www.repsol.com/en/about-us/our-operations/industrial/renewable-hydrogen/t-hynet/index.cshtml",
+   "source": {
+    "name": "ad hoc news, Dec 11, 2026",
+    "url": "https://ad-hoc-news.de/boerse/news/corporate-news/repsol-stock-tarragona-hydrogen-project-moves-to-delivery/70666289"
+   }
+  },
+  {
+   "name": "He Dreiht offshore wind farm",
+   "where": "German North Sea",
+   "type": "960 MW offshore wind, 64 turbines, built without state support",
+   "sector": "Power",
+   "stage": 7,
+   "last": "Inaugurated Sept 17 and feeding the grid; Apple disclosed Dec 8 a long term deal for 100 MW, its first offshore wind purchase; full operation expected 2027",
+   "url": "https://www.enbw.com/company/topics/wind-power/our-offshore-wind-farms/he-dreiht/",
+   "source": {
+    "name": "offshoreWIND.biz, Dec 10, 2026",
+    "url": "https://offshorewind.biz/2026/12/10/apple-forays-into-offshore-wind-power-with-new-offtake-agreement-in-germany"
+   }
+  },
+  {
+   "name": "Penly EPR2 (EPR2 phase 1)",
+   "where": "Penly, Seine-Maritime, France",
+   "type": "First pair of six EPR2 pressurised water reactors, with Gravelines and Bugey to follow",
+   "sector": "Power",
+   "stage": 5,
+   "last": "EDF board took FID on six EPR2 reactors Dec 10, subject to EU state aid approval and the 2027 finance law; first concrete at Penly March 2029, first unit 2038",
+   "url": "https://www.edf.fr/groupe-edf/produire-une-energie-respectueuse-du-climat/lenergie-nucleaire/nouveau-nucleaire/programme-epr2",
+   "source": {
+    "name": "World Nuclear News, Dec 11, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision"
+   }
+  },
+  {
+   "name": "Protos carbon capture plant",
+   "where": "Ellesmere Port, Cheshire, UK",
+   "type": "Carbon capture on a 49.9 MW energy from waste plant, storage via HyNet North West",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "ABB won the CO2 monitoring contract Dec 11 after Veolia's purification package in October; about 370,000 t a year from 2029",
+   "url": "https://www.protoserf.co.uk/",
+   "source": {
+    "name": "Carbon Herald, Dec 11, 2026",
+    "url": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/"
+   }
+  },
+  {
+   "name": "Terneuzen new nuclear (NEO NL)",
+   "where": "Terneuzen, Zeeland, Netherlands",
+   "type": "Two large reactors of 1,000 to 1,650 MWe each",
+   "sector": "Power",
+   "stage": 2,
+   "last": "Cabinet named Terneuzen the preferred site Dec 11; draft preferred decision in H2 2027; Biervliet residents plan legal action over Westerschelde cooling water",
+   "url": "https://www.neonl.com/",
+   "source": {
+    "name": "World Nuclear News, Dec 11, 2026",
+    "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named"
+   }
+  },
+  {
+   "name": "Wicheeda rare earth project",
+   "where": "Near Prince George, British Columbia, Canada",
+   "type": "Open pit rare earth mine and concentrator",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Named an EU strategic project in December, one of nine in Canada; Defense Metals targets operation in 2030 or 2031 with about 350 workers",
+   "url": "https://www.defensemetals.com/wicheeda-property",
+   "source": {
+    "name": "CBC News, Dec 12, 2026",
+    "url": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573"
+   }
+  },
+  {
+   "name": "Lionheart lithium and geothermal project",
+   "where": "Landau and Frankfurt, Germany",
+   "type": "Geothermal brine lithium extraction, lithium hydroxide plant and geothermal power and heat",
+   "sector": "Minerals",
+   "stage": 6,
+   "last": "Optimised field development plan cuts about €50 million from the €1.476 billion budget; production start kept for H2 2028 (SP Angel, Dec 18). Frankfurt lithium plant civil works began in December; 24,000 t a year of lithium hydroxide",
+   "url": "https://v-er.eu/projects/",
+   "source": {
+    "name": "SP Angel market view via Share Talk, Dec 18, 2026",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-friday-18th-december-2026/"
+   }
+  },
+  {
+   "name": "Nefertiti and Horus battery storage",
+   "where": "Benban and Zafarana, Egypt",
+   "type": "Standalone batteries, 750 MW and 1,500 MWh",
+   "sector": "Power",
+   "stage": 5,
+   "last": "$326 million financing closed with EBRD as lead arranger (Dec 14); 20 year capacity contracts with EETC; commercial operation targeted May 2027",
+   "url": "https://ameapower.com/",
+   "source": {
+    "name": "SolarQuarter, Dec 14, 2026",
+    "url": "https://solarquarter.com/2026/12/14/amea-power-secures-us326-million-financing-for-750-mw-1500-mwh-battery-storage-projects-in-egypt/"
+   }
+  },
+  {
+   "name": "CapCO2mminges",
+   "where": "Haute-Garonne and Hautes-Pyrénées, France",
+   "type": "Cement plant capture, 30 km pipeline and saline aquifer storage",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "First exclusive French CO2 storage exploration permit; public consultation Nov 30 to Feb 19, 2027; 700,000 t a year from 2032, about 14 Mt over 20 years; FID around 2030",
+   "url": "https://www.debatpublic.fr/sites/default/files/2026-07/DECISION_2026_59_CAPCO2MMINGES_1_0.pdf",
+   "source": {
+    "name": "Carbon Herald, Dec 14, 2026",
+    "url": "https://carbonherald.com/frances-landmark-co2-storage-project-targets-14-million-tonnes-as-ccs-momentum-builds/"
+   }
+  },
+  {
+   "name": "Carbon2Business Lägerdorf",
+   "where": "Lägerdorf, Schleswig-Holstein, Germany",
+   "type": "Oxyfuel cement kiln with capture of up to 1.2 Mt CO2 a year",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Won a 15 year carbon contract for difference of up to €1.978 billion on Dec 14, paying from 2033 to 2047; groundbreaking was April 2024; CO2 to go by pipeline to Brunsbüttel for offshore storage",
+   "url": "https://holcim.com/what-we-do/green-operations/ccus/carbon2business",
+   "source": {
+    "name": "Holcim release via AD HOC NEWS, Dec 15, 2026",
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/holcim-awarded-carbon-contract-for-difference-in-germany-advancing-carbon-capture-at-laegerdorf/70675145"
+   }
+  },
+  {
+   "name": "Suso ammonia cracking plant",
+   "where": "Ulsan, South Korea",
+   "type": "10 t a day hydrogen from cracked ammonia for chemicals production",
+   "sector": "Hydrogen",
+   "stage": 5,
+   "last": "ISU Chemical took FID Dec 14; EPC by Hi-Tech Engineering under way; KBR H2ACT technology; commissioning targeted for 2028",
+   "url": "https://kbr.foleon.com/technology/h2-act-unlocking-the-global-hydrogen-economy-through-ammonia-cracking/",
+   "source": {
+    "name": "KBR release via GlobeNewswire, Dec 14, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420511/0/en/isu-chemical-reaches-fid-on-commercial-scale-project-deploying-kbr-s-h2act-ammonia-cracking-technology.html"
+   }
+  },
+  {
+   "name": "East Anglia THREE",
+   "where": "North Sea, about 69 km off Suffolk, UK",
+   "type": "Offshore wind, 1.4 GW",
+   "sector": "Power",
+   "stage": 6,
+   "last": "First power delivered to the UK grid, reported Dec 16; 85 of 95 turbines erected, more than 1.2 GW; owned by ScottishPower Renewables and Masdar",
+   "url": "https://www.iberdrola.com/about-us/power/offshore-wind-energy/east-anglia-hub-offshore-wind-complex/east-anglia-three-offshore-wind-farm",
+   "source": {
+    "name": "Power Technology, Dec 16, 2026",
+    "url": "https://power-technology.com/news/east-anglia-three-first-power-uk-grid"
+   }
+  },
+  {
+   "name": "Viking CCS",
+   "where": "Humber, England, and the Southern North Sea",
+   "type": "CO2 transport and offshore storage, up to 15 Mt a year by 2035",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Now the only planned Humber storage route after NEP shut its Humber pipeline Dec 17; Harbour says grant funding was kept at Budget 2026 and it still targets FID this parliament; no new financing named",
+   "url": "https://www.harbourenergy.com/what-we-do/ccs/",
+   "source": {
+    "name": "Grimsby Live via AOL, Dec 18, 2026",
+    "url": "https://www.aol.co.uk/articles/humber-carbon-capture-project-abandoned-111645000.html"
+   }
+  },
+  {
+   "name": "L10-CCS",
+   "where": "Dutch North Sea",
+   "type": "CO2 storage in depleted gas fields, almost 100 Mt, up to 5 Mt a year",
+   "sector": "Carbon storage",
+   "stage": 4,
+   "last": "Permanent storage permit granted Dec 17 by the Ministry of Climate and Green Growth; first injection targeted for 2030 or 2031, subject to FID and the Aramis network",
+   "url": "https://www.eni.com/en-IT/actions/energy-transition-technologies/carbon-capture-utilization-storage.html",
+   "source": {
+    "name": "Carbon Herald, Dec 18, 2026",
+    "url": "https://carbonherald.com/eni-netherlands-ccus-receives-permanent-co2-storage-permit/"
+   }
+  },
+  {
+   "name": "Trimount Energy Storage",
+   "where": "Everett, Massachusetts",
+   "type": "Battery storage, 700 MW and 2,800 MWh",
+   "sector": "Power",
+   "stage": 4,
+   "last": "20 year state contracts approved Dec 8; Everett approved a $280 million, 20 year payment deal Dec 14; construction after site cleanup due in 2027",
+   "url": "https://www.mass.gov/info-details/everett-battery-project",
+   "source": {
+    "name": "ESS News, Dec 18, 2026",
+    "url": "https://ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project"
+   }
+  },
+  {
+   "name": "Beaver Valley Xe-100 plant",
+   "where": "Shippingport, Pennsylvania",
+   "type": "Up to 12 Xe-100 high temperature gas reactors, 960 MW, beside the existing plant",
+   "sector": "Power",
+   "stage": 2,
+   "last": "Vistra and X-energy signed a joint development agreement Dec 21; on Dec 22 Vistra cleared 12,528.9 MW in PJM's 2029/2030 auction at the $337.83 cap",
+   "url": "https://x-energy.com/xe-100/",
+   "source": {
+    "name": "Vistra 8-K summary, Stock Titan, Dec 22, 2026",
+    "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-fc408d1ebb70.html"
+   }
+  },
+  {
+   "name": "Project Greensand",
+   "where": "Danish North Sea, via Esbjerg",
+   "type": "Offshore CO2 storage in the depleted Nini West field, up to 400,000 t a year, scaling to 4 to 8 Mt",
+   "sector": "Carbon storage",
+   "stage": 7,
+   "last": "Inaugurated September 2026; first cross border delivery of Swiss biogenic CO2 from neustark injected, reported Dec 21",
+   "url": "https://www.ineos.com/sustainability/case-studies/project-greensand/",
+   "source": {
+    "name": "Carbon Herald, Dec 21, 2026",
+    "url": "https://carbonherald.com/neustark-delivers-first-cross-border-swiss-biogenic-co2-to-project-greensand/"
+   }
+  },
+  {
+   "name": "Malmö CO2 Hub",
+   "where": "Port of Malmö, Sweden",
+   "type": "CO2 collection, temporary storage and shipping hub, 1 to 2 Mt a year",
+   "sector": "Carbon storage",
+   "stage": 2,
+   "last": "Named Sweden's first strategic carbon storage project under the Net-Zero Industry Act (Dec 23), capping permitting at 12 months; SEK 31 million from Industriklivet; FID targeted late 2027, operation 2030",
+   "url": "https://nordionenergi.se/",
+   "source": {
+    "name": "Carbon Herald, Dec 23, 2026",
+    "url": "https://carbonherald.com/sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone/"
+   }
+  },
+  {
+   "name": "Bandeira lithium project",
+   "where": "Araçuaí and Itinga, Minas Gerais, Brazil",
+   "type": "Underground spodumene mine and concentrator, 1.3 Mt a year permitted",
+   "sector": "Minerals",
+   "stage": 4,
+   "last": "COPAM approved the state environmental licence Dec 23, effective on gazette publication; take or pay offtakes with Yahua and Grand Chen; project financing still in progress",
+   "url": "https://www.lithiumionic.com/",
+   "source": {
+    "name": "Lithium Ionic release, Dec 23, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427168/0/en/lithium-ionic-announces-environmental-licence-approval-for-the-bandeira-lithium-project-following-conclusion-of-copam-meeting.html"
+   }
+  },
+  {
+   "name": "XGS New Mexico geothermal project",
+   "where": "Near Socorro, New Mexico",
+   "type": "Closed loop geothermal power, 150 MW, supplying Meta's Los Lunas data center via PNM",
+   "sector": "Geothermal",
+   "stage": 2,
+   "last": "Test drilling with Baker Hughes began, reported Dec 22; test well to about 7,500 ft before production wells past 20,000 ft; about $10 million for drilling",
+   "url": "https://www.xgsenergy.com/",
+   "source": {
+    "name": "DCD, Dec 22, 2026",
+    "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/"
+   }
+  },
+  {
+   "name": "Minamitori rare earth mud project",
+   "where": "Off Minamitori Island, Japan, about 6,000 m deep",
+   "type": "Seabed rare earth mud lifting, dewatering at sea and onshore refining",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Five year, ¥370 billion plan to March 2032 reported Dec 25, with ¥20.52 billion approved for FY2027; 50 day trial from Feb 2, 2027; commercial production targeted for FY2031; operators and refinery site not named",
+   "url": "https://www.jamstec.go.jp/sip3/e/themes/",
+   "source": {
+    "name": "Reuters via IDN Financials, Dec 25, 2026",
+    "url": "https://www.idnfinancials.com/news/73757/japan-earmarks-370-billion-yen-for-rare-earth-mining-project"
+   }
+  },
+  {
+   "name": "Mutanda cobalt metal plant",
+   "where": "Lualaba, Democratic Republic of Congo",
+   "type": "Conversion of a copper facility into a standalone cobalt metal plant",
+   "sector": "Minerals",
+   "stage": 2,
+   "last": "Glencore running combined prefeasibility and feasibility studies: about 5,000 t a year from late 2027, rising to 28,000 t by 2028 (Bloomberg, Dec 23)",
+   "url": "https://www.glencore.com/what-we-do/metals-and-minerals/cobalt",
+   "source": {
+    "name": "SMM (Bloomberg), Dec 24, 2026",
+    "url": "https://news.metal.com/newscontent/JCAQDO77X2VPWEFDKQU2DMJGUX7BWOSAF3A7TEI-glencore-studies-cobalt-metal-production-in-the-drc-targeting-28000-tonnes-a-year-by-2028"
+   }
+  }
+ ],
+ "events": [
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "US defense rule bars magnets, tungsten and tantalum from China, Russia, North Korea or Iran; Pentagon plans case-by-case waivers",
+   "where": "United States",
+   "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+  },
+  {
+   "date": "2027-01-01",
+   "when": "Jan 1, 2027",
+   "type": "Minerals",
+   "what": "Zimbabwe's ban on lithium concentrate exports is due to start; a cabinet committee is weighing miners' request for about nine more months",
+   "where": "Zimbabwe",
+   "url": "https://www.channelafrica.co.za/channelafrica/news/zimbabwe-opens-door-to-talks-with-lithium-miners-over-looming-export-ban/"
+  },
+  {
+   "date": "2027-01-04",
+   "when": "Jan 4, 2027 (save reports by Jan 3)",
+   "type": "Carbon",
+   "what": "EU closes the CBAM transitional declarant portal and archives its data; definitive CBAM has applied since Jan 1, 2026",
+   "where": "European Union",
+   "url": "https://www.brusselstimes.com/eu-affairs/2463845/eus-carbon-tracking-portal-to-shut-on-4-january-2027"
+  },
+  {
+   "date": "2027-01-10",
+   "when": "Jan 10, 2027",
+   "type": "Minerals",
+   "what": "China's notice pausing its October 2025 rare earth, battery and graphite anode controls ends unless renewed. Trump said Dec 24 he will sign the US chip bill, and Beijing promised countermeasures",
+   "where": "China and United States",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+  },
+  {
+   "date": "2027-01-12",
+   "when": "Jan 12, 2027 (comments close Jan 24)",
+   "type": "Carbon",
+   "what": "EPA public hearing on draft permits for ADM's additional Class VI wells, storage for the Broadwing plant",
+   "where": "Decatur, Illinois",
+   "url": "https://carbonherald.com/adm-carbon-capture-expansion-advances-as-epa-opens-public-review"
+  },
+  {
+   "date": "2027-01-13",
+   "when": "Jan 13, 2027",
+   "type": "Minerals",
+   "what": "Comments close on the environmental assessment for Teras Galian's 1,863 hectare ionic clay rare earth mine",
+   "where": "Labis and Bekok, Segamat, Johor, Malaysia",
+   "url": "https://mx.ibtimes.com/johor-rare-earth-mine-feedback-deadline-8934"
+  },
+  {
+   "date": "2027-01-15",
+   "when": "January or February 2027 (date not set)",
+   "type": "Carbon",
+   "what": "European Parliament plenary vote on its EU ETS reform position, moved from Dec 16; ministers failed to agree their own position on Dec 11",
+   "where": "Strasbourg or Brussels",
+   "url": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569"
+  },
+  {
+   "date": "2027-01-20",
+   "when": "Jan 20 to 22, 2027",
+   "type": "Water",
+   "what": "TCEQ public meetings on three draft permits to discharge treated produced water in the Pecos watershed (Texas Pacific, NGL, Solaris)",
+   "where": "Reeves County Civic Center, Pecos, Texas",
+   "url": "https://www.gravel2gavel.com/texas-produced-water-discharge-reuse/"
+  },
+  {
+   "date": "2027-01-27",
+   "when": "Jan 27, 2027",
+   "type": "Minerals",
+   "what": "China's suspension of US specific curbs on gallium, germanium, antimony and graphite ends unless extended",
+   "where": "China and United States",
+   "url": "https://www.metalnomist.com/2026/12/china-critical-metals-export-controls.html"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "Feb 1, 2027",
+   "type": "Carbon",
+   "what": "EU CBAM certificate sales open; 2026 imports must be covered by Sept 30, 2027",
+   "where": "European Union",
+   "url": "https://carbonherald.com/eu-sets-timetable-for-cbam-certificate-trading-and-annual-compliance/"
+  },
+  {
+   "date": "2027-02-01",
+   "when": "Feb 1, 2027",
+   "type": "Hydrogen",
+   "what": "Feedback closes on the Commission's draft rules moving additionality to 2030 and hourly matching to 2035",
+   "where": "European Union",
+   "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
+  },
+  {
+   "date": "2027-02-02",
+   "when": "Feb 2, 2027",
+   "type": "Minerals",
+   "what": "Japan starts a 50 day trial lifting rare earth mud from the seabed, aiming at 350 t a day",
+   "where": "Off Minamitori Island, Japan",
+   "url": "https://japantoday.com/category/tech/deepwater-tech-may-find-use-beyond-rare-earth-mining-off-remote-japan-isle"
+  },
+  {
+   "date": "2027-02-18",
+   "when": "Feb 18, 2027",
+   "type": "Hydrogen",
+   "what": "Bids close in the fourth European Hydrogen Bank auction, €500 million, ceiling €4 per kg",
+   "where": "European Union",
+   "url": "https://www.energiaestrategica.com/en/notes/europa-lanza-la-cuarta-subasta-de-hidrogeno-renovable-por-500-millones-de-euros-con-plazo-hasta-el-18-de-febrero"
+  },
+  {
+   "date": "2027-02-19",
+   "when": "Nov 30, 2026 to Feb 19, 2027",
+   "type": "Carbon",
+   "what": "Public consultation closes on CapCO2mminges, France's first cement CO2 storage project",
+   "where": "Haute-Garonne, France",
+   "url": "https://carbonherald.com/frances-landmark-co2-storage-project-targets-14-million-tonnes-as-ccs-momentum-builds/"
+  },
+  {
+   "date": "2027-03-07",
+   "when": "Mar 7 to 10, 2027",
+   "type": "Minerals",
+   "what": "PDAC, the largest mineral exploration convention",
+   "where": "Toronto",
+   "url": "https://www.pdac.ca/convention"
+  },
+  {
+   "date": "2027-04-20",
+   "when": "Apr 20 to 22, 2027",
+   "type": "Renewables",
+   "what": "WindEurope Annual Event, onshore and offshore wind",
+   "where": "Copenhagen",
+   "url": "https://windeurope.org/annual2027/information/"
+  },
+  {
+   "date": "2027-05-18",
+   "when": "May 18 to 20, 2027",
+   "type": "Hydrogen",
+   "what": "World Hydrogen Summit, with CCUS and energy storage zones",
+   "where": "Rotterdam",
+   "url": "https://www.world-hydrogen-summit.com/plan-your-visit"
+  },
+  {
+   "date": "2027-11-08",
+   "when": "Nov 8 to 19, 2027",
+   "type": "Policy",
+   "what": "COP32 UN climate conference",
+   "where": "Addis Ababa",
+   "url": "https://abcnews.com/Technology/climate-conference-ends-signature-agreement-countries-clash-fossil/story?id=138359179"
+  }
+ ]
+}

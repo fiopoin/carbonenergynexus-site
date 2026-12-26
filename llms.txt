@@ -7,11 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Trump says he will sign the chip bill and Beijing vows countermeasures, putting rare earths back on the table](https://carbonenergynexus.com/): December 25, 2026. China makes 94% of the world's high performance magnets, and Beijing just promised countermeasures to a US chip bill.
-- [Capital: NNPC and UTM take FID on Nigeria's first floating LNG plant, a $2.5 billion project with PetroChina lined up for 80% of output](https://carbonenergynexus.com/news/2026-12-25/nnpc-and-utm-take-fid-on-nigeria-s-first-floating-lng-plant-a-2-5.html)
-- [Markets: Italy awards 5.1 GW of solar and wind in its first definitive FER-X auction, with solar at an average €61.39 per MWh](https://carbonenergynexus.com/news/2026-12-25/italy-awards-5-1-gw-of-solar-and-wind-in-its-first-definitive-fer-x.html)
-- [Regulation: NRC says it issued three advanced reactor construction permits in 2026 and the world's first commercial laser enrichment licence](https://carbonenergynexus.com/news/2026-12-25/nrc-says-it-issued-three-advanced-reactor-construction-permits-in-2026.html)
-- [Regulation: Fourth Circuit dismisses a challenge to West Virginia's authority over CO2 storage wells, on standing grounds](https://carbonenergynexus.com/news/2026-12-25/fourth-circuit-dismisses-a-challenge-to-west-virginia-s-authority-over.html)
+- [Japan sets ¥370 billion over five years to mine rare earth mud from the Pacific seabed by 2031](https://carbonenergynexus.com/): December 26, 2026. Japan will spend ¥370 billion, about $2.3 billion, to mine rare earth mud from 6,000 m under the Pacific by 2031.
+- [Capital: Venture Global signs Marubeni for 1 million tonnes of LNG a year from 2031, its third 20 year Asian deal in nine days](https://carbonenergynexus.com/news/2026-12-26/venture-global-signs-marubeni-for-1-million-tonnes-of-lng-a-year-from.html)
+- [Water: Thailand asks Myanmar to suspend at least 50 mines and bans mining chemical exports over arsenic in border rivers](https://carbonenergynexus.com/news/2026-12-26/thailand-asks-myanmar-to-suspend-at-least-50-mines-and-bans-mining.html)
+- [Projects: EIB lends PGE PLN 650 million for two Polish battery sites totalling 713 MW at Żarnowiec and Gryfino](https://carbonenergynexus.com/news/2026-12-26/eib-lends-pge-pln-650-million-for-two-polish-battery-sites-totalling.html)
+- [Regulation: US judge orders DOE to restore up to $1.2 billion for California's ARCHES hydrogen hub, finding grants were cut by state politics](https://carbonenergynexus.com/news/2026-12-26/us-judge-orders-doe-to-restore-up-to-1-2-billion-for-california-s.html)
+- [Markets: First Gen's EDC and Japan's Archeda team up on Philippine forest carbon credits under the Joint Crediting Mechanism](https://carbonenergynexus.com/news/2026-12-26/first-gen-s-edc-and-japan-s-archeda-team-up-on-philippine-forest-carbon.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -20,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 26, 2026: Japan sets ¥370 billion over five years to mine rare earth mud from the Pacific seabed by 2031](https://carbonenergynexus.com/archive/2026-12-26.html)
 - [December 25, 2026: Trump says he will sign the chip bill and Beijing vows countermeasures, putting rare earths back on the table](https://carbonenergynexus.com/archive/2026-12-25.html)
 - [December 24, 2026: EU proposes delaying green hydrogen's strictest power rules, pushing hourly matching to 2035](https://carbonenergynexus.com/archive/2026-12-24.html)
 - [December 23, 2026: PJM's 2029/2030 auction clears at the $337.83 cap and falls 16,313 MW short of its reliability target](https://carbonenergynexus.com/archive/2026-12-23.html)
@@ -49,4 +51,3 @@
 - [November 29, 2026: House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/archive/2026-11-29.html)
 - [November 28, 2026: Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/archive/2026-11-28.html)
 - [November 27, 2026: IEA raises its 2050 carbon removal need by 30% as operating capture capacity sits at 68 Mt a year](https://carbonenergynexus.com/archive/2026-11-27.html)
-- [November 26, 2026: Australia agrees to store Singapore's CO2 as Gorgon injected only 26% of its separated CO2 last year](https://carbonenergynexus.com/archive/2026-11-26.html)
