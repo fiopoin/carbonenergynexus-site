@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [China puts solar and lithium battery capacity controls on its 2027 plan, with no targets or dates](https://carbonenergynexus.com/): December 27, 2026. Solar and battery buyers worldwide: China says it will rein in factory capacity in 2027.
-- [Capital: Rio Tinto pays $228 million for Stellantis' McEwen Copper shares, lifting its stake in Argentina's Los Azules owner to 35.4%](https://carbonenergynexus.com/news/2026-12-27/rio-tinto-pays-228-million-for-stellantis-mcewen-copper-shares-lifting.html)
-- [Water: Chilean court extends the Los Bronces copper shutdown to Jan 15 after discharges into a river that supplies parts of Santiago](https://carbonenergynexus.com/news/2026-12-27/chilean-court-extends-the-los-bronces-copper-shutdown-to-jan-15-after.html)
-- [Regulation: Iceland drafts clearer rules for CO2 storage exploration permits, with comments due Jan 11](https://carbonenergynexus.com/news/2026-12-27/iceland-drafts-clearer-rules-for-co2-storage-exploration-permits-with.html)
-- [Markets: Germany keeps the Dec 31 FID deadline for batteries to escape new grid charges from 2029](https://carbonenergynexus.com/news/2026-12-27/germany-keeps-the-dec-31-fid-deadline-for-batteries-to-escape-new-grid.html)
-- [Projects: A 391 MW floating solar array is proposed on Texas' Sabine Lake to power a data center campus](https://carbonenergynexus.com/news/2026-12-27/a-391-mw-floating-solar-array-is-proposed-on-texas-sabine-lake-to-power.html)
+- [New York freezes permits for data centers above 20 MW and orders them onto their own power and water rates](https://carbonenergynexus.com/): December 28, 2026. New York just froze state permits for data centers above 20 MW for a year, and large sites will get their own power and water rates.
+- [Capital: US call on a 15% refined copper tariff is due Jan 1, with more than 1 million tonnes already sitting in US warehouses](https://carbonenergynexus.com/news/2026-12-28/us-call-on-a-15-percent-refined-copper-tariff-is-due-jan-1-with-more.html)
+- [Regulation: US chip export law takes effect Jan 1 without Trump's signature, as China weighs wider rare earth curbs in response](https://carbonenergynexus.com/news/2026-12-28/us-chip-export-law-takes-effect-jan-1-without-trump-s-signature-as.html)
+- [Water: Jordan's Aqaba-Amman desalination project rises $759 million to $6.64 billion as shipping and financing costs jump](https://carbonenergynexus.com/news/2026-12-28/jordan-s-aqaba-amman-desalination-project-rises-759-million-to-6-64.html)
+- [Markets: India added a record 51.69 GW of renewable capacity from January to November, 44.73 GW of it solar](https://carbonenergynexus.com/news/2026-12-28/india-added-a-record-51-69-gw-of-renewable-capacity-from-january-to.html)
+- [Regulation: Norway and Iceland start applying the EU carbon border mechanism to their own imports on Jan 1](https://carbonenergynexus.com/news/2026-12-28/norway-and-iceland-start-applying-the-eu-carbon-border-mechanism-to.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 28, 2026: New York freezes permits for data centers above 20 MW and orders them onto their own power and water rates](https://carbonenergynexus.com/archive/2026-12-28.html)
 - [December 27, 2026: China puts solar and lithium battery capacity controls on its 2027 plan, with no targets or dates](https://carbonenergynexus.com/archive/2026-12-27.html)
 - [December 26, 2026: Japan sets ¥370 billion over five years to mine rare earth mud from the Pacific seabed by 2031](https://carbonenergynexus.com/archive/2026-12-26.html)
 - [December 25, 2026: Trump says he will sign the chip bill and Beijing vows countermeasures, putting rare earths back on the table](https://carbonenergynexus.com/archive/2026-12-25.html)
@@ -50,4 +51,3 @@
 - [December 1, 2026: House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water](https://carbonenergynexus.com/archive/2026-12-01.html)
 - [November 30, 2026: Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/archive/2026-11-30.html)
 - [November 29, 2026: House takes up the Senate permitting bill Monday, with data center grid costs and water permits at stake](https://carbonenergynexus.com/archive/2026-11-29.html)
-- [November 28, 2026: Study links two felt Edmonton earthquakes to CO2 injection at Quest, a first for carbon storage](https://carbonenergynexus.com/archive/2026-11-28.html)
