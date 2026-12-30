@@ -7,11 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Water bill awaiting Trump's signature tells EPA to open brackish aquifers to CO2 storage within 180 days](https://carbonenergynexus.com/): December 29, 2026. Washington, Dec 29: a water bill waiting for Trump's signature would let CO2 storage wells use brackish aquifers now closed to most of them.
-- [Capital: Batteries add about 535 GWh worldwide in 2026 as money moves toward storage that runs for days](https://carbonenergynexus.com/news/2026-12-29/batteries-add-about-535-gwh-worldwide-in-2026-as-money-moves-toward.html)
-- [Regulation: Dutch government study puts realistic carbon removal at 5 to 17 million tonnes a year by 2040, short of its 20 to 25 Mt plan](https://carbonenergynexus.com/news/2026-12-29/dutch-government-study-puts-realistic-carbon-removal-at-5-to-17-million.html)
-- [Water: Karnataka stops power for new borewells and holds back canal water as drought covers 226 of its 240 taluks](https://carbonenergynexus.com/news/2026-12-29/karnataka-stops-power-for-new-borewells-and-holds-back-canal-water-as.html)
-- [Markets: China added 141.96 GW of solar from January to November, down 48.4% on a year earlier, as cumulative capacity reached 1.34 TW](https://carbonenergynexus.com/news/2026-12-29/china-added-141-96-gw-of-solar-from-january-to-november-down-48-4.html)
+- [Danube drought cut Romania's nuclear output 31% as both Cernavoda reactors ran short of cooling water](https://carbonenergynexus.com/): December 30, 2026. Romania's only nuclear plant fed 31% less power to the grid in the first nine months of 2026, after a record low Danube left both reactors short of cooling water.
+- [Capital: European battery owners sell their revenue in advance: Zelestra signs a seven year German toll and NW raises €225 million](https://carbonenergynexus.com/news/2026-12-30/european-battery-owners-sell-their-revenue-in-advance-zelestra-signs-a.html)
+- [Regulation: Indonesia sets a 60% floor on the state's share of mining benefits and its mining stocks fall](https://carbonenergynexus.com/news/2026-12-30/indonesia-sets-a-60-percent-floor-on-the-state-s-share-of-mining.html)
+- [Water: Egypt and Rosatom agree to study a seawater desalination complex at the El Dabaa nuclear plant](https://carbonenergynexus.com/news/2026-12-30/egypt-and-rosatom-agree-to-study-a-seawater-desalination-complex-at-the.html)
+- [Projects: Akkuyu Unit 1 enters physical start up as fuel handling begins at Turkey's first nuclear plant](https://carbonenergynexus.com/news/2026-12-30/akkuyu-unit-1-enters-physical-start-up-as-fuel-handling-begins-at.html)
+- [Regulation: Virginia weighs making data centers buy RGGI carbon allowances for their on site generators](https://carbonenergynexus.com/news/2026-12-30/virginia-weighs-making-data-centers-buy-rggi-carbon-allowances-for.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -20,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 30, 2026: Danube drought cut Romania's nuclear output 31% as both Cernavoda reactors ran short of cooling water](https://carbonenergynexus.com/archive/2026-12-30.html)
 - [December 29, 2026: Water bill awaiting Trump's signature tells EPA to open brackish aquifers to CO2 storage within 180 days](https://carbonenergynexus.com/archive/2026-12-29.html)
 - [December 28, 2026: New York freezes permits for data centers above 20 MW and orders them onto their own power and water rates](https://carbonenergynexus.com/archive/2026-12-28.html)
 - [December 27, 2026: China puts solar and lithium battery capacity controls on its 2027 plan, with no targets or dates](https://carbonenergynexus.com/archive/2026-12-27.html)
@@ -49,4 +51,3 @@
 - [December 3, 2026: Vistra, Diamondback and Helix plan 486 MW AI power campus near Midland on Permian gas and recycled water](https://carbonenergynexus.com/archive/2026-12-03.html)
 - [December 2, 2026: House passes permitting overhaul 249 to 176, sending new rules for lines, pipes and water reviews to Trump](https://carbonenergynexus.com/archive/2026-12-02.html)
 - [December 1, 2026: House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water](https://carbonenergynexus.com/archive/2026-12-01.html)
-- [November 30, 2026: Congo's halt on all cobalt exports starts today, with no set date to restart](https://carbonenergynexus.com/archive/2026-11-30.html)
