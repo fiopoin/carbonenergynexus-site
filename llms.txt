@@ -7,12 +7,12 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [Danube drought cut Romania's nuclear output 31% as both Cernavoda reactors ran short of cooling water](https://carbonenergynexus.com/): December 30, 2026. Romania's only nuclear plant fed 31% less power to the grid in the first nine months of 2026, after a record low Danube left both reactors short of cooling water.
-- [Capital: European battery owners sell their revenue in advance: Zelestra signs a seven year German toll and NW raises €225 million](https://carbonenergynexus.com/news/2026-12-30/european-battery-owners-sell-their-revenue-in-advance-zelestra-signs-a.html)
-- [Regulation: Indonesia sets a 60% floor on the state's share of mining benefits and its mining stocks fall](https://carbonenergynexus.com/news/2026-12-30/indonesia-sets-a-60-percent-floor-on-the-state-s-share-of-mining.html)
-- [Water: Egypt and Rosatom agree to study a seawater desalination complex at the El Dabaa nuclear plant](https://carbonenergynexus.com/news/2026-12-30/egypt-and-rosatom-agree-to-study-a-seawater-desalination-complex-at-the.html)
-- [Projects: Akkuyu Unit 1 enters physical start up as fuel handling begins at Turkey's first nuclear plant](https://carbonenergynexus.com/news/2026-12-30/akkuyu-unit-1-enters-physical-start-up-as-fuel-handling-begins-at.html)
-- [Regulation: Virginia weighs making data centers buy RGGI carbon allowances for their on site generators](https://carbonenergynexus.com/news/2026-12-30/virginia-weighs-making-data-centers-buy-rggi-carbon-allowances-for.html)
+- [NRG signs a 15 year deal to power a 1 GW hyperscaler data center from a dry cooled Texas gas plant](https://carbonenergynexus.com/): December 31, 2026. A 1 GW Texas data center will run on a $3.2 billion gas plant built to use up to 96% less water than a wet cooled one.
+- [Capital: Arevon closes $566 million for a 1,000 MWh California battery as PPC takes full control of 2 GWh in southeast Europe](https://carbonenergynexus.com/news/2026-12-31/arevon-closes-566-million-for-a-1-000-mwh-california-battery-as-ppc.html)
+- [Regulation: China signals small, calibrated steps as US chip curbs take effect, keeping rare earth curbs in reserve](https://carbonenergynexus.com/news/2026-12-31/china-signals-small-calibrated-steps-as-us-chip-curbs-take-effect.html)
+- [Water: A Texas jury orders Devon to pay $50 million after its injected wastewater flooded a rival's oil zone](https://carbonenergynexus.com/news/2026-12-31/a-texas-jury-orders-devon-to-pay-50-million-after-its-injected.html)
+- [Markets: China's environment ministry signs Bank of China to build finance around its national carbon market](https://carbonenergynexus.com/news/2026-12-31/china-s-environment-ministry-signs-bank-of-china-to-build-finance.html)
+- [Projects: India reaches 318 GW of non-fossil capacity after a record 51.69 GW of renewables in 11 months](https://carbonenergynexus.com/news/2026-12-31/india-reaches-318-gw-of-non-fossil-capacity-after-a-record-51-69-gw-of.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +21,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [December 31, 2026: NRG signs a 15 year deal to power a 1 GW hyperscaler data center from a dry cooled Texas gas plant](https://carbonenergynexus.com/archive/2026-12-31.html)
 - [December 30, 2026: Danube drought cut Romania's nuclear output 31% as both Cernavoda reactors ran short of cooling water](https://carbonenergynexus.com/archive/2026-12-30.html)
 - [December 29, 2026: Water bill awaiting Trump's signature tells EPA to open brackish aquifers to CO2 storage within 180 days](https://carbonenergynexus.com/archive/2026-12-29.html)
 - [December 28, 2026: New York freezes permits for data centers above 20 MW and orders them onto their own power and water rates](https://carbonenergynexus.com/archive/2026-12-28.html)
@@ -50,4 +51,3 @@
 - [December 4, 2026: Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/archive/2026-12-04.html)
 - [December 3, 2026: Vistra, Diamondback and Helix plan 486 MW AI power campus near Midland on Permian gas and recycled water](https://carbonenergynexus.com/archive/2026-12-03.html)
 - [December 2, 2026: House passes permitting overhaul 249 to 176, sending new rules for lines, pipes and water reviews to Trump](https://carbonenergynexus.com/archive/2026-12-02.html)
-- [December 1, 2026: House set to vote this week on Senate permitting bill that rewrites reviews for lines, pipes and water](https://carbonenergynexus.com/archive/2026-12-01.html)
