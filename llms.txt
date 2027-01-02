@@ -7,12 +7,11 @@
 - [Frameworks](https://carbonenergynexus.com/frameworks.html): how projects, policy and carbon claims are judged
 
 ## Today's edition
-- [A 15% US tariff on refined copper starts today and doubles in 2028; New York copper jumped 10% on the news](https://carbonenergynexus.com/): January 1, 2027. 15% from today: refined copper shipped into the US now pays a tariff, and the rate doubles to 30% in 2028.
-- [Capital: Xcel signs a 20 year deal to serve one hyperscaler with 4.4 GW of new power and $8 billion of capital the customer pays for](https://carbonenergynexus.com/news/2027-01-01/xcel-signs-a-20-year-deal-to-serve-one-hyperscaler-with-4-4-gw-of-new.html)
-- [Markets: Europe opens 2027 with Germany's fuel carbon price frozen and the first CBAM bills coming due](https://carbonenergynexus.com/news/2027-01-01/europe-opens-2027-with-germany-s-fuel-carbon-price-frozen-and-the-first.html)
-- [Water: A $6.4 billion Corpus Christi desalination plant would send 191 million gallons of brine a day into the Gulf](https://carbonenergynexus.com/news/2027-01-01/a-6-4-billion-corpus-christi-desalination-plant-would-send-191-million.html)
-- [Projects: All three Xuwei reactors are now under construction in China, a plant built to sell 32.5 million tonnes of industrial steam a year](https://carbonenergynexus.com/news/2027-01-01/all-three-xuwei-reactors-are-now-under-construction-in-china-a-plant.html)
-- [Regulation: China's new grid operating rules take effect, making wind, solar and storage forecast output and ride through faults](https://carbonenergynexus.com/news/2027-01-01/china-s-new-grid-operating-rules-take-effect-making-wind-solar-and.html)
+- [EPA could rule as early as this month on Illinois wells for 90 million tons of CO2, near a lost 1940s well](https://carbonenergynexus.com/): January 2, 2027. 153 carbon storage applications are waiting at EPA, and one in Illinois now turns on a well nobody can find.
+- [Capital: Brazil clears R$26 billion for green ammonia, e-methanol and green iron in its northeast export zones](https://carbonenergynexus.com/news/2027-01-02/brazil-clears-r26-billion-for-green-ammonia-e-methanol-and-green-iron.html)
+- [Markets: China's battery exports lost their last 6% tax refund on Jan 1, after a year when shipments rose 65%](https://carbonenergynexus.com/news/2027-01-02/china-s-battery-exports-lost-their-last-6-percent-tax-refund-on-jan-1.html)
+- [Regulation: Germany's new grid rules cap new ground mounted solar at 70% feed in from Jan 1](https://carbonenergynexus.com/news/2027-01-02/germany-s-new-grid-rules-cap-new-ground-mounted-solar-at-70-percent.html)
+- [Water: Texas lawmakers file at least 31 data center bills, including water disclosure for sites above 75 MW](https://carbonenergynexus.com/news/2027-01-02/texas-lawmakers-file-at-least-31-data-center-bills-including-water.html)
 
 ## Archive and feeds
 - [How we work](https://carbonenergynexus.com/method.html)
@@ -21,6 +20,7 @@
 - [Sitemap](https://carbonenergynexus.com/sitemap.xml)
 
 ## Recent editions
+- [January 2, 2027: EPA could rule as early as this month on Illinois wells for 90 million tons of CO2, near a lost 1940s well](https://carbonenergynexus.com/archive/2027-01-02.html)
 - [January 1, 2027: A 15% US tariff on refined copper starts today and doubles in 2028; New York copper jumped 10% on the news](https://carbonenergynexus.com/archive/2027-01-01.html)
 - [December 31, 2026: NRG signs a 15 year deal to power a 1 GW hyperscaler data center from a dry cooled Texas gas plant](https://carbonenergynexus.com/archive/2026-12-31.html)
 - [December 30, 2026: Danube drought cut Romania's nuclear output 31% as both Cernavoda reactors ran short of cooling water](https://carbonenergynexus.com/archive/2026-12-30.html)
@@ -50,4 +50,3 @@
 - [December 6, 2026: Windless cold sends German power to a record €994/MWh as batteries are pitched as the fix](https://carbonenergynexus.com/archive/2026-12-06.html)
 - [December 5, 2026: UN shipping talks end without a carbon price, pushing any global levy to 2029 at the earliest](https://carbonenergynexus.com/archive/2026-12-05.html)
 - [December 4, 2026: Carney says Canada will miss its 2030 climate target and bets on doubling clean power by 2050](https://carbonenergynexus.com/archive/2026-12-04.html)
-- [December 3, 2026: Vistra, Diamondback and Helix plan 486 MW AI power campus near Midland on Permian gas and recycled water](https://carbonenergynexus.com/archive/2026-12-03.html)

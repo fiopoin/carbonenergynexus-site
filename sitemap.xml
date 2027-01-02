@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://carbonenergynexus.com/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://carbonenergynexus.com/calculator.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://carbonenergynexus.com/frameworks.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://carbonenergynexus.com/archive/2027-01-02.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2027-01-01.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-31.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-12-30.html</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -49,6 +50,11 @@
 <url><loc>https://carbonenergynexus.com/archive/2026-11-20.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-19.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://carbonenergynexus.com/archive/2026-11-17.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2027-01-02/epa-could-rule-as-early-as-this-month-on-illinois-wells-for-90-million.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2027-01-02/brazil-clears-r26-billion-for-green-ammonia-e-methanol-and-green-iron.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2027-01-02/china-s-battery-exports-lost-their-last-6-percent-tax-refund-on-jan-1.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2027-01-02/germany-s-new-grid-rules-cap-new-ground-mounted-solar-at-70-percent.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://carbonenergynexus.com/news/2027-01-02/texas-lawmakers-file-at-least-31-data-center-bills-including-water.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2027-01-01/a-15-percent-us-tariff-on-refined-copper-starts-today-and-doubles-in.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2027-01-01/xcel-signs-a-20-year-deal-to-serve-one-hyperscaler-with-4-4-gw-of-new.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2027-01-01/europe-opens-2027-with-germany-s-fuel-carbon-price-frozen-and-the-first.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -325,6 +331,6 @@
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/at-cop31-governments-start-acting-like-carbon-removal-buyers.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/the-carbon-business-is-becoming-a-water-business.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://carbonenergynexus.com/news/2026-11-17/northern-lights-moves-its-second-phase-into-fabrication.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://carbonenergynexus.com/method.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://carbonenergynexus.com/privacy.html</loc><lastmod>2027-01-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
